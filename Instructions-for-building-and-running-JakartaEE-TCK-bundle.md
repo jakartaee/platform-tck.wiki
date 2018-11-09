@@ -39,7 +39,7 @@ $WORKSPACE/docker/build_jakartaeetck.sh
 - Apache Ant 1.10.5+
 - JTHarness 5.0 (Included in the repository)
 - Java Mail Server
-- JWSDP 1.3 (Require for JAXR test suite, that needs UDDI repository)
+- JWSDP 1.3 (Required by JAXR test suite, which uses UDDI registry)
 - LDAP Server (Required by Security API test suite, unbound-ldapsdk 4.0 is used by default)
 
 1. Extract the JakartaEE TCK bundle to a local directory.
