@@ -54,7 +54,7 @@ $WORKSPACE/docker/build_jakartaeetck.sh
 ```
 3. If JAXR tests need to be run, then start the UDDI Registry (part of JWSDP 1.3) using the cts-base docker image. This would start JWSDP server at `http://localhost:8080`. 
 ```
-docker run --rm -it --network host anajosep/cts-base:0.1 bash /opt/jwsdp-1.3/bin/startup.sh;cat
+docker run --rm -it --network host anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
 4. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
 ```
