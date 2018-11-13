@@ -71,11 +71,12 @@ set the Environment variable `MAIL_USER` to `user01@james.local`
 
 5. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
 ```
-$WORKSPACE/docker/run_jakartaeetck.sh suite_name1 [suite_name2 suite_name3 ...]
+$WORKSPACE/docker/run_jakartaeetck.sh suite_name1
+$WORKSPACE/docker/run_jakartaeetck.sh suite_name1_<vehicle-name>
 $WORKSPACE/docker/run_jakartaeetck.sh suite_name1/sub-suite
 eg:
 $WORKSPACE/docker/run_jakartaeetck.sh jms
-$WORKSPACE/docker/run_jakartaeetck.sh jms jpa
+$WORKSPACE/docker/run_jakartaeetck.sh jms_servlet
 $WORKSPACE/docker/run_jakartaeetck.sh jms/ee 
 ```
 6. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
