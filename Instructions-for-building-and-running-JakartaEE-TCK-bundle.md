@@ -51,12 +51,25 @@ $WORKSPACE/docker/build_jakartaeetck.sh
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
+     export MAIL_USER="abc@xyz.com"
+     export MAIL_USER="user01@james.local"
+     export LANG="en_US.UTF-8"
+
 ```
-3. If JAXR tests need to be run, then start the UDDI Registry (part of JWSDP 1.3) using the cts-base docker image. This would start JWSDP server at `http://localhost:8080`. 
+3. If JAXR tests need to be run, then the UDDI Registry (part of JWSDP 1.3) should be started using the cts-base docker image. 
 ```
 docker run --rm -it --network host anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
-4. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
+This would start JWSDP server at `http://localhost:8080`. 
+
+4. If Javamail server related tests(these tests are under suites - javamail, samples, servlet) need to be run, and no mail server is available for testing, then the mail server can be started using the cts-mailserver docker image (it internally uses Apache James Mailserver) as follows:
+```
+docker run --rm -it -p 1025:25 -p 1143:143 anajosep/cts-mailserver:0.1 bash -c "/root/startup.sh"
+```
+This would start the mail server and expose it through ports 1025 and 1143. The mail user name is "user01@james.local". 
+set the Environment variable `MAIL_USER` to `user01@james.local`
+
+5. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
 ```
 $WORKSPACE/docker/run_jakartaeetck.sh suite_name1 [suite_name2 suite_name3 ...]
 $WORKSPACE/docker/run_jakartaeetck.sh suite_name1/sub-suite
@@ -65,4 +78,4 @@ $WORKSPACE/docker/run_jakartaeetck.sh jms
 $WORKSPACE/docker/run_jakartaeetck.sh jms jpa
 $WORKSPACE/docker/run_jakartaeetck.sh jms/ee 
 ```
-5. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
+6. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
