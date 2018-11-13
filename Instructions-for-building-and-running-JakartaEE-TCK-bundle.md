@@ -52,8 +52,17 @@ $WORKSPACE/docker/build_jakartaeetck.sh
      export JAVA_HOME=/path/to/jdk8
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
 ```
-3. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
+3. If JAXR tests need to be run, then start the UDDI Registry (part of JWSDP 1.3) using the cts-base docker image. This would start JWSDP server at `http://localhost:8080`. 
 ```
-$WORKSPACE/docker/run_jakartaeetck.sh
+docker run --rm -it --network host anajosep/cts-base:0.1 bash /opt/jwsdp-1.3/bin/startup.sh;cat
 ```
-4. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
+4. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
+```
+$WORKSPACE/docker/run_jakartaeetck.sh suite_name1 [suite_name2 suite_name3 ...]
+$WORKSPACE/docker/run_jakartaeetck.sh suite_name1/sub-suite
+eg:
+$WORKSPACE/docker/run_jakartaeetck.sh jms
+$WORKSPACE/docker/run_jakartaeetck.sh jms jpa
+$WORKSPACE/docker/run_jakartaeetck.sh jms/ee 
+```
+5. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
