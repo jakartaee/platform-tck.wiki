@@ -51,16 +51,17 @@ $WORKSPACE/docker/build_jakartaeetck.sh
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
-     export MAIL_USER="abc@xyz.com"
-     export MAIL_USER="user01@james.local"
      export LANG="en_US.UTF-8"
-
 ```
 3. If JAXR tests need to be run, then the UDDI Registry (part of JWSDP 1.3) should be started using the cts-base docker image. 
 ```
-docker run --rm -it --network host anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
+docker run --rm -it -p <host_port>:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
-This would start JWSDP server at `http://localhost:8080`. 
+This would start JWSDP server inside a docker container and expose it on the <host_port> making the JWSDP server available at `http://localhost:<host_port>`. 
+Set the environment variable for UDDI Registry URL as follows:
+```
+export UDDI_REGISTRY_URL="http://localhost:<host_port>/RegistryServer/
+```
 
 4. If Javamail server related tests(these tests are under suites - javamail, samples, servlet) need to be run, and no mail server is available for testing, then the mail server can be started using the cts-mailserver docker image (it internally uses Apache James Mailserver) as follows:
 ```
@@ -68,6 +69,16 @@ docker run --rm -it -p 1025:25 -p 1143:143 anajosep/cts-mailserver:0.1 bash -c "
 ```
 This would start the mail server and expose it through ports 1025 and 1143. The mail user name is "user01@james.local". 
 set the Environment variable `MAIL_USER` to `user01@james.local`
+
+The following environment variables are available can be used to override Mail server related default configurations used by the run script. If you are using a custom mail server, these default values should be overridden.
+```
+export MAIL_HOST=<hostname> # localhost by default
+export MAIL_USER=<mail_user> # user01@james.local by default
+export MAIL_FROM=<mail_user>@domain.com # user01@james.local by default
+export MAIL_PASSWORD=<mail_password> # 1234 by default
+export SMTP_PORT=<listen_port_of_smtp_server> # 1025 by default
+export IMAP_PORT=<listen_port_of_imap_server> # 1143 by default
+```
 
 5. Run the wrapper script for running a specific test suite in the JakartaEE TCK bundle.
 ```
