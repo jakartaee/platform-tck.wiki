@@ -91,3 +91,5 @@ $WORKSPACE/docker/run_jakartaeetck.sh jms_servlet
 $WORKSPACE/docker/run_jakartaeetck.sh jms/ee 
 ```
 6. After a successful run, the test reports would be available at `${CTS_HOME}/jakartaeetck-report` and the detailed test logs would be available at `${CTS_HOME}/jakartaeetck-work`
+
+7. The test logs, JUnit reports, GlassFish domain configuration and logs generated during the test run gets stored in ${WORKSPACE}/<suite_name>-results.tar.gz. These files can be used for debugging if there are any test failures.
