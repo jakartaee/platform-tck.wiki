@@ -1,0 +1,21 @@
+# Jakarta EE TCK Jenkins jobs
+Jakarta EE TCK jobs uses the Cloud bees Jenkins Enterprise Server (CJE) hosted at https://jenkins.eclipse.org/jakartaee-tck/[https://jenkins.eclipse.org/jakartaee-tck/](https://jenkins.eclipse.org/jakartaee-tck/). It uses the Jenkins pipeline based on the [Jenkinsfile](https://github.com/eclipse-ee4j/jakartaee-tck/blob/master/Jenkinsfile)checked into the Jakarta EE TCK Github repository for running all kinds of jobs. The pipeline job is a parameterized job, which can take in multiple inputs from the user and run the required build/run execution stages accordingly. Various upstream jobs are created in the CJE instance which in turn use this Jenkins pipeline in master branch to trigger various kinds of jobs that is required.
+
+There are 2 kinds of TCK bundles that gets created from the Jakarta EE TCK Github repository. The are 
+* Jakarta EE TCK bundle 
+This is a single bundle containing the tests to validate and confirm all technologies that are part of the Jakarat EE specification.
+## CTS Jobs
+* [jakartaeetck-nightly-build](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/)
+This job is meant for building the Jakarta EE TCK bundle (bundle used for certifying all JavaEE/JakaratEE Technologies). It builds the Jakarta EE TCK bundle (javaeetck.zip) and publishes it to the [nightly staging area](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/javaeetck.zip). This job is triggered on a daily basis and does not require any user intervention. It runs the samples suite to validate the built bundle.
+
+* [jakartaeetck-nightly-run](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/)
+This job is meant for running the entire Jakarta EE TCK tests using the latest nightly TCK bundle available in the staging area against the latest GlassFish bundle built from EE4J_8 branch. This job is triggered on a daily basis and does not require any user intervention. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html).
+
+## Standalone TCK Jobs
+The following jobs are used for building and running the various standalone technology TCKS from [Jakarta EE TCK Github Repository](https://github.com/eclipse-ee4j/jakartaee-tck)
+* [standalonetck-nightly-build-run](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/)
+This job runs on a nightly basis and builds all the available standalone technology TCKs from scratch and runs it against the latest nightly [GlassFish bundle](https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/lastSuccessfulBuild/artifact/bundles/glassfish.zip) built in EE4J_8 branch. The job publishes the standalone TCK bundles to the nightly staging area available [here](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/).
+* [standalonetck-certification](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-certification/)
+This job is meant for certifying milestone builds like (RC1, RC2 etc.) or for validating a custom development build to run a subset of tests for validation and debugging failures. This is not triggered periodically and used only on a need basis.
+
+
