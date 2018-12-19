@@ -55,9 +55,13 @@ $WORKSPACE/docker/build_jakartaeetck.sh
 ```
 3. If JAXR tests need to be run, then the UDDI Registry (part of JWSDP 1.3) should be started using the cts-base docker image. 
 ```
-docker run --rm -d -p <host_port>:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
+docker run --rm -dit -p <host_port>:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
-This would start JWSDP server inside a docker container and expose it on the <host_port> making the JWSDP server available at `http://localhost:<host_port>`. 
+eg:
+```
+docker run --rm -dit -p 8080:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
+```
+This would start JWSDP server inside a docker container and expose it on the <host_port> making the JWSDP server available at `http://localhost:<host_port>`(for eg: `http://localhost:8080`)
 Set the environment variable for UDDI Registry URL as follows:
 ```
 export UDDI_REGISTRY_URL="http://localhost:<host_port>/RegistryServer/
