@@ -20,7 +20,7 @@ sigTestClasspath=
 3. Set the following environment variables
 ```
      export WORKSPACE=/cloned/directory/for/jakartaee-tck
-     export GF_BUNDLE_URL=https://download.oracle.com/glassfish/5.0.1/nightly/latest-glassfish.zip
+     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/lastSuccessfulBuild/artifact/bundles/glassfish.zip
      export GF_HOME=/path/to/install/glassfish
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
@@ -46,7 +46,7 @@ $WORKSPACE/docker/build_jakartaeetck.sh
 2. Set the following environment variables
 ```
      export CTS_HOME=/directory/where/jakartaeetck/bundle/was/extracted
-     export GF_BUNDLE_URL=https://download.oracle.com/glassfish/5.0.1/nightly/latest-glassfish.zip
+     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/lastSuccessfulBuild/artifact/bundles/glassfish.zip
      export PROFILE=full
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
