@@ -25,4 +25,4 @@ websocket,rmiiiop,securityapi]
 
 ```
 5. If the run is successful, the coverage report would be available at the below location.
-`$TS_HOME/tmp/assrtion-coverage
+`$TS_HOME/tmp/assertion-coverage
