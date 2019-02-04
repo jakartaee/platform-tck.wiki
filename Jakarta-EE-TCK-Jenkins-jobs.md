@@ -31,6 +31,23 @@ There are 2 kinds of TCK bundles that gets created from the Jakarta EE TCK Githu
     * Servlet
     * WebSocket
 
+## Job Summary
+| Job Name      | Trigger Type | Frequency | Report Link
+| ------------- | ------------- | ------------- | ------------- |
+| [publish-glassfish-bundle](https://jenkins.eclipse.org/jakartaee-tck/job/publish-glassfish-bundle/)  | Automated  | Nightly | NA |
+| [oracle-javaeects8-certification-full](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-full/)  | Manual| Milestone builds| [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-web/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [oracle-javaeects8-certification-web](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-web/)  | Manual | Milestone builds| [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-web/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [jakartaeetck-nightly-build](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/)  | Automated  | Nightly | NA |
+| [jakartaeetck-nightly-run](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/)  | Automated  | Nightly | [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [jakartaeetck-nightly-run-web](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/)  | Automated  | Nightly | [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [jakartaeetck-certification](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-certification/)  | Manual| Milestone builds/Debugging failures| [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-certification/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [standalonetck-nightly-build-run](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/)  | Automated  | Nightly | [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+| [standalonetck-certification](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-certification/)  | Manual| Milestone builds/Debugging failures| [Latest Report](https://jenkins.eclipse.org/jakartaee-tck/job/standalonetck-certification/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html) |
+
+## Staging Job
+* [publish-glassfish-bundle](https://jenkins.eclipse.org/jakartaee-tck/job/publish-glassfish-bundle/)
+This job runs on a nightly basis and publishes the latest Eclipse GlassFish bundle built from EE4J_8 branch to the staging area in Eclipse download server. The latest bundle would be accessible [here](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/glassfish.zip)
+
 ## Oracle JavaEE 8 CTS bundle related Jobs
 These jobs are meant for certifying Eclipse GlassFish 5.1.0 against the Oracle Java EE 8 CTS certification bundle published by Oracle. These jobs are required to be run till the first release of Jakarta EE TCK bundle is released officially from Eclipse Foundation.
 * [oracle-javaeects8-certification-full](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-full/)
