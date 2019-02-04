@@ -31,14 +31,26 @@ There are 2 kinds of TCK bundles that gets created from the Jakarta EE TCK Githu
     * Servlet
     * WebSocket
 
+## Oracle JavaEE 8 CTS bundle related Jobs
+These jobs are meant for certifying Eclipse GlassFish 5.1.0 against the Oracle Java EE 8 CTS certification bundle published by Oracle. These jobs are required to be run till the first release of Jakarta EE TCK bundle is released officially from Eclipse Foundation.
+* [oracle-javaeects8-certification-full](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-full/)
+This job is meant for running the entire Oracle Java EE 8 CTS tests using the latest released bundle published by Oracle and available in the staging area against the latest Eclipse GlassFish full profile bundle built from EE4J_8 branch. This job is triggered manually on a need basis. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-full/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
+
+* [oracle-javaeects8-certification-web](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-web/)
+This job is meant for running the web profile related Oracle Java EE 8 CTS tests using the latest released bundle published by Oracle and available in the staging area against the latest Eclipse GlassFish web profile bundle built from EE4J_8 branch. This job is triggered manually on a need basis. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/oracle-javaeects8-certification-web/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
+
+
 ## Jakarata EE TCK bundle related Jobs
 The following jobs are used for building and running the Jakarta EE TCKs from [Jakarta EE TCK Github Repository](https://github.com/eclipse-ee4j/jakartaee-tck) against Eclipse GlassFish RI.
 
 * [jakartaeetck-nightly-build](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/)
 This job is meant for building the Jakarta EE TCK bundle (bundle used for certifying all JavaEE/JakaratEE Technologies). It builds the Jakarta EE TCK bundle (javaeetck.zip) and publishes it to the [nightly staging area](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/javaeetck.zip). This job is triggered on a daily basis and does not require any user intervention. It runs the samples suite to validate the built bundle.
 
-* [jakartaeetck-nightly-run](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/)
-This job is meant for running the entire Jakarta EE TCK tests using the latest nightly TCK bundle available in the staging area against the latest GlassFish bundle built from EE4J_8 branch. This job is triggered on a daily basis and does not require any user intervention. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
+* [jakartaeetck-nightly-run](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/)
+This job is meant for running the entire Jakarta EE TCK tests using the latest nightly TCK bundle available in the staging area against the latest GlassFish full profile bundle built from EE4J_8 branch. This job is triggered on a daily basis and does not require any user intervention. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
+
+* [jakartaeetck-nightly-run-web](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/)
+This job is meant for running the web profile related Jakarta EE TCK tests using the latest nightly TCK bundle available in the staging area against the latest GlassFish web profile bundle built from EE4J_8 branch. This job is triggered on a daily basis and does not require any user intervention. The latest results would be published [here](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/lastSuccessfulBuild/junit-reports-with-handlebars/testSuitesOverview.html). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
 
 * [jakartaeetck-certification](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-certification/)
 This job is meant for certifying milestone builds like (RC1, RC2 etc.) or for validating a custom development build to run a subset of tests for validation and debugging failures. This is not triggered periodically and used only on a need basis. This job is parameterized and if its required to run confirm only a subsets of technologies, then those alone can be selected and run.
