@@ -2,9 +2,9 @@
 
 ### Contents:
 
-*CTS Full Profile:
-*CTS Web Profile:
-*Standalone TCKs:
+* CTS Full Profile:
+* CTS Web Profile:
+* Standalone TCKs:
 
 
 Eclipse infrastructure bug  tracked [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=543917)
@@ -18,6 +18,7 @@ Eclipse infrastructure bug  tracked [here](https://bugs.eclipse.org/bugs/show_bu
 | ---------------|:-------------:| -----:|---------------|:-------------:| -----:|-------------|:-------------:| -----:|---------------|:-------------:|
 | 03/06/2019     | [124](https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/124) | [revision commit](https://github.com/eclipse-ee4j/jakartaee-tck/commit/da29c5b18234602973951974ebf3f1b6823d9bfe) | [87](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/87/)       | [87-JUnit](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/87/junit-reports-with-handlebars/testSuitesOverview.html) | 49862 | 49540       | 49540 | 0 | 322(jbatch)       | jbatch will run from the next job |
 | 03/18/2019     | [master/18](https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/18) | [revision commit](https://github.com/eclipse-ee4j/jakartaee-tck/commit/41b0ed508f9d715f04d97c7209567c163a44fb63) | [104](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/104/)       | [104-JUnit](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/104/junit-reports-with-handlebars/testSuitesOverview.html) | 46958 | 46958       | 46958 | 0 | 0       |  |
+| 03/21/2019     | [master/18](https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/18) | [revision commit](https://github.com/eclipse-ee4j/jakartaee-tck/commit/41b0ed508f9d715f04d97c7209567c163a44fb63) | [106](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/106/)       | [106-JUnit](https://jenkins.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/106/junit-reports-with-handlebars/testSuitesOverview.html) | 46958 | 46958       | 46958 | 0 | 0       |  |
 
 
 
