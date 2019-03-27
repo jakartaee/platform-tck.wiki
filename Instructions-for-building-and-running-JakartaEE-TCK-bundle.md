@@ -20,7 +20,7 @@ sigTestClasspath=
 3. Set the following environment variables
 ```
      export WORKSPACE=/cloned/directory/for/jakartaee-tck
-     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/lastSuccessfulBuild/artifact/bundles/glassfish.zip
+     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/5.1.0-BRANCH/lastSuccessfulBuild/artifact/bundles/glassfish.zip
      export GF_HOME=/path/to/install/glassfish
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
