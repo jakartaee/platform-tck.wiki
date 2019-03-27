@@ -21,15 +21,28 @@ sigTestClasspath=
 ```
      export WORKSPACE=/cloned/directory/for/jakartaee-tck
      export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/5.1.0-BRANCH/lastSuccessfulBuild/artifact/bundles/glassfish.zip
-     export GF_HOME=/path/to/install/glassfish
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
 ```
+
+Optional:
+
+```
+     export GF_HOME=/path/to/install/glassfish
+```
+
+_Note that GF_HOME is a to be set to the *parent* folder of GlassFish 5.1; a folder containing the "glassfish5" folder, which is the hardcoded name_
+
+_If GF_HOME is not set it defaults to BASEDIR, where the GlassFish downloaded from GF_BUNDLE_URL is installed. ANT_HOME defaults to /usr/share/ant/ and JAVA_HOME to /opt/jdk1.8.0_171_
+
 4. Run the wrapper build script
 ```
 $WORKSPACE/docker/build_jakartaeetck.sh
 ```
+
+_Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/install/j2ee/bin/ts.jte based on GF_HOME, while report.dir and work.dir are set to paths based on BASEDIR_
+
 5. If the build is successful, the Jakarta EE TCK bundle would be available at the below location.
 `$WORKSPACE/release/JAVAEE_BUILD/latest/javaeetck-8.0_<date>.zip`
 
