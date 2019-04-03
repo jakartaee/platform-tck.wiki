@@ -1,5 +1,7 @@
 # Jakarta EE CTS and TCK result summary, run in Eclipse Infrastructure
 
+This page is obsolete and outdated. We will update it soon.
+
 ### Contents:
 
 * CTS Full Profile:
