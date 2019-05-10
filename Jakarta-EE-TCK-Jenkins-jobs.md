@@ -87,12 +87,47 @@ The following jobs are used for building and running the various standalone tech
 
 * [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/)
 This job runs on a nightly basis and builds all the available standalone technology TCKs in full profile mode from scratch and runs it against the latest nightly [GlassFish full bundle](https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/lastSuccessfulBuild/artifact/bundles/glassfish.zip) built in master branch. The job publishes the standalone TCK bundles to the nightly staging area available [here](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/). The latest nightly run results are available [here](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/lastSuccessfulBuild/junit-reports-with-handlebars). The details of the GlassFish Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
-* * 
+The downstream pipeline jobs triggered by this job are:
+
+    * [bvtck-porting](https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/)
+    * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/)
+    * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/)
+    * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/)
+    * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/)
+    * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/)
+    * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/)
 
 * [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
 This job runs on a nightly basis and builds all the available standalone technology TCKs in web profile mode from scratch and runs it against the latest nightly [GlassFish Web bundle](https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/lastSuccessfulBuild/artifact/bundles/web.zip) built in master branch. The latest nightly run results are available [here](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/lastSuccessfulBuild/junit-reports-with-handlebars). The details of the GlassFish Web Bundle used identified by its unique Git Commit ID and the JakartaEE TCK bundle used for the run, are mentioned in the build description for easy tracking.
+The downstream pipeline jobs triggered by this job are:
+
+    * [bvtck-porting](https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/)
+    * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/)
+    * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/)
+    * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/)
+    * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/)
+    * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/)
+    * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/)
+
+* [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
+This job runs on a nightly basis and builds jaxb standalone technology TCK in from scratch and runs it against the latest nightly [GlassFish bundle](https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/lastSuccessfulBuild/artifact/bundles/glassfish.zip) built in master branch. The job publishes the jaxb TCK bundle to the nightly staging area available [here](https://download.eclipse.org/ee4j/jakartaee-tck/8.0.1/nightly/). The latest nightly run results are available [here](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/lastSuccessfulBuild/junit-reports-with-handlebars). The downstream pipeline job that is triggered by this job is [jaxb-tck](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck) 
 
 * [standalonetck-certification](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/)
 This job is meant for certifying milestone builds like (RC1, RC2 etc.) or for validating a custom development build to run a subset of tests for validation and debugging failures. This is not triggered periodically and used only on a need basis. This job is parameterized and if its required to run confirm only a subsets of technologies, then those alone can be selected and run.
+
+
+## All Downstream Pipeline Jobs 
+
+The pipeline jobs that are triggered by the upstream jobs are mentioned below :
+
+    * [bvtck-porting](https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/) : This Bean Validation porting TCK job corresponds to the Jenkinsfile at [bvtck repo] (https://github.com/eclipse-ee4j/bvtck-porting/) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/) : This CDI porting TCK job corresponds to the Jenkinsfile at [cditck repo] (https://github.com/eclipse-ee4j/cditck-porting/) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/) : This Dependency Injection porting TCK job corresponds to the Jenkinsfile at [ditck repo] (https://github.com/eclipse-ee4j/ditck-porting) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/) : This debugging-support-for-other-languages-tck job corresponds to the Jenkinsfile at [debugging-support-for-other-languages-tck repo] (https://github.com/eclipse-ee4j/debugging-support-for-other-languages-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/) : This jaf TCK job corresponds to the Jenkinsfile at [jaftck repo] (https://github.com/eclipse-ee4j/jaf-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [javamailtck repo] (https://github.com/eclipse-ee4j/javamail-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+    * [jaxb-tck](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [jaxb-tck repo] (https://github.com/eclipse-ee4j/jaxb-tck) and is triggered by [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
+    * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/) : This jakartaee-tck job corresponds to the Jenkinsfile at [jakartaee-tck repo] (https://github.com/eclipse-ee4j/jakartaee-tck) and is triggered by [jakartaeetck-nightly-run](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/)
+ , [jakartaeetck-nightly-run-web](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/) and [jakartaeetck-nightly-build](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/) for jakartaee-tck full profile run, web profile run and bundle generation respectively.
 
 
