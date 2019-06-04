@@ -136,9 +136,12 @@ The pipeline jobs that are triggered by the upstream jobs are mentioned below :
  * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/) : This jaf TCK job corresponds to the Jenkinsfile at [jaftck repo](https://github.com/eclipse-ee4j/jaf-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
  * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [javamailtck repo](https://github.com/eclipse-ee4j/javamail-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
  * [jaxb-tck](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [jaxb-tck repo](https://github.com/eclipse-ee4j/jaxb-tck) and is triggered by [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
- * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/) : This jakartaee-tck job corresponds to the Jenkinsfile at [jakartaee-tck repo](https://github.com/eclipse-ee4j/jakartaee-tck) and is triggered by [jakartaeetck-nightly-run](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/) for jakartaee-tck full profile run
-[jakartaeetck-nightly-run-web](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/) for web profile run [jakartaeetck-nightly-build](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/) for jakartaee tck nightly bundle generation
-[jakartaeetck-certification](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-certification) for  parameterized tck test suite runs 
-[standalonetck-certification](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/) for  parameterized standalone tck test runs 
-
-
+ * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/) : This jakartaee-tck job corresponds to the Jenkinsfile at [jakartaee-tck repo](https://github.com/eclipse-ee4j/jakartaee-tck) 
+   This is triggered by below jobs:
+   * [jakartaeetck-nightly-run](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/) for jakartaee-tck full profile run
+   * [jakartaeetck-nightly-run-web](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run-web/) for web profile run 
+   * [jakartaeetck-nightly-build](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-build/) for jakartaee tck nightly bundle generation
+   * [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/)               
+   * [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
+   * [jakartaeetck-certification](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-certification) for  parameterized tck test suite runs 
+   * [standalonetck-certification](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/) for  parameterized standalone tck test runs 
