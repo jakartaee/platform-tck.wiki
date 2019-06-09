@@ -68,11 +68,11 @@ _Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/
 ```
 3. If JAXR tests need to be run, then the UDDI Registry (part of JWSDP 1.3) should be started using the cts-base docker image. 
 ```
-docker run --rm -dit -p <host_port>:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
+docker run --rm -dit -p <host_port>:8080 jakartaee/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
 eg:
 ```
-docker run --rm -dit -p 8080:8080 anajosep/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
+docker run --rm -dit -p 8080:8080 jakartaee/cts-base:0.1 bash -c "/opt/jwsdp-1.3/bin/startup.sh; cat"
 ```
 This would start JWSDP server inside a docker container and expose it on the <host_port> making the JWSDP server available at `http://localhost:<host_port>`(for eg: `http://localhost:8080`)
 Set the environment variable for UDDI Registry URL as follows:
@@ -82,7 +82,7 @@ export UDDI_REGISTRY_URL="http://localhost:<host_port>/RegistryServer/
 
 4. If Javamail server related tests(these tests are under suites - javamail, samples, servlet) need to be run, and no mail server is available for testing, then the mail server can be started using the cts-mailserver docker image (it internally uses Apache James Mailserver) as follows:
 ```
-docker run --rm -it -p 1025:25 -p 1143:143 anajosep/cts-mailserver:0.1 bash -c "/root/startup.sh"
+docker run --rm -it -p 1025:25 -p 1143:143 jakartaee/cts-mailserver:0.1 bash -c "/root/startup.sh"
 ```
 This would start the mail server and expose it through ports 1025 and 1143. The mail user name is "user01@james.local". 
 set the Environment variable `MAIL_USER` to `user01@james.local`
