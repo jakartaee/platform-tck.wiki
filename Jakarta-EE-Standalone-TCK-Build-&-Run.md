@@ -3,7 +3,7 @@
 # Steps to build a Standalone TCK
 
 
-## Set the following environment variables
+## 1. Set the following environment variables
          export BASEDIR=<local directory where Jakarta EE TCK bundle is checked out>
          export GF_HOME=<latest glassfish home directory> (GF_HOME is used in TCK build process to obtain API jars in the glassfish bunlde)
          export ANT_HOME=<Ant Home Path>
@@ -13,7 +13,7 @@
                                           -Djavax.xml.accessExternalStylesheet=all \
                                           -Djavax.xml.accessExternalSchema=all \
                                           -Djavax.xml.accessExternalDTD=file,http, https"
-## Build the TCK jar and required library files
+## 2. Build the TCK jar and required library files
         ant -f $BASEDIR/install/<technology>/bin/build.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/install/<technology>/bin $TCK_SPECIFIC_PROPS clean.all build.all.jars 
 
 where  technology can be any of of the list:  
@@ -80,7 +80,7 @@ $TCK_SPECIFIC_PROPS varies for tcks as below:
        $TCK_SPECIFIC_PROPS="-Dwebcontainer.home=$BASEDIR/glassfish5/glassfish -Dwebcontainer.home.ri=$BASEDIR/glassfish5/glassfish -Ddeliverable.version=2.3"
 
 
-## Compile all test files related to the technology
+## 3. Compile all test files related to the technology
 
      ant -f $BASEDIR/install/<technology>/bin/build.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/<technology>/bin/ $TCK_SPECIFIC_PROPS -Dbasedir=$BASEDIR/install/$tck/bin -Djava.endorsed.dirs=$GF_HOME/glassfish5/glassfish/modules/endorsed build.all
 
@@ -92,7 +92,7 @@ For JAXRPC TCK copy ant-props library
     ant -f $BASEDIR/install/<technology>/bin/build.jaxrpc.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/install/<technology>/bin $TCK_SPECIFIC_PROPS -Djava.endorsed.dirs=$BASEDIR/glassfish5/glassfish/modules/endorsed buildall
 
 
-## Build the TCK bundle.
+## 4. Build the TCK bundle.
 
       copy the dtds to the tck doc directory
       cp $BASEDIR/internal/docs/dtd/*.dtd $BASEDIR/internal/docs/<technology>/
@@ -103,3 +103,25 @@ For jaxrpc tck,
 
       $DOC_SPECIFIC_PROPS="-propertyfile $BASEDIR/install/jaxrpc/bin/build.properties -Dts.home=$BASEDIR -Ddeliverable.version=1.1 -Ddeliverable.class=com.sun.ts.lib.deliverable.jaxrpc.JAXRPCDeliverable" 
 
+
+# TCKs and Glassfish Jars required to Build them
+
+
+| TCK            | GlassFish Jars    | 
+| ---------------|:-----------------:|
+| JAXR     | jakarta.xml.bind-api.jar, endorsed/webservices-api-osgi.jar, jakarta.xml.registry-api.jar, webservices-osgi.jar, jaxb-osgi.jar, jakarta.servlet-api.jar |
+| JAXRPC     | webservices-osgi.jar, jakarta.xml.rpc-api.jar, jakarta.servlet-api.jar, jakarta.mail.jar, jaxb-osgi.jar, jakarta.ejb-api.jar |
+| JTA     | jakarta.transaction-api.jar, jakarta.servlet-api.jar |
+| JSF     | cdi-api.jar, jakarta.servlet.jsp.jstl-api.jar, jakarta.inject.jar, jakarta.faces.jar, jakarta.servlet.jsp-api.jar, jakarta.servlet-api.jar, jakarta.el.jar |
+| JSONP     | jakarta.json.jar, jakarta.json.bind-api.jar, jakarta.json.jar |
+| JSONB     | jakarta.json.jar, jakarta.json.bind-api.jar, jakarta.json.jar, jakarta.json.jar, jakarta.inject.jar, jakarta.servlet-api.jar |
+| JAXRS     | jakarta.json.jar, jakarta.json.bind-api.jar, jakarta.json.jar, jsonp-jaxrs.jar, jakarta.ws.rs-api.jar, jsonp-jaxrs.jar, endorsed/jakarta.annotation-api.jar, jakarta.json.jar, jakarta.ejb-api.jar, jakarta.interceptor-api.jar, jakarta.servlet-api.jar, cdi-api.jar, jakarta.inject.jar, validation-api.jar, bean-validator.jar |
+| WEBSOCKET     | jakarta.websocket-api.jar, jakarta.servlet-api.jar, jakarta.inject.jar, cdi-api.jar |
+| SECURITYAPI     | endorsed/jakarta.annotation-api.jar, jakarta.servlet-api.jar, jakarta.inject.jar, jakarta.security.enterprise-api.jar, cdi-api.jar, jakarta.faces.jar, jakarta.security.auth.message-api.jar, jakarta.ejb-api.jar, jakarta.interceptor-api.jar |
+| EL     | jakarta.el.jar |
+| CONCURRENCY     | jakarta.enterprise.concurrent-api.jar, jakarta.servlet-api.jar, jakarta.ejb-api.jar, jta.jar, jakarta.enterprise.deploy-api.jar |
+| JACC     | jakarta.jms-api.jar, security.jar, jakarta.servlet-api.jar, jakarta.security.jacc-api.jar, jakarta.ejb-api.jar, jakarta.persistence.jar, jakarta.interceptor-api.jar, jakarta.mail.jar, jakarta.transaction-api.jar, jakarta.servlet.jsp-api.jar |
+| JMS     | jakarta.jms-api.jar |
+| JPA     | jakarta.persistence.jar |
+| SAAJ     | jakarta.servlet-api.jar, jakarta.ejb-api.jar,  |
+| SERVLET     | jakarta.annotation-api.jar, jakarta.servlet-api.jar |
