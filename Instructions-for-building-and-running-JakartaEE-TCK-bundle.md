@@ -59,7 +59,7 @@ _Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/
 2. Set the following environment variables
 ```
      export CTS_HOME=/directory/where/jakartaeetck/bundle/was/extracted
-     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/EE4J_8/lastSuccessfulBuild/artifact/bundles/glassfish.zip
+     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/lastSuccessfulBuild/artifact/bundles/glassfish.zip
      export PROFILE=full
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
