@@ -6,7 +6,7 @@
 
 ## Steps to build the bundle
 1. Clone the [https://github.com/eclipse-ee4j/jakartaee-tck](jakartaee-tck) repository to your local directory.
-2. Edit the properties in jakartaee-tck/install/j2ee/bin/ts.jte. The default values in ts.jte file would work with the latest released version of the GlassFish build. If you are compiling it against a different JavaEE 8 compliant server, you need to adjust the below properties accordingly.
+2. Edit the properties in jakartaee-tck/install/jakartaee/bin/ts.jte. The default values in ts.jte file would work with the latest released version of the GlassFish build. If you are compiling it against a different JavaEE 8 compliant server, you need to adjust the below properties accordingly.
 ```
 javaee.home=
 javaee.home.ri=
@@ -20,7 +20,7 @@ sigTestClasspath=
 3. Set the following environment variables
 ```
      export WORKSPACE=/cloned/directory/for/jakartaee-tck
-     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/5.1.0-BRANCH/lastSuccessfulBuild/artifact/bundles/glassfish.zip
+     export GF_BUNDLE_URL=http://download.eclipse.org/glassfish/glassfish-5.1.0.zip
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
@@ -41,10 +41,10 @@ _If GF_HOME is not set it defaults to BASEDIR, where the GlassFish downloaded fr
 $WORKSPACE/docker/build_jakartaeetck.sh
 ```
 
-_Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/install/j2ee/bin/ts.jte based on GF_HOME, while report.dir and work.dir are set to paths based on BASEDIR_
+_Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/install/jakartaee/bin/ts.jte based on GF_HOME, while report.dir and work.dir are set to paths based on BASEDIR_
 
 5. If the build is successful, the Jakarta EE TCK bundle would be available at the below location.
-`$WORKSPACE/release/JAVAEE_BUILD/latest/javaeetck-8.0_<date>.zip`
+`$WORKSPACE/release/JAKARTAEE_BUILD/latest/jakartaeetck-8.0_<date>.zip`
 
 # Run instructions - JakartaEE TCK Bundle
 ## System Requirements
@@ -59,7 +59,7 @@ _Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/
 2. Set the following environment variables
 ```
      export CTS_HOME=/directory/where/jakartaeetck/bundle/was/extracted
-     export GF_BUNDLE_URL=https://jenkins.eclipse.org/glassfish/job/glassfish/job/master/lastSuccessfulBuild/artifact/bundles/glassfish.zip
+     export GF_BUNDLE_URL=http://download.eclipse.org/glassfish/glassfish-5.1.0.zip
      export PROFILE=full
      export ANT_HOME=/path/to/apache-ant
      export JAVA_HOME=/path/to/jdk8
