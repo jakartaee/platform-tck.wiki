@@ -158,8 +158,10 @@ Execute "$WORKSPACE/docker/build_jakartaeetck.sh all" to build all the standalon
 
 ## 2. Execute $WORKSPACE/docker/{tck}tck.sh 
 
-to run the standalone TCK
+to run the standalone TCK. This expects the directory ${WORKSPACE}/standalone-bundles/ to have standalone TCK bundle.
 
 where  tck can be any of the below list 
 
         jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
+
+Please note , for jaxrtck.sh it requires the jwsdp installed at /opt/jwsdp-1.3/
