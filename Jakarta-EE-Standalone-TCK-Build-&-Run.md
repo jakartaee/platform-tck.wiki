@@ -104,6 +104,16 @@ For jaxrpc tck,
       $DOC_SPECIFIC_PROPS="-propertyfile $BASEDIR/install/jaxrpc/bin/build.properties -Dts.home=$BASEDIR -Ddeliverable.version=1.1 -Ddeliverable.class=com.sun.ts.lib.deliverable.jaxrpc.JAXRPCDeliverable" 
 
 
+## 5. Alternatively the $WORKSPACE/docker/build_standalonetck.sh script can be used to build the standalone TCKs. Follow after step 1
+
+eg: $WORKSPACE/docker/build_jakartaeetck.sh <technology>
+
+where  technology can be any of the below list 
+
+        jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
+
+Execute $WORKSPACE/docker/build_jakartaeetck.sh all to build all the standalone TCKs
+
 # TCKs and Glassfish Jars required to Build them
 
 
@@ -125,3 +135,26 @@ For jaxrpc tck,
 | JPA     | jakarta.persistence.jar |
 | SAAJ     | jakarta.servlet-api.jar, jakarta.ejb-api.jar,  |
 | SERVLET     | jakarta.annotation-api.jar, jakarta.servlet-api.jar |
+
+
+
+
+
+# Steps to Run a Standalone TCK
+
+## 1. Set the following environment variables
+         export BASEDIR=<local directory where Jakarta EE TCK bundle is checked out>
+         export GF_HOME=<latest glassfish home directory> (GF_HOME is used in TCK build process to obtain API jars in the glassfish bunlde)
+         export ANT_HOME=<Ant Home Path>
+         export JAVA_HOME=<JDK 8>
+         export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
+         export ANT_OPTS="-Djava.endorsed.dirs=${GF_HOME}/glassfish5/glassfish/modules/endorsed \
+                                          -Djavax.xml.accessExternalStylesheet=all \
+                                          -Djavax.xml.accessExternalSchema=all \
+                                          -Djavax.xml.accessExternalDTD=file,http, https"
+
+## 2. Execute $WORKSPACE/docker/<tck>tck.sh to run the standalone TCK
+
+where  tck can be any of the below list 
+
+        jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
