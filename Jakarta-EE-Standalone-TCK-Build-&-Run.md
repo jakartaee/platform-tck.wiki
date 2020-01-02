@@ -106,15 +106,16 @@ For jaxrpc tck,
 
 ## 5. Alternate method: 
 
-Execute the $WORKSPACE/docker/build_standalonetck.sh script can be used to build the standalone TCKs. Follow after step 1
+Execute the $WORKSPACE/docker/build_standalonetck.sh script to build the standalone TCKs. Follow after step 1
 
-eg: $WORKSPACE/docker/build_jakartaeetck.sh <technology>
+      $WORKSPACE/docker/build_jakartaeetck.sh <technology>
 
 where  technology can be any of the below list 
 
         jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
 
-Execute $WORKSPACE/docker/build_jakartaeetck.sh all to build all the standalone TCKs
+Execute "$WORKSPACE/docker/build_jakartaeetck.sh all" to build all the standalone TCKs in Jakarta EE TCK repo
+
 
 # TCKs and Glassfish Jars required to Build them
 
