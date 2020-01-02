@@ -104,7 +104,9 @@ For jaxrpc tck,
       $DOC_SPECIFIC_PROPS="-propertyfile $BASEDIR/install/jaxrpc/bin/build.properties -Dts.home=$BASEDIR -Ddeliverable.version=1.1 -Ddeliverable.class=com.sun.ts.lib.deliverable.jaxrpc.JAXRPCDeliverable" 
 
 
-## 5. Alternatively the $WORKSPACE/docker/build_standalonetck.sh script can be used to build the standalone TCKs. Follow after step 1
+## 5. Alternate method: 
+
+Execute the $WORKSPACE/docker/build_standalonetck.sh script can be used to build the standalone TCKs. Follow after step 1
 
 eg: $WORKSPACE/docker/build_jakartaeetck.sh <technology>
 
@@ -153,7 +155,9 @@ Execute $WORKSPACE/docker/build_jakartaeetck.sh all to build all the standalone 
                                           -Djavax.xml.accessExternalSchema=all \
                                           -Djavax.xml.accessExternalDTD=file,http, https"
 
-## 2. Execute $WORKSPACE/docker/<tck>tck.sh to run the standalone TCK
+## 2. Execute $WORKSPACE/docker/{tck}tck.sh 
+
+to run the standalone TCK
 
 where  tck can be any of the below list 
 
