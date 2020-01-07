@@ -4,16 +4,28 @@
 
 
 ## 1. Set the following environment variables
-         export BASEDIR=<local directory where Jakarta EE TCK bundle is checked out>
+         export WORKSPACE=<local directory where Jakarta EE TCK bundle is checked out>
+         export BASEDIR=<WORKSPACE>
          export GF_HOME=<latest glassfish home directory> (GF_HOME is used in TCK build process to obtain API jars in the glassfish bunlde)
          export ANT_HOME=<Ant Home Path>
          export JAVA_HOME=<JDK 8>
-         export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
-         export ANT_OPTS="-Djava.endorsed.dirs=${GF_HOME}/glassfish5/glassfish/modules/endorsed \
-                                          -Djavax.xml.accessExternalStylesheet=all \
-                                          -Djavax.xml.accessExternalSchema=all \
-                                          -Djavax.xml.accessExternalDTD=file,http, https"
-## 2. Build the TCK jar and required library files
+         export M2_HOME=<apache-maven 3.x.x>
+         export PATH=$M2_HOME/bin:$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
+         
+## 2. Execute $WORKSPACE/docker/build_standalonetck.sh script to build the standalone TCKs. 
+
+      $WORKSPACE/docker/build_jakartaeetck.sh <technology>
+
+where  <technology> can be any of the below list 
+
+        jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
+
+Execute "$WORKSPACE/docker/build_jakartaeetck.sh all" to build all the standalone TCKs in Jakarta EE TCK repo
+
+
+# Major commands executed to build a Standalone TCK bundle (from docker/build_jakartaeetck.sh)
+
+## 1. Build the TCK jar and required library files
         ant -f $BASEDIR/install/<technology>/bin/build.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/install/<technology>/bin $TCK_SPECIFIC_PROPS clean.all build.all.jars 
 
 where  technology can be any of of the list:  
@@ -80,7 +92,7 @@ $TCK_SPECIFIC_PROPS varies for tcks as below:
        $TCK_SPECIFIC_PROPS="-Dwebcontainer.home=$BASEDIR/glassfish5/glassfish -Dwebcontainer.home.ri=$BASEDIR/glassfish5/glassfish -Ddeliverable.version=2.3"
 
 
-## 3. Compile all test files related to the technology
+## 2. Compile all test files related to the technology
 
      ant -f $BASEDIR/install/<technology>/bin/build.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/<technology>/bin/ $TCK_SPECIFIC_PROPS -Dbasedir=$BASEDIR/install/$tck/bin -Djava.endorsed.dirs=$GF_HOME/glassfish5/glassfish/modules/endorsed build.all
 
@@ -92,7 +104,7 @@ For JAXRPC TCK copy ant-props library
     ant -f $BASEDIR/install/<technology>/bin/build.jaxrpc.xml -Ddeliverabledir=<technology> -Dbasedir=$BASEDIR/install/<technology>/bin $TCK_SPECIFIC_PROPS -Djava.endorsed.dirs=$BASEDIR/glassfish5/glassfish/modules/endorsed buildall
 
 
-## 4. Build the TCK bundle.
+## 3. Build the TCK bundle.
 
       copy the dtds to the tck doc directory
       cp $BASEDIR/internal/docs/dtd/*.dtd $BASEDIR/internal/docs/<technology>/
@@ -104,20 +116,8 @@ For jaxrpc tck,
       $DOC_SPECIFIC_PROPS="-propertyfile $BASEDIR/install/jaxrpc/bin/build.properties -Dts.home=$BASEDIR -Ddeliverable.version=1.1 -Ddeliverable.class=com.sun.ts.lib.deliverable.jaxrpc.JAXRPCDeliverable" 
 
 
-## 5. Alternate method: 
 
-Execute the $WORKSPACE/docker/build_standalonetck.sh script to build the standalone TCKs. Follow after step 1
-
-      $WORKSPACE/docker/build_jakartaeetck.sh <technology>
-
-where  technology can be any of the below list 
-
-        jaxr, jsonp, jsonb, jaxrs, websocket, el, concurrency, connector, jacc, jaspic, caj, jms, jsp, jstl, jaxws, saaj, servlet, jsf, securityapi, jaxrpc, jpa, jta 
-
-Execute "$WORKSPACE/docker/build_jakartaeetck.sh all" to build all the standalone TCKs in Jakarta EE TCK repo
-
-
-# TCKs and Glassfish Jars required to Build them
+# TCKs and the Glassfish Jars required to Build them
 
 
 | TCK            | GlassFish Jars    | 
