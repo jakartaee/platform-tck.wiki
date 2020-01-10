@@ -1,3 +1,5 @@
+This wiki needs to be updated as some of the jobs mentioned in this wiki have been renamed.
+
 # Jakarta EE TCK Jenkins jobs
 Jakarta EE TCK jobs uses the Jenkins OSS customized by the Eclipse Foundation team hosted at [https://ci.eclipse.org/jakartaee-tck/](https://ci.eclipse.org/jakartaee-tck/) for the various build, release and run jobs. It uses the Jenkins pipeline setup based on the [Jenkinsfile](https://github.com/eclipse-ee4j/jakartaee-tck/blob/master/Jenkinsfile) checked into the Jakarta EE TCK Github repository for running all kinds of jobs. The pipeline job is parameterized, which can take in multiple inputs from the user or upstream jobs and execute the required build/run stages in the pipeline. Various upstream jobs are created in the CJE instance which in turn use this Jenkins pipeline in master branch to trigger various kinds of jobs by passing appropriate input parameters.
 
