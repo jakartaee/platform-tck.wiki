@@ -12,6 +12,58 @@ Currently CTS (as of 8.0.2 Jakarta EE) uses same install base of JDK for running
 
 {{{* Complete end to end testing of CTS and TCK for regression - 5}}}
 
+Interop tests affected due to separation of JDK, are as follows:
+
+* {{{com.sun.ts.tests.interop.csiv2.ac_ssl_ssln_upr_noid.forward	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ac_ssl_ssln_upr_noid.reverse	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ac_ssl_sslr_upn_noid.forward	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ac_ssl_sslr_upn_noid.reverse	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_ssln_upn_anonid.forward	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_ssln_upn_ccid.forward	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_ssln_upn_upid.forward	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_sslr_upn_anonid.forward	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_sslr_upn_ccid.forward	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssl_sslr_upn_upid.forward	 }}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssln_ssln_upn_anonid.forward	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssln_ssln_upn_ccid.forward	}}}
+* {{{com.sun.ts.tests.interop.csiv2.ew_ssln_ssln_upn_upid.forward		 }}}
+* {{{com.sun.ts.tests.interop.ejb.entity.bmp.clientviewtest		 }}}
+* {{{com.sun.ts.tests.interop.ejb.entity.cmp.clientviewtest		 }}}
+* {{{com.sun.ts.tests.interop.ejb.entity.cmp20.clientviewtest	 }}}
+* {{{com.sun.ts.tests.interop.ejb.session.stateful.bean2beanmultijartest		 }}}
+* {{{com.sun.ts.tests.interop.ejb.session.stateful.clientviewtest		 }}}
+* {{{com.sun.ts.tests.interop.ejb.session.stateful.exceptionerrortest	 }}}
+* {{{com.sun.ts.tests.interop.ejb.session.stateful.handletest}}}
+* {{{com.sun.ts.tests.interop.ejb.session.stateless.clientviewtest	 }}}
+* {{{com.sun.ts.tests.interop.integration.jspejbjdbc}}}
+* {{{com.sun.ts.tests.interop.integration.servletejbjdbc }}}
+* {{{com.sun.ts.tests.interop.naming.cosnamingNoSSL		 }}}
+* {{{com.sun.ts.tests.interop.rmiiiop.marshaltests		 }}}
+* {{{com.sun.ts.tests.interop.rmiiiop.objecttests		 }}}
+* {{{com.sun.ts.tests.interop.security.appclient.bmp		 }}}
+* {{{com.sun.ts.tests.interop.security.appclient.cmp	 }}}
+* {{{com.sun.ts.tests.interop.security.appclient.stateful		 }}}
+* {{{com.sun.ts.tests.interop.security.appclient.stateless	 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.bmp	 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.bmprunas		 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.cmp	 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.cmprunas		 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.sfrunas		 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.slrunas	 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.stateful		 }}}
+* {{{com.sun.ts.tests.interop.security.ejbclient.stateless	 }}}
+* {{{com.sun.ts.tests.interop.security.webclient.propagation	 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.bm.TxBM_GlobalSingle		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.bm.TxNS_GlobalSingle		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.bm.TxN_GlobalSingle	 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.bm.TxRN_GlobalSingle	 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxM_Single	 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxNS_Single		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxN_Single		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxRN_Single		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxR_Single		 }}}
+* {{{com.sun.ts.tests.interop.tx.session.stateful.cm.TxS_Single		 }}}
+* {{{com.sun.ts.tests.interop.tx.webclient.jsp}}}
 
 
 
