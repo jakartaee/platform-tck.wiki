@@ -1,0 +1,13 @@
+Currently CTS (as of 8.0.2 Jakarta EE) uses same install base of JDK for running both VI and RI, even though separate java invocation is used for VI and RI. CTS uses JAVA_HOME variable for test case execution with RI. For separation of the JDK install, based on RI and VI. We have identified following task for completion of JDK separation and estimates:
+
+{{{* <JAKARTAEE_TCK>/bin/ts.jte changes to use RI_JAVA_HOME with RI exec commands and unit testing -3}}}
+{{{* run script changes to add AS_JAVA point to RI_JAVA_HOME and unit testing - 2}}}
+{{{* CTS run script will add AS_JAVA variable with RI_JAVA_HOME variable value in <GLASSFISH_HOME>/glassfish/config/asenv.conf file -2}}}
+{{{* unit test changes with local env and with execution of all tests for CTS (to check regression) - 2}}}
+{{{* create new Jenkins jobs for interop test with separate RI_JAVA_HOME and JAVA_HOME - 3}}}
+{{{* Complete end to end testing of CTS and TCK for regression - 5}}}
+
+
+
+
+PS: these doesn't include changes for JDK 11 (since glassfish doesn't support JDK 11).
