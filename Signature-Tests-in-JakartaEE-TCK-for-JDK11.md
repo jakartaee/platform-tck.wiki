@@ -2,10 +2,10 @@
 
 ### Setup:
 
-*     Download & extract Glassfish 5.1.0 as /tmp/glassfish5 (http://download.eclipse.org/glassfish/glassfish-5.1.0.zip) 
-*     Checkout Jakarta EE TCK master branch "git clone https://github.com/eclipse-ee4j/jakartaee-tck.git " as /tmp/cts_work/jakartaee-tck which will have the signature file generation scripts and the latest sigtest.jar & sigtestdev.jar in lib/
-*     set JAVA_HOME to Jdk11 
-*     jimage extract $JAVA_HOME/lib/modules to JDK11_CLASSES
+*      Download & extract Glassfish 5.1.0 as /tmp/cts_work/glassfish5 (http://download.eclipse.org/glassfish/glassfish-5.1.0.zip) 
+*      Checkout Jakarta EE TCK master branch "git clone https://github.com/eclipse-ee4j/jakartaee-tck.git " as /tmp/cts_work/jakartaee-tck which will have the signature file generation scripts and the latest sigtest.jar & sigtestdev.jar in lib/
+*      set JAVA_HOME to Jdk11 
+*      jimage extract $JAVA_HOME/lib/modules to JDK11_CLASSES
 
 ### Environment variables:
 
