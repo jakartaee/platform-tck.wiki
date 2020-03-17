@@ -1,9 +1,11 @@
-## How to generate the signature files using the Java EE RI (GlassFish) with JDK11.
+## How to generate the signature files for all Jakartaee-TCKs using the Java EE RI (GlassFish) with JDK11.
 
 ### Setup:
 
-*      Download & extract Glassfish 5.1.0 as /tmp/glassfish5 (Get the glassfish RI bundle with the latest jars integrated) 
-*      Checkout Jakarta EE TCK master branch "git clone https://github.com/eclipse-ee4j/jakartaee-tck.git " as /tmp/cts_work/jakartaee-tck which will have the signature file generation scripts and the latest sigtest.jar & sigtestdev.jar in lib/ (YTD : update the sigtest.jar & sigtestdev.jar in the jakartaee-tck repo).
+*      Download & extract Glassfish 5.1.0 as /tmp/glassfish5 
+(Get the glassfish RI bundle with the latest jars integrated) 
+*      Checkout Jakarta EE TCK master branch "git clone https://github.com/eclipse-ee4j/jakartaee-tck.git " as /tmp/cts_work/jakartaee-tck 
+which will have the signature file generation scripts and the latest sigtest.jar & sigtestdev.jar in lib/ (YTD : update the sigtest.jar & sigtestdev.jar in the jakartaee-tck repo).
 *      set JAVA_HOME to Jdk11 
 *      jimage extract $JAVA_HOME/lib/modules to JDK11_CLASSES
 
@@ -28,5 +30,4 @@ Note : jakarta.activation-api-1.2.2.jar can be downloaded separately from https:
 
 The ${TS_HOME}/src/com/sun/ts/tests/signaturetest/signature-repository will have the new signature files with _se11 suffix.
 
-
-The same procedure can be used to generate new signature tests for JDK8, by appropriately changing the JAVA_HOME & classpath with rt.jar 
+The signature files for individual TCKs can also be generated using the .map file in ${TS_HOME}/install/{tck}/bin
