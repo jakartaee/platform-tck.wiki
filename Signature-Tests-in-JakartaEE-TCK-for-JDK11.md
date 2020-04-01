@@ -30,4 +30,4 @@ The ${TS_HOME}/src/com/sun/ts/tests/signaturetest/signature-repository will have
 
 The signature files for individual TCKs can also be generated using the .map file in ${TS_HOME}/install/{tck}/bin
 
-The 
+The similar steps can be used to generate the signature files for JDK8 using sig-test_se8.map file. with a change in sigTestClasspath=${pathsep}${s1as_modules}/jakarta.jakartaee-api-9.0.0-RC1.jar${pathsep}${JAVA_HOME}/jre/lib/rt.jar${pathsep}${JAVA_HOME}/jre/lib/jce.jar
