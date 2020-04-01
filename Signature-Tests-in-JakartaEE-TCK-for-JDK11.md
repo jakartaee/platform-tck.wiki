@@ -1,4 +1,4 @@
-## How to generate the signature files for all Jakartaee-TCKs using the API combined jar with JDK11.
+## How to generate the signature files for technologies in Jakartaee-TCK using the combined API jar with JDK11.
 
 ### Setup:
 
