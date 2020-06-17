@@ -40,8 +40,6 @@ There are 2 kinds of TCK bundles that gets created from the Jenkins Jobs. They a
    * ditck-porting
    * bvtck-porting
    * debugging-support-for-other-languages-tck
-   * javamail-tck
-   * jaf-tck
    * jaxb-tck
 
 ## Job Summary
@@ -103,8 +101,6 @@ The downstream pipeline jobs triggered by this job are:
     * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/)
     * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/)
     * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/)
-    * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/)
-    * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/)
     * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/)
 
 * [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
@@ -115,8 +111,6 @@ The downstream pipeline jobs triggered by this job are:
     * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/)
     * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/)
     * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/)
-    * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/)
-    * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/)
     * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/)
 
 * [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
@@ -135,9 +129,7 @@ The pipeline jobs that are triggered by the upstream jobs are mentioned below :
  * [cditck-porting](https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/) : This CDI porting TCK job corresponds to the Jenkinsfile at [cditck repo](https://github.com/eclipse-ee4j/cditck-porting/) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
  * [ditck-porting](https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/) : This Dependency Injection porting TCK job corresponds to the Jenkinsfile at [ditck repo](https://github.com/eclipse-ee4j/ditck-porting) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
  * [debugging-support-for-other-languages-tck](https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/) : This debugging-support-for-other-languages-tck job corresponds to the Jenkinsfile at [debugging-support-for-other-languages-tck repo](https://github.com/eclipse-ee4j/debugging-support-for-other-languages-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
- * [jaf-tck](https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/) : This jaf TCK job corresponds to the Jenkinsfile at [jaftck repo](https://github.com/eclipse-ee4j/jaf-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
- * [javamail-tck](https://ci.eclipse.org/jakartaee-tck/job/javamail-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [javamailtck repo](https://github.com/eclipse-ee4j/javamail-tck) and is triggered by [standalonetck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run/) and [standalonetck-nightly-build-run-web](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-nightly-build-run-web/)
- * [jaxb-tck](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/) : This javamail TCK job corresponds to the Jenkinsfile at [jaxb-tck repo](https://github.com/eclipse-ee4j/jaxb-tck) and is triggered by [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
+ * [jaxb-tck](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/) : This TCK job corresponds to the Jenkinsfile at [jaxb-tck repo](https://github.com/eclipse-ee4j/jaxb-tck) and is triggered by [jaxb-tck-nightly-build-run](https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck-nightly-build-run/)
  * [jakartaee-tck](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/) : This jakartaee-tck job corresponds to the Jenkinsfile at [jakartaee-tck repo](https://github.com/eclipse-ee4j/jakartaee-tck) 
    This is triggered by below jobs:
    * [jakartaeetck-nightly-run](https://ci.eclipse.org/jakartaee-tck/job/jakartaeetck-nightly-run/) for jakartaee-tck full profile run
