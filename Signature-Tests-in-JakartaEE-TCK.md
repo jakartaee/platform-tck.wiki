@@ -1,6 +1,6 @@
 ## How to generate the signature files for technologies in Jakartaee-TCK using the API jars in Glassfish.
 
-##JDK8
+## JDK8
 
 ### Setup:
 
@@ -29,7 +29,7 @@ If any errors with packages missing, the corresponding api jar should be added t
 The ${TS_HOME}/src/com/sun/ts/tests/signaturetest/signature-repository will have the new signature files with _se8 suffix.
 
 
-##JDK11
+## JDK11
 
 ### Setup:
 
