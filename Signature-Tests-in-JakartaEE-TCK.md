@@ -37,12 +37,12 @@ The ${TS_HOME}/src/com/sun/ts/tests/signaturetest/signature-repository will have
 *      Download Glassfish6 (to use the latest api jars) : https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-M1.zip , extract as /tmp/glassfish6
 *      set JAVA_HOME to Jdk11
 *      jimage extract $JAVA_HOME/lib/modules to JDK11_CLASSES
-       mkdir -p $JAVA_HOME/extract/classes
-       jimage extract --dir $JAVA_HOME/extract/classes $JAVA_HOME/lib/modules
+       Commands : mkdir -p $JAVA_HOME/extract/classes
+                  jimage extract --dir $JAVA_HOME/extract/classes $JAVA_HOME/lib/modules
 
 ### Environment variables:
 
-*     JAVA_HOME to Jdk8, ANT_HOME, PATH=$JAVA_HOME/bin:$ANT_HOME/bin:$PATH
+*     JAVA_HOME to Jdk11, ANT_HOME, PATH=$JAVA_HOME/bin:$ANT_HOME/bin:$PATH
 *     TS_HOME=/tmp/jakartaee-tck
 *     s1as_modules=/tmp/glassfish6/glassfish/modules
 *     pathsep=:
