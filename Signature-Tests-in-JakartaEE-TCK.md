@@ -48,7 +48,6 @@ The ${TS_HOME}/src/com/sun/ts/tests/signaturetest/signature-repository will have
 *     pathsep=:
 *     JDK11_CLASSES=$JAVA_HOME/extract/classes
 *     sigtest_classes="${TS_HOME}/lib/sigtest.jar:${JDK11_CLASSES}"
-*     s1as_modules="${AS_HOME}/modules"
 *     tckjarname=<api jar name in Glassfish modules, eg: jakarta.jms-api.jar>
 *     sigTestClasspath=${pathsep}${s1as_modules}/${tckjarname}${pathsep}${JDK11_CLASSES}/java.base${pathsep}${JDK11_CLASSES}/java.logging${pathsep}${JDK11_CLASSES}/java.xml${pathsep}${JDK11_CLASSES}/java.desktop${pathsep}${JDK11_CLASSES}/java.instrument${pathsep}${JDK11_CLASSES}/java.transaction.xa${pathsep}${JDK11_CLASSES}/java.naming${pathsep}${JDK11_CLASSES}/java.sql${pathsep}${JDK11_CLASSES}/java.rmi${pathsep}${JDK11_CLASSES}/java.management
 
