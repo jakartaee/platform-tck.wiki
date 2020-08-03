@@ -3,7 +3,7 @@ The set of instructions provided below is tested with Linux platform only, with 
     1. Pull CTS Tools source to a local directory, let this be BASE_DIR
        git clone https://github.com/eclipse-ee4j/jakartaee-tck-tools
 
-    2. Download the CTS bundle and extract to a local directory. Let this local directory be TS_HOME
+    2. Download the CTS bundle from [here](http://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9/nightly/jakartaeetck-9.0.0.zip) and extract to a local directory. Let this local directory be TS_HOME
 
     3. Set the following environment variables
         export JAVA_HOME=<>
