@@ -1,3 +1,3 @@
-Welcome to the jakartaee-tck wiki!
+# Welcome to the Jakarta EE Platform TCK (quick quick) wiki!
 
-[Jakarta EE TCK - Build and Run Instructions](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Instructions-for-building-and-running-JakartaEE-TCK-bundle)
+## [Jakarta EE 9](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9)
