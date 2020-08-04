@@ -1,10 +1,10 @@
 ## Jakarta EE 9 related
-[APIs changes - what's required? what's allowed](https://www.eclipse.org/lists/jakarta.ee-community/msg01611.html)
+[Making Jakarta SPEC APIs changes, the requirements and what is allowed](https://www.eclipse.org/lists/jakarta.ee-community/msg01611.html)
 
-## For committers
+## [Jakarta EE Platform TCK CI environment](https://ci.eclipse.org/jakartaee-tck)
 
-### Create a CI-Jenkins bug requesting help
-https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Community&component=CI-Jenkins
+### To create a CI-Jenkins bug requesting help, click on the below link
+[To create a bug asking for help with a Platform TCK Jenkins CI problem, click here.](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Community&component=CI-Jenkins)
 
 ## Jenkins links
 
