@@ -9,7 +9,7 @@
 
 ## Web Profile TCK results from [date eftl-jakartaeetck-run-web-900/20/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/20/junit-reports-with-handlebars/testSuitesOverview.html)
 | test group      | failure count | issue link(s) |
-| ----------- | ----------- | |
+| ----------- | ----------- | ------------ |
 | ?      | ?       | |
 | ?      | ?       | |
 | ?      | ?       | | 
