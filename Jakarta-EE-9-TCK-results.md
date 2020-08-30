@@ -31,7 +31,7 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-08-23
 | jpa      | 1878       | |
 | jstl      | 85       | |
 | samples      | 1       | |
-| CDI porting kit | 116 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
+| CDI porting kit | 47 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
 
 
 ## Platform TCK Standalone build/run from [date jakartaee-tck/job/eftl-standalonetck-certification](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/?)
