@@ -1,6 +1,25 @@
 # Count/link of the recent test failures
 
 
+## Web Profile TCK results from [eftl-jakartaeetck-run-web-900/25/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/25/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/26/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/26/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Web Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-08-30.zip
+
+All tests in platform TCK now passes in web profile mode.
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ------------ |
+| CDI porting kit | 47 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
+
+
+## Platform TCK Standalone build/run 
+
+All tests in standalone TCKs passes.
+
+
+## past results are below
+Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
 
 ## Full Platform TCK results from [eftl-jakartaeetck-run-900/23/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/23/junit-reports-with-handlebars/testSuitesOverview.html)
 
@@ -40,5 +59,3 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-08-23
 | security api      | 5       | https://github.com/eclipse-ee4j/soteria/issues/280| 
 
 
-## past results are below
-Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
