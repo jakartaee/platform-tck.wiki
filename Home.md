@@ -4,4 +4,4 @@
 
 ## [General Links](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Links)
 
-## [https://eclipse-ee4j.github.io/jakartaee-tck/wiki/](For evaluating proposed gh-pages)
+## [For evaluating proposed gh-pages based alternative wiki.](https://eclipse-ee4j.github.io/jakartaee-tck/wiki)
