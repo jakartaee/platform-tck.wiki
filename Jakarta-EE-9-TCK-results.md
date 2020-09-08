@@ -17,8 +17,22 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
 
+### Web Profile TCK results 
 
-## Past Results
+CI Job: [eftl-jakartaeetck-run-web-900/25/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/25/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/26/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/26/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Web Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-09-06.zip
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| ejb      | 3       |   DTD update issue, related PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/474 | 
+| jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
+| signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
+| CDI porting kit | 47 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
+
+
+# Past Results
 
 Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
 
