@@ -26,7 +26,6 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-09-06
 
 | test group      | failure count | issue link(s) |
 | ----------- | ----------- | ----------- |
-| ejb      | 3       |   DTD update issue, related PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/474 | 
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
 | CDI porting kit | 47 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
