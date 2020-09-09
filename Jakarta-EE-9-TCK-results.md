@@ -13,7 +13,7 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 
 | test group      | failure count | issue link(s) |
 | ----------- | ----------- | ----------- |
-| ejb      | 3       |   DTD update issue, related PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/474 | 
+| ejb      | 3       |   DTD update issue, related PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/474 (need to remove/exclude or update the BMP/CMP tests that are failing) | 
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
 
