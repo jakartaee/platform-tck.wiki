@@ -17,6 +17,15 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
 
+
+Please note there are jpa & jaxws schema changes being made in the implementation and these tcks will have to be rerun to get the test passing.
+
+JPA suite has failures after schema changes in the tck repo. CI Job: [eftl-jakartaeetck-run-900/30/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/30/junit-reports-with-handlebars/testSuitesOverview.html) 
+ 
+| test group      | failure count | issue link(s) |
+| jpa |    | https://github.com/eclipse-ee4j/eclipselink/issues/886 | 
+
+
 ### Web Profile TCK results 
 
 CI Job: [eftl-jakartaeetck-run-web-900/27/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/27/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/28/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/28/junit-reports-with-handlebars/testSuitesOverview.html)
