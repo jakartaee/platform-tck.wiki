@@ -1,5 +1,27 @@
 # Count/link of the recent test failures
 
+## Date : 2020-09-13
+
+### Full Platform TCK results 
+
+CI Job: [eftl-jakartaeetck-run-900/31/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/31/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-900/32/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/32/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-SNAPSHOT-nightly.zip (the nightly bundle available on 13th September was used as the weekly glassfish bundle is not available)
+
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| ejb      | 3       |   DTD update issue - https://github.com/eclipse-ee4j/jakartaee-tck/pull/502 to remove the compat tests | 
+| jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
+| jpa      |     678   |   https://github.com/eclipse-ee4j/eclipselink/issues/886 | 
+
+Please note there are jaxws schema changes being made in the implementation and those tests will be rerun after the necessary changes in tcks.
+
+# Past Results
+
+Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
+
 ## Date : 2020-09-06
 
 
@@ -39,11 +61,6 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-09-06
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | signaturetest/javaee | 3   | Pending integration of resource api to glassfish, ref: https://github.com/eclipse-ee4j/jca-api/pull/108 | 
 | CDI porting kit | 47 |  https://github.com/eclipse-ee4j/glassfish/issues/23184 |
-
-
-# Past Results
-
-Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
 
 ## Date : 2020-08-30
 
