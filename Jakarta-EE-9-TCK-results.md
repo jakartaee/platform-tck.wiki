@@ -13,10 +13,11 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | ----------- | ----------- | ----------- |
 | jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Pending integration to glassfish |
 | jpa      |     678   |   https://github.com/eclipse-ee4j/eclipselink/issues/886 | 
+| webservices12      |     7   |   Awaiting gf integration of jaxws jars | 
+| webservices13      |     27   |   Awaiting gf integration of jaxws jars | 
 | jaxrs      |     19   |   Yet to analyse if regression caused by recent gf integration | 
 | jsonb      |     726   |   Yet to analyse if regression caused by recent gf integration | 
 
-Please note there are jaxws schema changes being made in the implementation and those tests will be rerun after the necessary changes in tcks.
 
 # Past Results
 
