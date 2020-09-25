@@ -15,8 +15,8 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | jpa      |     678   |   https://github.com/eclipse-ee4j/eclipselink/issues/886 | 
 | webservices12      |     7   |   Awaiting gf integration of jaxws jars | 
 | webservices13      |     27   |   Awaiting gf integration of jaxws jars | 
-| jaxrs      |     19   |   Yet to analyse if regression caused by recent gf integration | 
-| jsonb      |     726   |   https://github.com/eclipse-ee4j/glassfish/issues/23210 | 
+| jaxrs      |     19   |   Also caused by [jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) | 
+| jsonb      |     726   |   [Caused by jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) (Yasson version needs to bump to OSGi version 2.0.) | 
 
 
 # Past Results
