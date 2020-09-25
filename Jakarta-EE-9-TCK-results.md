@@ -16,7 +16,7 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | webservices12      |     7   |   Awaiting gf integration of jaxws jars | 
 | webservices13      |     27   |   Awaiting gf integration of jaxws jars | 
 | jaxrs      |     19   |   Yet to analyse if regression caused by recent gf integration | 
-| jsonb      |     726   |   Yet to analyse if regression caused by recent gf integration | 
+| jsonb      |     726   |   https://github.com/eclipse-ee4j/glassfish/issues/23210 | 
 
 
 # Past Results
