@@ -16,6 +16,20 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 | jsonb      |     726   |   [Caused by jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) (Yasson version needs to bump to OSGi version 2.0.) | 
 
 
+### Web Profile TCK results 
+
+CI Job: [eftl-jakartaeetck-run-web-900/32/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/32/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/33/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/33/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Web Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-09-27.zip
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| jsf | 7   |  https://github.com/eclipse-ee4j/mojarra/issues/4737 - Will rerun after https://github.com/eclipse-ee4j/glassfish/pull/23211 is available in glassfish build |
+| jsonb | 484  | [Caused by jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) (Yasson version needs to bump to OSGi version 2.0.) | 
+
+
+
 # Past Results
 
 Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
