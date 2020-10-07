@@ -17,10 +17,16 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 
 ### Web Profile TCK results 
 
-CI Job: [eftl-jakartaeetck-run-web-900/38/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/38/junit-reports-with-handlebars/testSuitesOverview.html) 
+CI Job: [eftl-jakartaeetck-run-web-900/38/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/38/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/39/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/39/junit-reports-with-handlebars/testSuitesOverview.html)
 
 Glassfish Web Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-10-04.zip
+
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| jsonb | 484  | [Caused by jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) (New version of Yasson coming up) | 
+
 
 
 # Past Results
