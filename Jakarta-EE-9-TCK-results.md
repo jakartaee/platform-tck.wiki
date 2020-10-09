@@ -27,7 +27,16 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-10-04
 | ----------- | ----------- | ----------- |
 | jsonb | 484  | [Caused by jakarta.json.bind.spi.JsonbProvider: Provider org.eclipse.yasson.JsonBindingProvider not found](https://github.com/eclipse-ee4j/glassfish/issues/23210) (New version of Yasson coming up) | 
 
+### Promoted Standalone TCK job runs 
 
+The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/ were used to run the below jobs
+
+CI Jobs: [eftl-standalonetck-certification/96/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/96/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-standalonetck-certification/97/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/97/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-04.zip
+
+Result : All tests pass.
 
 # Past Results
 
