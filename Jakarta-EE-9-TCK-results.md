@@ -1,5 +1,38 @@
 # Count/link of the recent test failures
 
+## Date : 2020-10-11
+
+### Full Platform TCK results 
+
+CI Job: [eftl-jakartaeetck-run-900/48/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/48/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-900/49/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/49/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-11.zip
+
+Result : All Tests Pass!
+
+### Web Profile TCK results 
+
+CI Job: [eftl-jakartaeetck-run-web-900/40/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/40/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/41/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/41/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Web Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-10-11.zip
+
+### Promoted Standalone TCK job runs 
+
+The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/ were used to run the below jobs
+
+CI Jobs: [eftl-standalonetck-certification/98/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/98/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-standalonetck-certification/99/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/99/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-11.zip
+
+Result : All Tests Pass!
+
+# Past Results
+
+Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
+
 ## Date : 2020-10-04
 
 ### Full Platform TCK results 
@@ -38,9 +71,6 @@ https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020
 
 Result : All tests pass.
 
-# Past Results
-
-Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
 
 ## Date : 2020-09-27
 
