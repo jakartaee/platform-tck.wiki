@@ -20,7 +20,13 @@ https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-10-18
 
 Result : All Tests Pass!
 
-### Promoted Standalone TCK job runs 
+### Certification of JakartaEE9 technologies using platform TCK
+
+Use the below jobs to run specific test suites in staged jakartaee9 platform tck against full & web profile glassfish bundles.
+- https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification/
+- https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification-web/
+
+### Certification using Promoted Standalone TCK job runs 
 
 The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/ were used to run the below jobs
 
