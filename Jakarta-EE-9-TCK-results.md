@@ -47,7 +47,8 @@ Result : All Tests Pass!
 
 ### JAXB-TCK certification
 
-CI Job : [Yet to fix the job](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/)
+CI Job : [eftl-jaxbtck-certification/89/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/7/)
+
 
 # Past Results
 
