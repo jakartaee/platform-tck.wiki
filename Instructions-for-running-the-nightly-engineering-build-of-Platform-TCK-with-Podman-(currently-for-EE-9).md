@@ -30,10 +30,7 @@ export PATH=/usr/lib/jvm/java-1.8.0-openjdk/bin:$PATH
 
 ## setup ANT
 ```
-wget https://downloads.apache.org/ant/binaries/apache-ant-1.10.8-bin.zip
-unzip -o apache-ant-1.10.8-bin.zip; rm -f apache-ant-1.10.8-bin.zip
-export ANT_HOME=$PWD/apache-ant-1.10.8
-export PATH=$ANT_HOME/bin:$PATH
+wget https://archive.apache.org/dist/ant/binaries/apache-ant-1.10.6-bin.zip && unzip -o apache-ant-1.10.6-bin.zip &&  rm -f apache-ant-1.10.6-bin.zip && export ANT_HOME=$PWD/apache-ant-1.10.6 && export PATH=$ANT_HOME/bin:$PATH && export PATH=$ANT_HOME/bin/:$PATH
 export ANT_OPTS="-Djavax.xml.accessExternalStylesheet=all -Djavax.xml.accessExternalSchema=all -Djavax.xml.accessExternalDTD=file,http -Duser.home=$HOME"
 wget https://repo1.maven.org/maven2/ant-contrib/ant-contrib/1.0b3/ant-contrib-1.0b3.jar
 mv ant-contrib-1.0b3.jar $ANT_HOME/lib
