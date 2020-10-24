@@ -12,8 +12,8 @@ cd /tmp/ee9
 
 ## Download/extract Platform TCK nightly build
 ```
-wget http://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9/nightly/jakartaeetck-9.0.0.zip
-unzip jakartaeetck-9.0.0.zip
+wget http://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/staged-900/jakarta-jakartaeetck-9.0.0.zip
+unzip jakarta-jakartaeetck-9.0.0.zip 
 ```
 
 ## set WORKSPACE=$PWD
