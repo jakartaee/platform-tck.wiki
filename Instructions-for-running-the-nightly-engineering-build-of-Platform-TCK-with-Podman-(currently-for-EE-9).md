@@ -29,7 +29,8 @@ export PATH=/usr/lib/jvm/java-1.8.0-openjdk/bin:$PATH
 `export GF_BUNDLE_URL=https://www.eclipse.org/downloads/download.php?file=/ee4j/glassfish/glassfish-6.0.0-SNAPSHOT-nightly.zip`
 
 ## setup ANT
-```wget https://downloads.apache.org/ant/binaries/apache-ant-1.10.8-bin.zip
+```
+wget https://downloads.apache.org/ant/binaries/apache-ant-1.10.8-bin.zip
 unzip -o apache-ant-1.10.8-bin.zip; rm -f apache-ant-1.10.8-bin.zip
 export ANT_HOME=$PWD/apache-ant-1.10.8
 export PATH=$ANT_HOME/bin:$PATH
