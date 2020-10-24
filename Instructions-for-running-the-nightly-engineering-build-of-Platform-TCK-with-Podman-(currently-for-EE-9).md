@@ -26,7 +26,7 @@ export PATH=/usr/lib/jvm/java-1.8.0-openjdk/bin:$PATH
 ```
 
 ## specify nightly build of GlassFish to be used
-`export GF_BUNDLE_URL=https://www.eclipse.org/downloads/download.php?file=/ee4j/glassfish/glassfish-6.0.0-SNAPSHOT-nightly.zip`
+`export GF_BUNDLE_URL=https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-SNAPSHOT-nightly.zip`
 
 ## setup ANT
 ```
