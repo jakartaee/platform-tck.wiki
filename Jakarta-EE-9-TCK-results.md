@@ -1,5 +1,66 @@
 # Count/link of the recent test failures
 
+## Date : 2020-10-25
+
+### Full Platform TCK results 
+
+CI Job: [eftl-jakartaeetck-run-900/59/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/59/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-900/60/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/60/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-25.zip
+
+Result : All Tests Pass!
+
+### Web Profile TCK results 
+
+CI Job: [eftl-jakartaeetck-run-web-900/45/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/45/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-jakartaeetck-run-web-900/46/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/46/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Web Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/web-6.0.0-SNAPSHOT-2020-10-25.zip
+
+Result : All Tests Pass!
+
+### Certification of JakartaEE9 technologies using platform TCK
+
+Use the below jobs to run specific test suites in staged jakartaee9 platform tck against full & web profile glassfish bundles.
+- https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification/
+- https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification-web/
+
+### Certification using Promoted Standalone TCK job runs 
+
+The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/ were used to run the below jobs
+
+CI Jobs: [eftl-standalonetck-certification/118/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/118/junit-reports-with-handlebars/testSuitesOverview.html) & [eftl-standalonetck-certification/119/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/119/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Glassfish Bundle used: 
+https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-25.zip
+
+Result : All Tests Pass!
+
+### CDI, BV, DI TCK runs using glassfish porting kit bundles
+
+CI Jobs: [standalonetck-certification/93/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/93/junit-reports-with-handlebars/testSuitesOverview.html) 
+
+Glassfish Bundle : https://download.eclipse.org/ee4j/glassfish/weekly/glassfish-6.0.0-SNAPSHOT-2020-10-25.zip
+
+CDI TCK : https://download.eclipse.org/jakartaee/cdi/3.0/cdi-tck-3.0.1-dist.zip
+
+DI TCK: https://download.eclipse.org/ee4j/cdi/inject/2.0/jakarta.inject-tck-2.0.1-bin.zip
+
+BV TCK: http://download.eclipse.org/ee4j/bean-validation/3.0/beanvalidation-tck-dist-3.0.0.zip
+
+Result : All Tests Pass!
+
+### JAXB-TCK certification
+
+CI Job : [eftl-jaxbtck-certification/8/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/8/junit-reports-with-handlebars/testSuitesOverview.html)
+
+Result : All Tests Pass!
+
+# Past Results
+
+Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
+
 ## Date : 2020-10-18
 
 ### Full Platform TCK results 
@@ -55,10 +116,7 @@ Result : All Tests Pass!
 
 CI Job : [eftl-jaxbtck-certification/89/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/7/junit-reports-with-handlebars/testSuitesOverview.html)
 
-
-# Past Results
-
-Note that on a weekly basis, we will update this page and previous results will just appear below (with the latest results always at top).
+Result : All Tests Pass!
 
 ## Date : 2020-10-11
 
