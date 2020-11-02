@@ -9,7 +9,7 @@ CI Job: [eftl-jakartaeetck-certification/16/junit-reports-with-handlebars](https
 Glassfish Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-RC2.zip
 
-Result : ?
+Result : Yet to complete
 
 ### Web Profile TCK certification 
 
@@ -18,7 +18,8 @@ CI Job: [eftl-jakartaeetck-certification-web/17/junit-reports-with-handlebars](h
 Glassfish Web Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/web-6.0.0-RC2.zip
 
-Result : ?
+Result : Yet to complete
+
 
 ### Certification using Promoted Standalone TCK job runs 
 
@@ -42,13 +43,13 @@ DI TCK: https://download.eclipse.org/ee4j/cdi/inject/2.0/jakarta.inject-tck-2.0.
 
 BV TCK: http://download.eclipse.org/ee4j/bean-validation/3.0/beanvalidation-tck-dist-3.0.0.zip
 
-Result : ?
+Result : Yet to complete
 
 ### JAXB-TCK certification
 
-CI Job : [eftl-jaxbtck-certification/9/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/9/junit-reports-with-handlebars/testSuitesOverview.html)
+CI Job : Yet to run [eftl-jaxbtck-certification/9/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/9/junit-reports-with-handlebars/testSuitesOverview.html)
 
-Result : ?
+Result : Yet to complete
 
 # Past Results
 
