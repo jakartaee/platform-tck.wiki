@@ -9,7 +9,7 @@ CI Job: [eftl-jakartaeetck-certification/17/junit-reports-with-handlebars](https
 Glassfish Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-RC2.zip
 
-Result : Yet to complete
+Result : All Tests Pass.
 
 ### Web Profile TCK certification 
 
