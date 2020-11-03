@@ -4,7 +4,7 @@
 
 ### Full Platform TCK certification 
 
-CI Job: [eftl-jakartaeetck-certification/16/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification/16/junit-reports-with-handlebars/testSuitesOverview.html) 
+CI Job: [eftl-jakartaeetck-certification/17/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification/17/junit-reports-with-handlebars/testSuitesOverview.html) 
 
 Glassfish Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-RC2.zip
@@ -13,12 +13,12 @@ Result : Yet to complete
 
 ### Web Profile TCK certification 
 
-CI Job: [eftl-jakartaeetck-certification-web/17/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification-web/17/junit-reports-with-handlebars/testSuitesOverview.html) 
+CI Job: [eftl-jakartaeetck-certification-web/19/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification-web/19/junit-reports-with-handlebars/testSuitesOverview.html) 
 
 Glassfish Web Bundle used: 
 https://download.eclipse.org/ee4j/glassfish/web-6.0.0-RC2.zip
 
-Result : Yet to complete
+Result : All Tests Pass.
 
 
 ### Certification using Promoted Standalone TCK job runs 
@@ -33,7 +33,7 @@ Result : All Tests Pass!
 
 ### CDI, BV, DI TCK runs using glassfish porting kit bundles
 
-CI Job: Yet to run.
+CI Job: [standalonetck-certification/94/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/94/junit-reports-with-handlebars/testSuitesOverview.html) 
 
 Glassfish Bundle used:  https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-RC2.zip
 
@@ -43,13 +43,13 @@ DI TCK: https://download.eclipse.org/ee4j/cdi/inject/2.0/jakarta.inject-tck-2.0.
 
 BV TCK: http://download.eclipse.org/ee4j/bean-validation/3.0/beanvalidation-tck-dist-3.0.0.zip
 
-Result : Yet to complete
+Result : All Tests Pass.
 
 ### JAXB-TCK certification
 
 CI Job : Yet to run [eftl-jaxbtck-certification/9/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/9/junit-reports-with-handlebars/testSuitesOverview.html)
 
-Result : Yet to complete
+Result : All Tests Pass.
 
 # Past Results
 
