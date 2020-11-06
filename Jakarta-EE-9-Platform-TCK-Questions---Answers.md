@@ -21,7 +21,7 @@ https://github.com/eclipse-ee4j/jakartaee-tck/blob/master/install/jaxrs/docs/ass
 If you update the spec document, all those 3 files need to be updated to mirror exactly what's in the spec document, as the "JAXRSSpecAssertions.xml" file essentially contains verbatim quotes from the spec document. The HTML versions are manually updated these days, since the tools to generate them have largely been lost (there's some stuff here though: https://github.com/eclipse-ee4j/jakartaee-tck-tools).
 ```
 
-Question:
+Question: Why does running the Platform TCK JMS tests give a `java.lang.NoClassDefFoundError: com/sun/ts/lib/porting/TSJMSObjects`?
 
-Answer:
 
+Answer: Update your ts.jte to set `platform.mode=jakartaEE` instead of the now unsupported `platform.mode=javaee`.  
