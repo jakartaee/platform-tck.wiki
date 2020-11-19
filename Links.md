@@ -14,4 +14,4 @@
 [jakartaee-platform/wiki/JakartaEE9](https://github.com/eclipse-ee4j/jakartaee-platform/wiki/JakartaEE9)
 
 ## Branch naming
-To review the current Platform TCK branch naming open [Branch naming](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Branch-naming)
+[Platform TCK branch naming](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Branch-naming)
