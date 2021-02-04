@@ -9,7 +9,7 @@ https://github.com/eclipse-ee4j/jakartaee-tck/pull/612
 
 ### Jobs to run for building, testing, promoting, releasing
 
-https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-901
+https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x
 
 https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900
 
