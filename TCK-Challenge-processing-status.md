@@ -9,12 +9,8 @@ https://github.com/eclipse-ee4j/jakartaee-tck/pull/612
 
 ### Jobs to run for building, testing, promoting, releasing
 
-https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x
-
-https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900
-
-https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_eftl_bundles
-
-https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification
-
-https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_epl_bundles_from_promoted_EFTL
+1. Build the `9.0.x` branch Platform TCK via https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x
+1. https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900
+1. https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_eftl_bundles
+1. https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification
+1. https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_epl_bundles_from_promoted_EFTL
