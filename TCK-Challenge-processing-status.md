@@ -9,7 +9,7 @@ https://github.com/eclipse-ee4j/jakartaee-tck/pull/612
 
 ### Jobs to run for building, testing, promoting, releasing
 
-1. Build the `9.0.x` branch Platform TCK via https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x
+1. Build the `9.0.x` branch Platform TCK via https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x (https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x/6 passed with an unexpected failure that has no impact `[JUnit test report builder] there was an error generating the reports: javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.`).
 1. https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900
 1. https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_eftl_bundles
 1. https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification
