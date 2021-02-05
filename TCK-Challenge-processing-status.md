@@ -10,7 +10,7 @@ https://github.com/eclipse-ee4j/jakartaee-tck/pull/612
 ### Jobs to run for building, testing, promoting, releasing
 
 1. Build the `9.0.x` branch Platform TCK via https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x (https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-90x/6 passed with an unexpected failure that has no impact `[JUnit test report builder] there was an error generating the reports: javax.xml.bind.JAXBException: Implementation of JAXB-API has not been found on module path or classpath.`).  Output is https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/staged-90x/jakarta-jakartaeetck-9.0.2.zip + https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/staged-90x/jakarta-jakartaeetckinfo.txt.
-1. https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900
+1. https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900 (https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/9.0.x/14 will have test results for all Platform TCK tests, Standalone JAX-RS TCK, Standalone Servlet TCK).  We need to verify that excluded tests were not run.  We will also verify that excluded Servlet 5.0.1 TCK tests were not run.
 1. https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_eftl_bundles
 1. https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-certification
 1. https://ci.eclipse.org/jakartaee-tck/job/promote_jakartaee9_epl_bundles_from_promoted_EFTL
