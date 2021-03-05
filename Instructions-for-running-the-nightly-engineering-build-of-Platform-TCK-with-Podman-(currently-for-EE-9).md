@@ -3,7 +3,8 @@
 
 ## Install some tools (including openjdk version "1.8.0_252")
 `yum install -y zip java-1.8.0-openjdk-devel wget vim git unzip`
-or
+
+## OR Install some tools (including openjdk version "JDK 11")
 `yum install -y zip java-11-openjdk-devel wget vim git unzip`
 
 
