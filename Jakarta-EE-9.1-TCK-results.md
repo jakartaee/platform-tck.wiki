@@ -13,7 +13,7 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 | ----------- | ----------- | ----------- |
 | appclient | 12   |  |
 | concurrency | 14   |  |
-| ejb | 1444   |  |
+| ejb | 1,444   |  |
 | ejb30/lite/packaging | 32   |  |
 | ejb30/lite/tx | 163   |  |
 | ejb30/sec | 87   |  |
@@ -24,16 +24,16 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 | jacc | 40   |  |
 | jaxrs | 46   |  |
 | jbatch | 18   |  |
-| jdbc_appclient | 1193   |  |
-| jdbc_ejb | 1193   |  |
-| jdbc_jsp | 1193   |  |
-| jdbc_servlet | 1193   |  |
-| jpa_appmanaged | 1715   |  |
-| jpa_appmanagedNoTx | 1854   |  |
-| jpa_pmservlet | 1863   |  |
-| jpa_puservlet | 1852   |  |
-| jpa_stateful3 | 1715   |  |
-| jpa_stateless3 | 1865   |  |
+| jdbc_appclient | 1,193   |  |
+| jdbc_ejb | 1,193   |  |
+| jdbc_jsp | 1,193   |  |
+| jdbc_servlet | 1,193   |  |
+| jpa_appmanaged | 1,715   |  |
+| jpa_appmanagedNoTx | 1,854   |  |
+| jpa_pmservlet | 1,863   |  |
+| jpa_puservlet | 1,852   |  |
+| jpa_stateful3 | 1,715   |  |
+| jpa_stateless3 | 1,865   |  |
 | jstl | 121   |  |
 | jta | 18   |  |
 | samples | 3   |  |
@@ -43,6 +43,8 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 | webservices12 | 126   |  |
 | webservices13 | 53   |  |
 | xa | 45   |  |
+|    |      |  |
+| Total failure count | 17,918   |  |
 
 
 Glassfish Bundle/latest commits used: 
