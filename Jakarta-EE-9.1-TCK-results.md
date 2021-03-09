@@ -7,6 +7,43 @@
 ### Full Platform TCK 
 
 CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/24) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1275/testReport](test results.) 
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1275/pipeline/158 
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| appclient | 12   |  |
+| concurrency | 14   |  |
+| ejb | 1444   |  |
+| ejb30/lite/packaging | 32   |  |
+| ejb30/lite/tx | 163   |  |
+| ejb30/sec | 87   |  |
+| ejb30/timer | 2   |  |
+| ejb30/webservice | 3   |  |
+| ejb32 | 8   |  |
+| integration | 6   |  |
+| jacc | 40   |  |
+| jaxrs | 46   |  |
+| jbatch | 18   |  |
+| jdbc_appclient | 1193   |  |
+| jdbc_ejb | 1193   |  |
+| jdbc_jsp | 1193   |  |
+| jdbc_servlet | 1193   |  |
+| jpa_appmanaged | 1715   |  |
+| jpa_appmanagedNoTx | 1854   |  |
+| jpa_pmservlet | 1863   |  |
+| jpa_puservlet | 1852   |  |
+| jpa_stateful3 | 1715   |  |
+| jpa_stateless3 | 1865   |  |
+| jstl | 121   |  |
+| jta | 18   |  |
+| samples | 3   |  |
+| securityapi | 28   |  |
+| servlet | 9   |  |
+| signaturetest/javaee | 4   |  |
+| webservices12 | 126   |  |
+| webservices13 | 53   |  |
+| xa | 45   |  |
+
 
 Glassfish Bundle/latest commits used: 
 ```
