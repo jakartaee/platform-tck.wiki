@@ -6,10 +6,14 @@
 
 ### Full Platform TCK 
 
-CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/24) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1275/testReport](test results.) 
+CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/24) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1275/testReport/]
+
 Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1275/pipeline/158 
 
-| test group      | failure count | issue link(s) |
+Glassfish Bundle used:
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+|Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
 | appclient | 12   |  |
 | concurrency | 14   |  |
@@ -71,8 +75,27 @@ Glassfish Web Bundle/commits used:
 Result : 
 
 
-### Standalone TCK job runs 
-...
+### Standalone TCK job build/runs 
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/25/
+
+Glassfish Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+|Test group      |Failure count |Issue link(s) |
+| ----------- | ----------- | ----------- |
+| authentication-tck | 81   |  |
+| authorization-tck | 31   |  |
+| pages-tck | 2   |  |
+| restful-ws-tck | 14   |  |
+| security-tck | 20   |  |
+| servlet-tck | 2   |  |
+| tags-tck | 29   |  |
+| xml-ws-tck | 852   |  |
+| 			 |    |  |
+| Total failure count | 1031   |  |
+
+Note: There are total 851 errors observed for xml-ws-tck.
 
 # Past Results
 
