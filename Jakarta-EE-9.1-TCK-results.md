@@ -4,7 +4,7 @@
 
 ## Date : 2021-03-08
 
-### Full Platform TCK 
+### Full Platform TCK results
 
 CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/24) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1275/testReport/]
 
@@ -12,6 +12,8 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 
 Glassfish Bundle used:
 https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+Result :
 
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
@@ -50,32 +52,41 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 |    |      |  |
 | Total failure count | 17,918   |  |
 
+Note: 
+* Below TCK's ran without any failure's : assembly,connector,ejb30/assembly,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/misc,ejb30/zombie,el,jaspic,javaee,javamail,jms,jsf,jsonb,jsonp,jsp,rmiiiop,websocket
 
-Glassfish Bundle/latest commits used: 
-```
-commit 26bfe1ac26e7093d02e87b394e94e6ee72ed1345
-Merge: f23c73484 17530e319
-Author: Gaurav Gupta <gaurav.gupta@payara.fish>
-Date:   Sat Mar 6 21:32:32 2021 +0530
-
-    Merge pull request #23409 from arjantijms/subjectdn
-    
-    Replace the denigrated getSubjectDN by getSubjectX500Principal
-```
-
-Result : ...
-
-### Web Profile 
+### Web Profile TCK results 
 
 CI Job: 
+https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/5/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1272/testReport/]
 
-Glassfish Web Bundle/commits used: 
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1272/pipeline/107
 
+Glassfish Web Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/web/target/web.zip
 
 Result : 
 
+|Test group      |Failure count |Issue link(s) |
+| ----------- | ----------- | ----------- |
+| ejb30/lite/packaging | 31   |  |
+| ejb30/lite/tx | 163   |  |
+| ejb32 | 8   |  |
+| jacc | 24   |  |
+| jdbc | 2,386   |  |
+| jpa | 1,878   |  |
+| jstl | 121   |  |
+| samples | 1   |  |
+| securityapi | 28  |  |
+| signaturetest/javaee |  2  |  |
+|  |   |  |
+| Total failure count | 4,642   |  |
 
-### Standalone TCK job build/runs 
+Note: 
+* Below TCK's ran without any failure's : connector,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton/concurrency,ejb30/lite/singleton/dependson,ejb30/lite/singleton/lifecycle,ejb30/lite/stateful,ejb30/lite/view,ejb30/lite/xmloverride,el,jaspic,javamail,jaxrs,jsf,jsonb,jsonp,jsp,jta,servlet,websocket
+
+
+### Standalone TCK job build/runs results
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/25/
 
@@ -95,7 +106,26 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 | 			 |    |  |
 | Total failure count | 1031   |  |
 
-Note: There are total 851 errors observed for xml-ws-tck.
+Note: 
+* Below TCK's ran without any failure's: 
+annotations-tck,concurrency-tck,connectors-tck,expression-language-tck,faces-tck,jsonb-tck,jsonp-tck,messaging-tck,persistence-tck,transactions-tck,websocket-tck
+* There is a total of 851 errors observed for xml-ws-tck.
+
+### Glassfish Bundle/latest commits used: 
+```
+commit 26bfe1ac26e7093d02e87b394e94e6ee72ed1345
+Merge: f23c73484 17530e319
+Author: Gaurav Gupta <gaurav.gupta@payara.fish>
+Date:   Sat Mar 6 21:32:32 2021 +0530
+
+    Merge pull request #23409 from arjantijms/subjectdn
+    
+    Replace the denigrated getSubjectDN by getSubjectX500Principal
+```
+
+Result: ...
+
+
 
 # Past Results
 
