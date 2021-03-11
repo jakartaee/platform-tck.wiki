@@ -91,6 +91,8 @@ Note:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/25/
 
+CDITCK-Porting (CI Job): https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/119/
+
 Glassfish Bundle used: 
 https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
 
@@ -104,13 +106,29 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 | servlet-tck | 2   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/625 |
 | tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | xml-ws-tck | 852   |  |
+| cditck-porting | 7 | |
 | 			 |    |  |
-| Total failure count | 1031   |  |
+| Total failure count | 1038   |  |
 
 Note: 
 * Below TCK's ran without any failure's: 
 annotations-tck,concurrency-tck,connectors-tck,expression-language-tck,faces-tck,jsonb-tck,jsonp-tck,messaging-tck,persistence-tck,transactions-tck,websocket-tck
 * There is a total of 851 errors observed for xml-ws-tck.
+
+### JAXB, DSOL, DI, BV TCK run results:
+
+Glassfish Bundle Used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JAXB-TCK (CI Job): https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/82/
+
+DSOL-TCK (CI Job): https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/258/
+
+DITCK-Porting (CI Job): https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/114/
+
+BVTCK-Porting (CI Job): https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/108/
+
+Result: All Tests Pass!
 
 ### Glassfish Bundle/latest commits used: 
 ```
