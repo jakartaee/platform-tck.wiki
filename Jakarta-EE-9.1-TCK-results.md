@@ -105,7 +105,7 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
 | servlet-tck | 2   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/625 |
 | tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
-| xml-ws-tck | 852   |  |
+| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 |
 | cditck-porting | 7 | https://github.com/eclipse-ee4j/cditck-porting/issues/25 |
 | 			 |    |  |
 | Total failure count | 1038   |  |
