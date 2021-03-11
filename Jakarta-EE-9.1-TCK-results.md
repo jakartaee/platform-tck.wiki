@@ -100,7 +100,7 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 | pages-tck | 2   |  |
 | restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 |
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
-| servlet-tck | 2   |  |
+| servlet-tck | 2   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/625 |
 | tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | xml-ws-tck | 852   |  |
 | 			 |    |  |
