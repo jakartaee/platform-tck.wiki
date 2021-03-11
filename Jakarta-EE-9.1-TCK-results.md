@@ -97,7 +97,7 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
 | authentication-tck | 81   | https://github.com/eclipse-ee4j/glassfish/issues/23412 |
-| authorization-tck | 31   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
+| authorization-tck | 31   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/642 |
 | pages-tck | 2   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/624 |
 | restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 |
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
