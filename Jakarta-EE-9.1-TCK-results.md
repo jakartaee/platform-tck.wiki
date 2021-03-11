@@ -95,13 +95,13 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
-| authentication-tck | 81   |  |
-| authorization-tck | 31   |  |
+| authentication-tck | 81   | https://github.com/eclipse-ee4j/glassfish/issues/23412 |
+| authorization-tck | 31   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | pages-tck | 2   |  |
 | restful-ws-tck | 14   |  |
-| security-tck | 20   |  |
+| security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
 | servlet-tck | 2   |  |
-| tags-tck | 29   |  |
+| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | xml-ws-tck | 852   |  |
 | 			 |    |  |
 | Total failure count | 1031   |  |
