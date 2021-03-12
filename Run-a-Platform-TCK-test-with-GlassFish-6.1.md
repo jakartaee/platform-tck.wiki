@@ -1,7 +1,9 @@
-#!/bin/bash -x
+## Optional setup of podman container
 
-# podman run -it centos /bin/bash
-# yum install -y zip java-11-openjdk-devel wget vim git unzip
+podman run -it centos /bin/bash
+yum install -y zip java-11-openjdk-devel wget vim git unzip
+
+## Required steps to run the Platform TCK test (you can replace `/tmp` with a different folder)
 
 export JDK_HOME=$JAVA_HOME
 export JDK=JDK11
