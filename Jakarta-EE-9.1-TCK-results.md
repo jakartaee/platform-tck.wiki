@@ -4,7 +4,7 @@
 
 ## Date : 2021-03-08
 
-### Full Platform TCK results
+### Full Platform TCK results with JDK11
 
 CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/24) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1275/testReport/]
 
@@ -12,6 +12,8 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 
 Glassfish Bundle used:
 https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
 
 Result :
 
@@ -53,7 +55,31 @@ Result :
 | Total failure count | 17,918   |  |
 
 Note: 
-* Most Full Profile Platform TCK failures are due to derby classes, more details can be found with issue here - https://github.com/eclipse-ee4j/jakartaee-tck/issues/627 assembly,connector,ejb30/assembly,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/misc,ejb30/zombie,el,jaspic,javaee,javamail,jms,jsf,jsonb,jsonp,jsp,rmiiiop,websocket
+* Most Full Profile Platform TCK failures are due to derby classes, more details can be found with issue here - https://github.com/eclipse-ee4j/jakartaee-tck/issues/627 
+* Below TCK's ran without any failure's : assembly,connector,ejb30/assembly,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/misc,ejb30/zombie,el,jaspic,javaee,javamail,jms,jsf,jsonb,jsonp,jsp,rmiiiop,websocket
+
+### Full Platform TCK results with JDK8
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/25/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1281/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1281/pipeline/131 
+
+Glassfish Bundle used:
+https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+| test group      | failure count | issue link(s) |
+| ----------- | ----------- | ----------- |
+| jaxrs | 38   |  |
+| servlet | 2   |  |
+| webservices12 | 1   |  |
+|  |   |  |
+| Total failure count | 41   |  |
+
+Note: 
+* Below TCK's ran without any failure's :
+assembly,appclient,concurrency,connector,ejb,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/packaging,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/assembly,ejb30/timer,ejb30/webservice,ejb30/zombie,ejb30/misc,ejb30/sec,ejb32,el,integration,jacc,jaspic,javaee,javamail,jbatch,jdbc_appclient,jdbc_ejb,jdbc_jsp,jdbc_servlet,jms,jpa_appmanaged,jpa_appmanagedNoTx,jpa_pmservlet,jpa_puservlet,jpa_stateful3,jpa_stateless3,jsf,jsonb,jsonp,jsp,jstl,jta,rmiiiop,samples,securityapi,signaturetest/javaee,webservices13,websocket,xa
 
 ### Web Profile TCK results 
 
