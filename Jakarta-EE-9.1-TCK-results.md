@@ -69,6 +69,8 @@ https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main
 
 JDK Version: JDK8
 
+Result :
+
 | test group      | failure count | issue link(s) |
 | ----------- | ----------- | ----------- |
 | jaxrs | 38   |  |
