@@ -21,7 +21,7 @@ Result :
 | ejb | 323   |  |
 | ejb30/sec | 87   |  |
 | ejb30/webservice | 3   |  |
-| jaxrs | 46   |  |
+| jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 |
 | jstl | 29   |  |
 | securityapi | 20   |  |
 | servlet | 2   |  |
