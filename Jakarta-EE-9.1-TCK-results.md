@@ -60,6 +60,44 @@ Result :
 Note: 
 * Below TCK's ran without any failure's : connector,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/packaging,ejb30/lite/singleton/concurrency,ejb30/lite/singleton/dependson,ejb30/lite/singleton/lifecycle,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb32,el,jacc,jaspic,javamail,jaxrs,jdbc,jpa,jsf,jsonb,jsonp,jsp,jta,samples,servlet,websocket
 
+### Standalone TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/35/ 
+
+Glassfish Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+|Test group      |Failure count |Issue link(s) |
+| ----------- | ----------- | ----------- |
+| authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 |
+| restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 |
+| security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
+| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
+| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 |
+| 			 |    |  |
+| Total failure count | 953   |  |
+
+Note: 
+* Below TCK's ran without any failure's: 
+annotations-tck,authorization-tck,concurrency-tck,connectors-tck,expression-language-tck,faces-tck,jsonb-tck,jsonp-tck,messaging-tck,pages-tck,persistence-tck,servlet-tck,soap-tck,transactions-tck,websocket-tck
+* There is a total of 851 errors observed for xml-ws-tck.
+
+### CDITCK-Porting run results:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/120/
+> Profile: FULL
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/121/
+> Profile: WEB
+
+Glassfish Bundle used:
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/web/target/web.zip
+
+JDK Version: JDK11
+
+Result: All Tests Pass!
 
 ## Date : 2021-03-08
 
