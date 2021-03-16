@@ -18,9 +18,9 @@ Result :
 
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
-| ejb | 323   |  https://github.com/eclipse-ee4j/glassfish/issues/23424 |
+| ejb | 323   |  https://github.com/eclipse-ee4j/glassfish/issues/23424 (https://www.eclipse.org/lists/glassfish-dev/msg00993.html) |
 | ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 |
-| ejb30/webservice | 3   |  |
+| ejb30/webservice | 3   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures)  |
 | jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 (Fix PR has been merged)|
 | jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 (Fix PR has been merged) |
