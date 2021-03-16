@@ -23,7 +23,7 @@ Result :
 | ejb30/webservice | 3   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | Root cause same as JASPIC TCK NPE failures |
 | jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 | Fix PR has been merged (https://github.com/eclipse-ee4j/jakartaee-tck/pull/663) |
 | jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
-| securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418  | Fix PR has been merged |
+| securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418  | Fix PR has been merged (https://github.com/eclipse-ee4j/glassfish/commit/bed5a76da65c5a8b17257a9e7f68306376ded9a9 |
 | servlet | 2   |  | |
 | signaturetest/javaee | 4   |  | |
 | webservices12 | 126   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
