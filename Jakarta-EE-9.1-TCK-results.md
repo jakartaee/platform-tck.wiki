@@ -26,8 +26,8 @@ Result :
 | securityapi | 20   |  |
 | servlet | 2   |  |
 | signaturetest/javaee | 4   |  |
-| webservices12 | 126   |  |
-| webservices13 | 53   |  |
+| webservices12 | 126   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures)  |
+| webservices13 | 53   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures) |
 |    |      |  |
 | Total failure count | 693   |  |
 
