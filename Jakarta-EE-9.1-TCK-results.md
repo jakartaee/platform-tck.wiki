@@ -75,7 +75,7 @@ JDK Version: JDK11
 | restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 |
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 |
 | tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
-| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 |
+| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 (PR is open)|
 | 			 |    |  |
 | Total failure count | 953   |  |
 
