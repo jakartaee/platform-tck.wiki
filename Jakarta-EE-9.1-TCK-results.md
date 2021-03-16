@@ -16,18 +16,18 @@ JDK Version: JDK11
 
 Result :
 
-|Test group      |Failure count |Issue link(s) |
-| ----------- | ----------- | ----------- |
-| ejb | 323   |  https://github.com/eclipse-ee4j/glassfish/issues/23424 (https://www.eclipse.org/lists/glassfish-dev/msg00993.html) |
-| ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 |
-| ejb30/webservice | 3   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures)  |
-| jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 (Fix PR has been merged)|
-| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
-| securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 (Fix PR has been merged) |
-| servlet | 2   |  |
-| signaturetest/javaee | 4   |  |
-| webservices12 | 126   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures)  |
-| webservices13 | 53   | https://github.com/eclipse-ee4j/glassfish/issues/23412 (Root cause same as JASPIC TCK NPE failures) |
+|Test group      |Failure count |Issue link(s) | Comments |
+| ----------- | ----------- | ----------- | ------------|
+| ejb | 323   |  https://github.com/eclipse-ee4j/glassfish/issues/23424 | https://www.eclipse.org/lists/glassfish-dev/msg00993.html |
+| ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 | |
+| ejb30/webservice | 3   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | Root cause same as JASPIC TCK NPE failures |
+| jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 | Fix PR has been merged |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418  | Fix PR has been merged |
+| servlet | 2   |  | |
+| signaturetest/javaee | 4   |  | |
+| webservices12 | 126   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
+| webservices13 | 53   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
 |    |      |  |
 | Total failure count | 693   |  |
 
@@ -49,13 +49,13 @@ JDK Version: JDK11
 
 Result : 
 
-|Test group      |Failure count |Issue link(s) |
-| ----------- | ----------- | ----------- |
-| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
-| securityapi | 20  | https://github.com/eclipse-ee4j/glassfish/issues/23418 (Fix PR has been merged) |
-| signaturetest/javaee |  2  |  |
-|  |   |  |
-| Total failure count | 51   |  |
+|Test group      |Failure count |Issue link(s) | Comments |
+| ----------- | ----------- | ----------- | -------------- |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| securityapi | 20  | https://github.com/eclipse-ee4j/glassfish/issues/23418 | Fix PR has been merged |
+| signaturetest/javaee |  2  |  | |
+|  |   |  | |
+| Total failure count | 51   |  ||
 
 Note: 
 * Below TCK's ran without any failure's : connector,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/packaging,ejb30/lite/singleton/concurrency,ejb30/lite/singleton/dependson,ejb30/lite/singleton/lifecycle,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb32,el,jacc,jaspic,javamail,jaxrs,jdbc,jpa,jsf,jsonb,jsonp,jsp,jta,samples,servlet,websocket
@@ -69,15 +69,15 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 JDK Version: JDK11
 
-|Test group      |Failure count |Issue link(s) |
-| ----------- | ----------- | ----------- |
-| authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 |
-| restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 |
-| security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 (Fix PR has been merged) |
-| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
-| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 (PR is open)|
-| 			 |    |  |
-| Total failure count | 953   |  |
+|Test group      |Failure count |Issue link(s) | Comments |
+| ----------- | ----------- | ----------- | ------------ |
+| authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | |
+| restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | |
+| security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 | Fix PR has been merged |
+| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 | PR is open |
+| 			 |    |  | |
+| Total failure count | 953   |  | |
 
 Note: 
 * Below TCK's ran without any failure's: 
