@@ -22,7 +22,7 @@ Result :
 | ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 |
 | ejb30/webservice | 3   |  |
 | jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 |
-| jstl | 29   |  |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | securityapi | 20   |  |
 | servlet | 2   |  |
 | signaturetest/javaee | 4   |  |
@@ -51,7 +51,7 @@ Result :
 
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
-| jstl | 29   |  |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 |
 | securityapi | 20  |  |
 | signaturetest/javaee |  2  |  |
 |  |   |  |
