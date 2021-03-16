@@ -19,7 +19,7 @@ Result :
 |Test group      |Failure count |Issue link(s) |
 | ----------- | ----------- | ----------- |
 | ejb | 323   |  |
-| ejb30/sec | 87   |  |
+| ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 |
 | ejb30/webservice | 3   |  |
 | jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 |
 | jstl | 29   |  |
