@@ -22,7 +22,7 @@ Result :
 | ejb30/sec | 87   | https://github.com/eclipse-ee4j/glassfish/issues/23424 | https://www.eclipse.org/lists/glassfish-dev/msg00993.html |
 | ejb30/webservice | 3   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | Root cause same as JASPIC TCK NPE failures |
 | jaxrs | 46   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 | Fix PR has been merged (https://github.com/eclipse-ee4j/jakartaee-tck/pull/663) |
-| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | Changes with COMPAT are passing, further testing is in progress(https://ci.eclipse.org/jakartaee-tck/job/guru/job/jakartaee-tck-guru/job/jstl-fix/lastCompletedBuild/testReport/)|
 | securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418  | Fix PR has been merged (https://github.com/eclipse-ee4j/glassfish/commit/bed5a76da65c5a8b17257a9e7f68306376ded9a9 |
 | servlet | 2   |  | |
 | signaturetest/javaee | 4   |  | |
@@ -51,7 +51,7 @@ Result :
 
 |Test group      |Failure count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | -------------- |
-| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | Changes with COMPAT are passing, further testing is in progress(https://ci.eclipse.org/jakartaee-tck/job/guru/job/jakartaee-tck-guru/job/jstl-fix/lastCompletedBuild/testReport/)|
 | securityapi | 20  | https://github.com/eclipse-ee4j/glassfish/issues/23418 | Fix PR has been merged (https://github.com/eclipse-ee4j/glassfish/pull/23423)|
 | signaturetest/javaee |  2  |  | |
 |  |   |  | |
@@ -74,7 +74,7 @@ JDK Version: JDK11
 | authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | |
 | restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | |
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 | Fix PR has been merged |
-| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | |
+| tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | Changes with COMPAT are passing, further testing is in progress(https://ci.eclipse.org/jakartaee-tck/job/guru/job/jakartaee-tck-guru/job/jstl-fix/lastCompletedBuild/testReport/)|
 | xml-ws-tck | 852   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/649 | Fix PR has been merged (https://github.com/eclipse-ee4j/jakartaee-tck/pull/662) |
 | 			 |    |  | |
 | Total failure count | 953   |  | |
