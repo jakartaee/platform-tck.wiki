@@ -34,6 +34,7 @@ Result :
 Note: 
 * Issue raised for loading derby classes - https://github.com/eclipse-ee4j/jakartaee-tck/issues/627 has been fixed and closed.
 * Below testsuites ran without any failure's : appclient,assembly,concurrency,connector,ejb30/assembly,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/misc,ejb30/zombie,ejb32,el,integration,jacc,jaspic,javaee,javamail,jbatch,jdbc_appclient,jdbc_ejb,jdbc_jsp,jdbc_servlet,jms,jpa_appmanaged,jpa_appmanagedNoTx,jpa_pmservlet,jpa_puservlet,jpa_stateful3,jpa_stateless3,jsf,jsonb,jsonp,jsp,jta,rmiiiop,samples,websocket,xa
+* With the latest run https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1314/, for webservices12, now total test failures are 120.
 
 ### Web Profile TCK results 
 
