@@ -72,7 +72,7 @@ JDK Version: JDK11
 
 |Test group      |Failure count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | ------------ |
-| authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | |
+| authentication-tck | 38   | https://github.com/eclipse-ee4j/glassfish/issues/23412 | With 3.0.0-b01 webservices-osgi.jar issue shouldn't be seen. more details can be found here - https://github.com/eclipse-ee4j/glassfish/issues/23412#issuecomment-801129882 |
 | restful-ws-tck | 14   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | |
 | security-tck | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418 | Fix PR has been merged |
 | tags-tck | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | Changes with COMPAT are passing, further testing is in progress(https://ci.eclipse.org/jakartaee-tck/job/guru/job/jakartaee-tck-guru/job/jstl-fix/lastCompletedBuild/testReport/)|
