@@ -36,6 +36,29 @@ Note:
 * Below testsuites ran without any failure's : appclient,assembly,concurrency,connector,ejb30/assembly,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/misc,ejb30/zombie,ejb32,el,integration,jacc,jaspic,javaee,javamail,jbatch,jdbc_appclient,jdbc_ejb,jdbc_jsp,jdbc_servlet,jms,jpa_appmanaged,jpa_appmanagedNoTx,jpa_pmservlet,jpa_puservlet,jpa_stateful3,jpa_stateless3,jsf,jsonb,jsonp,jsp,jta,rmiiiop,samples,websocket,xa
 * With the latest run https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1314/, for webservices12, now total test failures are 120.
 
+### Full Platform TCK results with JDK8
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/40/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1323/testReport]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1323/pipeline/155 
+
+Glassfish Bundle used:
+https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result :
+
+|Test group      |Failure count |Issue link(s) |
+| ----------- | ----------- | ----------- |
+| webservices12 | 1   |  |
+|  |   |  |
+| Total failure count | 1   |  |
+
+Note: 
+* Below TCK's ran without any failure's :
+assembly,appclient,concurrency,connector,ejb,ejb30/bb,ejb30/lite/appexception,ejb30/lite/async,ejb30/lite/basic,ejb30/lite/ejbcontext,ejb30/lite/enventry,ejb30/lite/interceptor,ejb30/lite/lookup,ejb30/lite/naming,ejb30/lite/nointerface,ejb30/lite/packaging,ejb30/lite/singleton,ejb30/lite/stateful,ejb30/lite/tx,ejb30/lite/view,ejb30/lite/xmloverride,ejb30/assembly,ejb30/timer,ejb30/webservice,ejb30/zombie,ejb30/misc,ejb30/sec,ejb32,el,integration,jacc,jaspic,jaxrs,javaee,javamail,jbatch,jdbc_appclient,jdbc_ejb,jdbc_jsp,jdbc_servlet,jms,jpa_appmanaged,jpa_appmanagedNoTx,jpa_pmservlet,jpa_puservlet,jpa_stateful3,jpa_stateless3,jsf,jsonb,jsonp,jsp,jstl,jta,rmiiiop,samples,securityapi,servlet,signaturetest/javaee,webservices13,websocket,xa
+
 ### Web Profile TCK results 
 
 CI Job: 
