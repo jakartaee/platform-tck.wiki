@@ -25,7 +25,7 @@ Result :
 | jstl | 29   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/631 | Changes with COMPAT are passing, further testing is in progress(https://ci.eclipse.org/jakartaee-tck/job/guru/job/jakartaee-tck-guru/job/jstl-fix/lastCompletedBuild/testReport/)|
 | securityapi | 20   | https://github.com/eclipse-ee4j/glassfish/issues/23418  | Fix PR has been merged (https://github.com/eclipse-ee4j/glassfish/commit/bed5a76da65c5a8b17257a9e7f68306376ded9a9 |
 | servlet | 2   |  | Failures are not seen with latest Platform TCK run - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1314/#showFailuresLink |
-| signaturetest/javaee | 4   |  | |
+| signaturetest/javaee | 4   |  | Fix PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/669 has been merged|
 | webservices12 | 126   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
 | webservices13 | 53   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
 |    |      |  |
