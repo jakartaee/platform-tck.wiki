@@ -18,8 +18,8 @@ Result :
 
 |Test group      |Failure count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | ---------|
-| jaxrs | 8   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 | Fix PR has been merged (https://github.com/eclipse-ee4j/jakartaee-tck/pull/663) |
-| webservices12 | 6   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
+| jaxrs | 8   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | |
+| webservices12 | 6   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/649  |  |
 |    |      |  |
 | Total failure count | 14   |  |
 
