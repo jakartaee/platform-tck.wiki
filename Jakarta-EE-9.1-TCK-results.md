@@ -1,6 +1,74 @@
 # Weekly TCK results 
 
 
+## Date : 2021-03-22
+
+### Full Platform TCK results with JDK11
+
+CI Job: (https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/44/ and https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/45/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1333/testReport/ and https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1336/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1333/pipeline  and https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1336/pipeline/
+
+Glassfish Bundle used:
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+Result :
+
+|Test group      |Failure count |Issue link(s) | Comments |
+| ----------- | ----------- | ----------- | ---------|
+| jaxrs | 8   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/653 | Fix PR has been merged (https://github.com/eclipse-ee4j/jakartaee-tck/pull/663) |
+| webservices12 | 6   | https://github.com/eclipse-ee4j/glassfish/issues/23412  | Root cause same as JASPIC TCK NPE failures |
+|    |      |  |
+| Total failure count | 14   |  |
+
+Note: 
+* Below testsuites ran without any failure's : 
+assembly appclient concurrency connector ejb ejb30/bb ejb30/lite/appexception ejb30/lite/async ejb30/lite/basic ejb30/lite/ejbcontext ejb30/lite/enventry ejb30/lite/interceptor ejb30/lite/lookup ejb30/lite/naming ejb30/lite/nointerface ejb30/lite/packaging ejb30/lite/singleton ejb30/lite/stateful ejb30/lite/tx ejb30/lite/view ejb30/lite/xmloverride ejb30/assembly ejb30/timer ejb30/webservice ejb30/zombie ejb30/misc ejb30/sec ejb32 el integration jacc jaspic javaee javamail jbatch jdbc_appclient jdbc_ejb jdbc_jsp jdbc_servlet jms jpa_appmanaged jpa_appmanagedNoTx jpa_pmservlet jpa_puservlet jpa_stateful3 jpa_stateless3 jsf jsonb jsonp jsp jstl jta rmiiiop samples securityapi servlet signaturetest/javaee webservices13 websocket xa
+
+
+### Full Platform TCK results with JDK8
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/46/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1338/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1338/pipeline 
+
+Glassfish Bundle used:
+https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result : All Tests Pass!
+
+
+### Web Profile TCK results 
+
+CI Job: 
+https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/10/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1337/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1337/pipeline
+
+Glassfish Web Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/web/target/web.zip
+
+JDK Version: JDK11
+
+Result : All Tests Pass!
+
+
+### Standalone TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/43/ 
+
+Glassfish Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+Result : There is no failure while there is a total of 31 errors observed for jaxws.
+
+
 ## Date : 2021-03-15
 
 ### Full Platform TCK results with JDK11
