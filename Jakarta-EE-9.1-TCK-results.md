@@ -19,7 +19,7 @@ Result :
 |Test group      |Failure count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | ---------|
 | jaxrs | 8   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | Glassfish PR https://github.com/eclipse-ee4j/glassfish/pull/23432  has been merged |
-| webservices12 | 6   | https://github.com/eclipse-ee4j/jakartaee-tck/issues/649  |  |
+| webservices12 | 6   |   |  |
 |    |      |  |
 | Total failure count | 14   |  |
 
