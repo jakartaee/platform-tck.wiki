@@ -66,7 +66,13 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 JDK Version: JDK11
 
-Result : There is no failure while there is a total of 31 errors observed for jaxws.
+Results:
+
+|Test group      |Failure/Error count |Issue link(s) | Comments |
+| ----------- | ----------- | ----------- | ---------|
+| jaxws | 8   |  |  |
+|    |      |  |
+| Total Error count | 31    |  |
 
 
 ## Date : 2021-03-15
