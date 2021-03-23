@@ -5,7 +5,7 @@
 
 ### Full Platform TCK results with JDK11
 
-CI Job: (https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/44/ and https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/45/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1333/testReport/ and https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1336/testReport/]
+CI Job: (https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/44/, https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/45/, and https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/48/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1333/testReport/, https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1336/testReport/, and https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1342/]
 
 Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1333/pipeline  and https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1336/pipeline/
 
@@ -18,14 +18,13 @@ Result :
 
 |Test group      |Failure count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | ---------|
-| jaxrs | 8   |  https://github.com/eclipse-ee4j/jakartaee-tck/issues/640 | Glassfish PR https://github.com/eclipse-ee4j/glassfish/pull/23432  has been merged |
-| webservices12 | 6   |   |  |
+| webservices12 | 4   |   |  |
 |    |      |  |
-| Total failure count | 14   |  |
+| Total failure count | 4   |  |
 
 Note: 
 * Below testsuites ran without any failure's : 
-assembly appclient concurrency connector ejb ejb30/bb ejb30/lite/appexception ejb30/lite/async ejb30/lite/basic ejb30/lite/ejbcontext ejb30/lite/enventry ejb30/lite/interceptor ejb30/lite/lookup ejb30/lite/naming ejb30/lite/nointerface ejb30/lite/packaging ejb30/lite/singleton ejb30/lite/stateful ejb30/lite/tx ejb30/lite/view ejb30/lite/xmloverride ejb30/assembly ejb30/timer ejb30/webservice ejb30/zombie ejb30/misc ejb30/sec ejb32 el integration jacc jaspic javaee javamail jbatch jdbc_appclient jdbc_ejb jdbc_jsp jdbc_servlet jms jpa_appmanaged jpa_appmanagedNoTx jpa_pmservlet jpa_puservlet jpa_stateful3 jpa_stateless3 jsf jsonb jsonp jsp jstl jta rmiiiop samples securityapi servlet signaturetest/javaee webservices13 websocket xa
+assembly appclient concurrency connector ejb ejb30/bb ejb30/lite/appexception ejb30/lite/async ejb30/lite/basic ejb30/lite/ejbcontext ejb30/lite/enventry ejb30/lite/interceptor ejb30/lite/lookup ejb30/lite/naming ejb30/lite/nointerface ejb30/lite/packaging ejb30/lite/singleton ejb30/lite/stateful ejb30/lite/tx ejb30/lite/view ejb30/lite/xmloverride ejb30/assembly ejb30/timer ejb30/webservice ejb30/zombie ejb30/misc ejb30/sec ejb32 el integration jacc jaspic javaee javamail jaxrs jbatch jdbc_appclient jdbc_ejb jdbc_jsp jdbc_servlet jms jpa_appmanaged jpa_appmanagedNoTx jpa_pmservlet jpa_puservlet jpa_stateful3 jpa_stateless3 jsf jsonb jsonp jsp jstl jta rmiiiop samples securityapi servlet signaturetest/javaee webservices13 websocket xa
 
 
 ### Full Platform TCK results with JDK8
