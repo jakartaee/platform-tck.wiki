@@ -70,7 +70,7 @@ Results:
 
 |Test group      |Failure/Error count |Issue link(s) | Comments |
 | ----------- | ----------- | ----------- | ---------|
-| jaxws | 8   |  |  |
+| jaxws | 31   |  |  |
 |    |      |  |
 | Total Error count | 31    |  |
 
