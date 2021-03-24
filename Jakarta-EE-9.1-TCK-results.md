@@ -43,12 +43,12 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 JDK Version: JDK11
 
-Result : All Tests Pass!
+Result: All Tests Pass!
 
 
 ### Standalone TCK job build/runs results
 
-CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/43/ 
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/48/
 
 Glassfish Bundle used: 
 https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
