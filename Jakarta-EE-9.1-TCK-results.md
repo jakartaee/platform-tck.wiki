@@ -55,13 +55,7 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 JDK Version: JDK11
 
-Results:
-
-|Test group      |Failure/Error count |Issue link(s) | Comments |
-| ----------- | ----------- | ----------- | ---------|
-| jaxws | 31   |  |  |
-|    |      |  |
-| Total Error count | 31    |  |
+Results: All Tests Pass!
 
 
 ## Date : 2021-03-15
