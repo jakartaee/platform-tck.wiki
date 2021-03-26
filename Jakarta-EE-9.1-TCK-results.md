@@ -1,7 +1,8 @@
 # Weekly TCK results 
 
 ## Date : 2021-03-26
-### Standalone TCK job build/runs results
+
+### Old (from EE 9) Standalone TCK job build/runs results
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/99/ with https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/99/testReport/
 
