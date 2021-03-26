@@ -1,5 +1,18 @@
 # Weekly TCK results 
 
+## Date : 2021-03-26
+### Standalone TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/99/ with https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/99/testReport/
+
+Glassfish Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+Results: 3,060 failures
+
+
 
 ## Date : 2021-03-22
 
