@@ -11,7 +11,26 @@ https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/art
 
 JDK Version: JDK11
 
-Results: 3,060 failures
+Results: 3,060 failures:
+1. Common Annotations
+1. Authentication
+1. Authorization
+1. Concurrency
+1. Connector
+1. Expression Language (only signature tests)
+1. JSONB (only signature tests)
+1. JSONP (only signature tests)
+1. Messaging (only signature tests)
+1. Persistence ( only signature tests)
+1. Server Pages (only signature tests)
+1. Standard Tag Library
+1. RESTful Web Services (only signature tests)
+1. Security API
+1. Servlet
+1. SOAP with Attachments
+1. Enterprise Web Services
+1. Transactions
+
 
 
 
