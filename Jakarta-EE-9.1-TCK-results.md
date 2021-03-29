@@ -20,21 +20,6 @@ Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1
 
 Result : 1 EL TCK test failure is seen.
 
-### CDI, BV, DI TCK runs using glassfish porting kit bundles
-
-CI Job: [standalonetck-certification/94/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/standalonetck-certification/94/junit-reports-with-handlebars/testSuitesOverview.html) 
-
-Glassfish Bundle used: 
-https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-SNAPSHOT-nightly.zip
-
-CDI TCK : https://download.eclipse.org/jakartaee/cdi/3.0/cdi-tck-3.0.1-dist.zip
-
-DI TCK: https://download.eclipse.org/ee4j/cdi/inject/2.0/jakarta.inject-tck-2.0.1-bin.zip
-
-BV TCK: http://download.eclipse.org/ee4j/bean-validation/3.0/beanvalidation-tck-dist-3.0.0.zip
-
-Result : All Tests Pass.
-
 
 ## Date : 2021-03-26
 
