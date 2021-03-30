@@ -10,6 +10,13 @@ https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-SNAPSHOT-nightly.zip
 
 Result : All Tests Pass.
 
+Web Profile TCK certification
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification-web/24/testReport/
+
+Glassfish Web Bundle used: https://download.eclipse.org/ee4j/glassfish/web-6.1.0-SNAPSHOT-nightly.zip
+
+Result : All Tests Pass
+
 ### Certification using Promoted Standalone TCK job runs 
 
 The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/ were used to run the below jobs
