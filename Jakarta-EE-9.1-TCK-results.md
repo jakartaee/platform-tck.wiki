@@ -23,9 +23,11 @@ The promoted standalone TCKs at https://download.eclipse.org/ee4j/jakartaee-tck/
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/lastCompletedBuild/testReport/
 
+EL TCK certification run (post fix) - https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification/lastBuild/testReport/
+
 Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-SNAPSHOT-nightly.zip
 
-Result : 1 EL TCK test failure is seen.
+Result : All Tests Pass!!!
 
 
 ## Date : 2021-03-26
