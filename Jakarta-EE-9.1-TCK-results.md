@@ -29,6 +29,13 @@ Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1
 
 Result : All Tests Pass!!!
 
+### JAXB-TCK certification
+
+CI Job : https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/10/testReport/
+
+Result : All Tests Pass.
+
+
 
 ## Date : 2021-03-26
 
