@@ -47,7 +47,7 @@ Result : All Tests Pass.
 
 ### JAXB-TCK certification
 
-CI Job : https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/10/testReport/
+CI Job : Yet to run [eftl-jaxbtck-certification/9/junit-reports-with-handlebars](https://ci.eclipse.org/jakartaee-tck/job/eftl-jaxbtck-certification/9/junit-reports-with-handlebars/testSuitesOverview.html)
 
 Result : All Tests Pass.
 
