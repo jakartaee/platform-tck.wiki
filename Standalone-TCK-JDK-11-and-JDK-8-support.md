@@ -13,7 +13,7 @@ Standalone TCKs which support both JDK 11 and JDK 8 are:
 | JPA | 3.0.1 |
 | JSF | 3.0.1 |
 | JSONB | 2.0.1 |
-| JSONB | 2.0.1 |
+| JSONP | 2.0.1 |
 | JSP | 3.0.1 |
 | JSTL | 2.0.1 |
 | JTA | 2.0.1 |
