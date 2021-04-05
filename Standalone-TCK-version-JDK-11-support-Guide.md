@@ -1,0 +1,23 @@
+
+| TCK Name      | version |
+| ----------- | ----------- |
+| CAJ | 2.0.1 |
+| Concurrency | 2.0.1 |
+| Connector | 2.0.1 |
+| EL | 4.0.1 |
+| JACC | 2.0.1 |
+| JASPIC | 2.0.1 |
+| JAXRS | 3.0.2 |
+| JAXWS | 3.0.1 |
+| JMS | 3.0.1 |
+| JPA | 3.0.1 |
+| JSF | 3.0.1 |
+| JSONB | 2.0.1 |
+| JSONB | 2.0.1 |
+| JSP | 3.0.1 |
+| JSTL | 2.0.1 |
+| JTA | 2.0.1 |
+| SAAJ | 2.0.1 |
+| Security API | 2.0.1 |
+| Servlet | 5.0.2 |
+| Web Socket | 2.0.1 |
