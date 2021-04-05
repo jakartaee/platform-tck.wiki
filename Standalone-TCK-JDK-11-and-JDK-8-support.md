@@ -1,4 +1,4 @@
-
+Standalone TCKs which support both JDK 11 and JDK 8 are:
 | TCK Name      | version |
 | ----------- | ----------- |
 | CAJ | 2.0.1 |
