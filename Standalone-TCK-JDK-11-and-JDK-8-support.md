@@ -21,3 +21,6 @@ Standalone TCKs which support test run with both JDK 11 and JDK 8 are:
 | Security API | 2.0.1 |
 | Servlet | 5.0.2 |
 | Web Socket | 2.0.1 |
+| CDI porting kit | 3.0.1 |
+| DI porting kit | 2.0.0|
+| BV Porting kit | 3.0.0 |
