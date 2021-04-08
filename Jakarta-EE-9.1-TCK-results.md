@@ -1,4 +1,76 @@
 # Weekly TCK results 
+## Date : 2021-04-08
+
+### Full Platform TCK results with JDK11
+
+CI Job: (https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/51/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1387/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1387/pipeline
+
+Glassfish Bundle used:
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+Result: All Tests Pass!
+
+
+### Full Platform TCK results with JDK8
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/52/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1388/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1388/pipeline 
+
+Glassfish Bundle used:
+https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result: All Tests Pass!
+
+
+### Web Profile TCK results with JDK11
+
+CI Job: 
+https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/11/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1390/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1390/pipeline
+
+Glassfish Web Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/web/target/web.zip
+
+JDK Version: JDK11
+
+Result: All Tests Pass!
+
+### Web Profile TCK results with JDK8
+
+CI Job: 
+https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/12/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1391/testReport]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1391/pipeline
+
+Glassfish Web Bundle used: 
+https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result:
+
+
+
+### Standalone TCK job build/runs results
+
+CI Job: 
+
+Glassfish Bundle used: 
+https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
+
+JDK Version: JDK11
+
+Results:
+
+
 ## Date : 2020-03-29
 
 ### Full Platform TCK certification 
