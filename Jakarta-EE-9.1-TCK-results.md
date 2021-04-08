@@ -46,12 +46,12 @@ Result: All Tests Pass!
 ### Web Profile TCK results with JDK8
 
 CI Job: 
-https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/12/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1391/testReport]
+https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-web-910/13/ with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1392/testReport]
 
-Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1391/pipeline
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1392/pipeline
 
 Glassfish Web Bundle used: 
-https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/6.0.0/glassfish-6.0.0.zip
+https://download.eclipse.org/ee4j/glassfish/web-6.0.0.zip
 
 JDK Version: JDK8
 
