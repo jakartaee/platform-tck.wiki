@@ -55,20 +55,18 @@ https://download.eclipse.org/ee4j/glassfish/web-6.0.0.zip
 
 JDK Version: JDK8
 
-Result:
-
-
+Result: All Tests Pass!
 
 ### Standalone TCK job build/runs results
 
-CI Job: 
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/54/
 
 Glassfish Bundle used: 
 https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
 
 JDK Version: JDK11
 
-Results:
+Result: All Tests Pass! 
 
 
 ## Date : 2020-03-29
