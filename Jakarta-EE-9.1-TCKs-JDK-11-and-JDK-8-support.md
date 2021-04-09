@@ -1,4 +1,4 @@
-Jakarta EE 9.1 TCKs which support test run with both JDK 11 and JDK 8 are:
+Jakarta EE 9.1 TCKs build with JDK 8, which support test run with both JDK 11 and JDK 8 are:
 | TCK Name      | Version |
 | ----------- | ----------- |
 | CAJ | 2.0.1 |
