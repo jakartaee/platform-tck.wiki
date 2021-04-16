@@ -1,4 +1,51 @@
 # Weekly TCK results 
+## Date : 2021-04-16
+
+
+### Standalone EFTL TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/61/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK Version: JDK11
+
+Result: All Tests Pass! 
+
+
+### Standalone EFTL TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-standalonetck-build-run-910/62/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result: All Tests Pass! 
+
+
+### Standalone EPL TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/standalonetck-nightly-build-run-910/24
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK Version: JDK11
+
+Result: All Tests Pass! 
+
+
+### Standalone EPL TCK job build/runs results
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/job/9.1/job/standalonetck-nightly-build-run-910/25/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK Version: JDK8
+
+Result: All Tests Pass! 
+
+
 ## Date : 2021-04-08
 
 ### Full Platform TCK results with JDK11
