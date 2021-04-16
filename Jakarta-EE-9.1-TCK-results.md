@@ -1,6 +1,19 @@
 # Weekly TCK results 
 ## Date : 2021-04-16
 
+### Full Platform TCK results with JDK11
+
+CI Job: (https://ci.eclipse.org/jakartaee-tck/job/9.1/job/eftl-jakartaeetck-run-910/55/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1425/testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1425/pipeline
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK Version: JDK11
+
+Result: Test run in-progress(will update post complete)
+
+
 
 ### Standalone EFTL TCK job build/runs results
 
