@@ -11,7 +11,7 @@ Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1
 
 JDK Version: JDK11
 
-Result: Test run in-progress(will update post complete)
+Result: All Test Pass!
 
 
 
