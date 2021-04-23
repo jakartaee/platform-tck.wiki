@@ -27,4 +27,4 @@ Jakarta EE 9.1 TCKs build with JDK 8, which support test run with both JDK 11 an
 | DSOL | 2.0.0 |
 | JAXB | 3.0.1 |
 | JAF | 2.0.1 |
-| MAil | 2.0.1 |
+| Mail | 2.0.1 |
