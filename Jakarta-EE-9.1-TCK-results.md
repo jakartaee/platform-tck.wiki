@@ -9,7 +9,7 @@ Promoted TCK Bundle Location:
 
 Jakarta EE TCK bundle 9.1 Version info wiki - https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9.1-TCKs-JDK-11-and-JDK-8-support
 
-### Certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+### Certification of Standalone EFTL TCK bundles(including DSOL, JAF and MAIL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/141/ 
 
@@ -20,7 +20,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+### Certification of Standalone EFTL TCK bundles(including DSOL, JAF and MAIL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/142/ 
 
