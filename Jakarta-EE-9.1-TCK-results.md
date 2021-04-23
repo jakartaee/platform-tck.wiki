@@ -9,7 +9,7 @@ Promoted TCK Bundle Location:
 
 Jakarta EE TCK bundle 9.1 Version info wiki - https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9.1-TCKs-JDK-11-and-JDK-8-support
 
-### Promotion and certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+### Certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/141/ 
 
@@ -20,7 +20,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Promotion and certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+### Certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/142/ 
 
@@ -31,7 +31,7 @@ JDK version: 1.8
 Result : All Tests Pass!
 
 
-### Promotion and certification of Platform FULL PROFILE EFTL TCK bundles:
+### Certification of Platform FULL PROFILE EFTL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/39/
 
@@ -42,7 +42,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Promotion and certification of Platform  FULL PROFILE EFTL TCK bundles:
+### Certification of Platform  FULL PROFILE EFTL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/40/
 
@@ -54,7 +54,7 @@ Result : All Tests Pass!
 
 
 
-### Promotion and certification of Platform WEB PROFILE EFTL TCK bundles:
+### Certification of Platform WEB PROFILE EFTL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification-web/29/
 
@@ -65,7 +65,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Promotion and certification of Platform WEB PROFILE EFTL TCK bundles:
+### Certification of Platform WEB PROFILE EFTL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/40/
 
@@ -98,7 +98,7 @@ JDK version: 1.8
 Result : All Tests Pass!
 
 
-### Promotion and certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
+### Certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/104/
 
@@ -109,7 +109,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Promotion and certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
+### Certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/105/ 
 
@@ -120,7 +120,7 @@ JDK version: 1.8
 Result : All Tests Pass!
 
 
-### Promotion and certification of Platform EPL TCK bundles:
+### Certification of Platform EPL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/jakartaeetck-certification/101/
 
@@ -131,7 +131,7 @@ JDK version: 11.0
 Result : All Tests Pass!
 
 
-### Promotion and certification of Platform EPL TCK bundles:
+### Certification of Platform EPL TCK bundles:
 
 CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/jakartaeetck-certification/102
 
