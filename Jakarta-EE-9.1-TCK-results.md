@@ -1,3 +1,147 @@
+# Certification results 
+
+Promoted TCK Bundle Location:
+
+* Jakarta EE 9.1 EFTL bundles promotion location - https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/promoted/
+* Jakarta EE 9.1 EPL bundles promotion location - https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9/promoted/
+* Jakarta EE 9.1 JAF TCK promotion location - https://download.eclipse.org/ee4j/jaf/tck/eftl/
+* Jakarta EE 9.1 Mail TCK promotion location - https://download.eclipse.org/ee4j/mail/tck/eftl/ 
+
+Jakarta EE TCK bundle 9.1 Version info wiki - https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9.1-TCKs-JDK-11-and-JDK-8-support
+
+### Promotion and certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/141/ 
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Standalone EFTL TCK bundles(including JAF and MAIL TCK):
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/142/ 
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK version: 1.8
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Platform FULL PROFILE EFTL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/39/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Platform  FULL PROFILE EFTL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/40/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK version: 1.8
+
+Result : All Tests Pass!
+
+
+
+### Promotion and certification of Platform WEB PROFILE EFTL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification-web/29/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/web-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Platform WEB PROFILE EFTL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jakartaeetck-certification/40/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/web-6.0.0.zip
+
+JDK version: 1.8
+
+Result : All Tests Pass!
+
+
+### JAXB-TCK EFTL certification
+
+CI Job : https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jaxbtck-certification/11/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### JAXB-TCK EFTL certification
+
+CI Job : https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-jaxbtck-certification/12/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK version: 1.8
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/104/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/105/ 
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK version: 1.8
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Platform EPL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/jakartaeetck-certification/101/
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
+
+JDK version: 11.0
+
+Result : All Tests Pass!
+
+
+### Promotion and certification of Platform EPL TCK bundles:
+
+CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/jakartaeetck-certification/102
+
+Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
+
+JDK version: 1.8
+
+Result : Test run in-progress.
+
+
 # Weekly TCK results 
 ## Date : 2021-04-16
 
