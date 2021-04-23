@@ -139,7 +139,7 @@ Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0
 
 JDK version: 1.8
 
-Result : Test run in-progress.
+Result : All Tests Pass!
 
 
 # Weekly TCK results 
