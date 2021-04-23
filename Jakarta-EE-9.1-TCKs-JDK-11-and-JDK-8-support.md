@@ -26,3 +26,5 @@ Jakarta EE 9.1 TCKs build with JDK 8, which support test run with both JDK 11 an
 | BV Porting kit | 3.0.0 |
 | DSOL | 2.0.0 |
 | JAXB | 3.0.1 |
+| JAF | 2.0.1 |
+| MAil | 2.0.1 |
