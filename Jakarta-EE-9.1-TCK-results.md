@@ -11,7 +11,10 @@ Jakarta EE TCK bundle 9.1 Version info wiki - https://github.com/eclipse-ee4j/ja
 
 ### Certification of Standalone EFTL TCK bundles(including DSOL, JAF and MAIL TCK):
 
-CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/141/ 
+CI Job: 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/141/ 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/143/ (For DSOL TCK)
+
 
 Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
 
@@ -22,7 +25,10 @@ Result : All Tests Pass!
 
 ### Certification of Standalone EFTL TCK bundles(including DSOL, JAF and MAIL TCK):
 
-CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/142/ 
+CI Job: 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/142/ 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/eftl-standalonetck-certification/144/ (For DSOL TCK)
+
 
 Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
 
@@ -100,7 +106,10 @@ Result : All Tests Pass!
 
 ### Certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
 
-CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/104/
+CI Job: 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/104/
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/106 (DSOL TCK)
+
 
 Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.1.0-RC1.zip
 
@@ -111,7 +120,9 @@ Result : All Tests Pass!
 
 ### Certification of Standalone EPL TCK bundles(including CDI, DI, BV glassfish porting kits and DSOL TCK):
 
-CI Job: https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/105/ 
+CI Job: 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/105/ 
+- https://ci.eclipse.org/jakartaee-tck/view/EPL-EFTL-CERTIFICATION-JOBS/job/standalonetck-certification/107 (DSOL TCK)
 
 Glassfish Bundle used: https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0.zip
 
