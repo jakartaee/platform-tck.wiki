@@ -7,4 +7,6 @@
 
 ### [Jakarta EE 9.1 TCK results](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9.1-TCK-results)
 
+### [Jakarta EE 9.1 TCK test issues when running on JDK12+](https://github.com/eclipse-ee4j/jakartaee-tck/projects/3)
+
 ### [Questions + Answers](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-9-Platform-TCK-Questions---Answers)
