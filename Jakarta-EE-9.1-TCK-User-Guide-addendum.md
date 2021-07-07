@@ -15,3 +15,6 @@
 - orbTest (package -com.sun.ts.tests.ejb30.bb.session.stateless.annotation.resource.Client)
 
 - clientOrbTest (package -com.sun.ts.tests.ejb30.bb.session.stateless.annotation.resource.Client)
+
+## The TCK Process versus TCK User Guide
+Please follow the rules + guidelines mentioned in the [TCK Process] (https://jakarta.ee/committees/specification/tckprocess) over what the TCK User Guide describes.
