@@ -1,0 +1,1 @@
+As Stuart mentioned on https://www.eclipse.org/lists/servlet-dev/msg00377.html [QuarkusTestProcessor.java](https://github.com/quarkusio/resteasy-reactive-testsuite/blob/master/tests/src/test/java/com/sun/ts/tests/jaxrs/QuarkusTestProcessor.java) is a good example of converting an existing Java testsuite to use a new technology.
