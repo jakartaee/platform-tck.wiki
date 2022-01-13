@@ -62,7 +62,7 @@ _Note the script sets paths for javaee.home and javaee.home.ri in jakartaee-tck/
      export GF_BUNDLE_URL=https://ci.eclipse.org/jakartaee-tck/job/build-glassfish/lastSuccessfulBuild/artifact/appserver/distributions/glassfish/target/glassfish.zip
      export PROFILE=full
      export ANT_HOME=/path/to/apache-ant
-     export JAVA_HOME=/path/to/jdk8
+     export JAVA_HOME=/path/to/jdk11
      export PATH=$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
      export LANG="en_US.UTF-8"
 ```
