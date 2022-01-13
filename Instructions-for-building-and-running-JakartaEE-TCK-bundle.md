@@ -32,7 +32,7 @@ Optional:
      export GF_HOME=/path/to/install/glassfish
 ```
 
-_Note that GF_HOME is a to be set to the *parent* folder of GlassFish bundle; a folder containing the "glassfish6" folder, which is the hardcoded name_
+_Note that GF_HOME is a to be set to the *parent* folder of GlassFish bundle; a folder containing the "glassfish7" folder, which is the hardcoded name_
 
 _If GF_HOME is not set it defaults to BASEDIR, where the GlassFish downloaded from GF_BUNDLE_URL is installed. ANT_HOME defaults to /usr/share/ant/ and JAVA_HOME to /opt/jdk1.8.0_171_
 
