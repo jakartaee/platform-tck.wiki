@@ -1,6 +1,6 @@
 # Build instructions - JakartaEE TCK Bundle
 ## System Requirements
-- JDK 8u191+
+- JDK 11
 - Apache Ant 1.10.5+
 - JTHarness 5.0 (Included in the repository)
 
