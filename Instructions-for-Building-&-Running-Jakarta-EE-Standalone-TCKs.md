@@ -4,10 +4,10 @@
 ## 1. Set the following environment variables
          export WORKSPACE=<local directory where Jakarta EE TCK repo is checked out>
          export ANT_HOME=<Ant Home Path>
-         export JAVA_HOME=<JDK 8>
+         export JAVA_HOME=<JDK 11>
          export M2_HOME=<apache-maven home path>
          export PATH=$M2_HOME/bin:$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
-         export GF_BUNDLE_URL=/path/to/glassfish-bundle-5.1.0/ (to download the glassfish bundle to WORKSPACE(=GF_HOME by default) which is used to obtain API jars)
+         export GF_BUNDLE_URL=/path/to/glassfish-bundle-7.0.0/ (to download the glassfish bundle to WORKSPACE(=GF_HOME by default) which is used to obtain API jars)
  
 ## 2. Execute $WORKSPACE/docker/build_standalonetck.sh script to build the standalone TCKs. 
     
@@ -28,7 +28,7 @@ Execute "sh docker/build_standalonetck.sh all" to build all the standalone TCKs 
 ## 1. Set the following environment variables
          export WORKSPACE=<local directory where Jakarta EE TCK bundle is checked out>
          export ANT_HOME=<Ant Home Path>
-         export JAVA_HOME=<JDK 8>
+         export JAVA_HOME=<JDK 11>
          export M2_HOME=<apache-maven 3.x.x>
          export PATH=$M2_HOME/bin:$JAVA_HOME/bin:$ANT_HOME/bin/:$PATH
          export GF_BUNDLE_URL=<url to download glassfish bundle to WORKSPACE>
