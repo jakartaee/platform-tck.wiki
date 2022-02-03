@@ -10,3 +10,10 @@ References:
 
 The historic purpose of maintaining a list of assertions is to identify the *important* test cases to cover with TCK tests (see the above JCP TCK doc link for a thorough description of the process).  Such that the list of test assertions to cover writing tests for, is created before any TCK tests are added for a new Specification release.  
 
+Also remember that the [TCK Process 1.1 document](https://jakarta.ee/committees/specification/tckprocess/) describes test assertions:
+* The following scenarios are considered in scope for test challenges:
+  * Claims that a test assertion conflicts with the specification.
+  *  Claims that a test asserts requirements over and above that of the specification.
+  *  Claims that an assertion of the specification is not sufficiently implementable.
+  *  Claims that a test is not portable or depends on a particular implementation.
+
