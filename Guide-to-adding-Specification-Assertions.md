@@ -4,6 +4,7 @@ We need more discussion around the requirements for adding assertions to new TCK
 
 References:
 * [Platform TCK Call #7 ](https://docs.google.com/document/d/1V1dDLJkd14EDRMPeuI0VzPtU4Lbli8FFBd1pLDLlOrY/edit#) talked about test assertions ([also watch recording of call](youtu.be/LrqJWKsrwJ4)).
+* [Platform TCK mailing list discussion on Assertion IDs](https://www.eclipse.org/lists/jakartaee-tck-dev/threads.html#01494).
 * [JCP TCK doc](https://jcp.org/en/resources/guide-tck) (see reference links near end of document).
 * Oasis document on [test assertions.](https://www.oasis-open.org/committees/download.php/44696/taguidelines-v1.0-wd02.pdf).
 * W3C document on [test assertions.](https://www.w3.org/TR/qaframe-spec/).
