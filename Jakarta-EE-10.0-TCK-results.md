@@ -18,7 +18,7 @@ Result :
 | ----------- | ----------- | ----------- | ------------ |
 | concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
 | connector |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/connectortck.log | |
-| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | fix for provider not found failures in-progress|
+| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/869 covers 304 failures |
 | JACC |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jacctck.log ||
 | JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaspictck.log ||
 | JAXWS |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaxwstck.log ||
