@@ -30,4 +30,15 @@ Result :
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
 | Total failure count |  6365  |  | |
 
-Note: *
+Note:
+Standalone TCK build failures with following directories(JAXRS build failures will be ignored, since the tck is marked for removal from jakarta ee tck repo):
+src/com/sun/ts/tests/jaxrs/api/client/clientrequestcontext
+src/com/sun/ts/tests/jaxrs/api/client/clientresponsecontext
+src/com/sun/ts/tests/jaxrs/api/rs/core/responsebuilder
+src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate
+src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/create
+src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/setinstance
+src/com/sun/ts/tests/jaxrs/common/provider
+src/com/sun/ts/tests/jaxrs/ee/rs/container/responsecontext
+src/com/sun/ts/tests/jaxrs/ee/rs/core/response
+src/com/sun/ts/tests/jms/ee20/resourcedefs/annotations
