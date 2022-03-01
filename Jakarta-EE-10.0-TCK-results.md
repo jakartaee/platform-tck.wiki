@@ -20,6 +20,9 @@ Result :
 | connector |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/connectortck.log | |
 | el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | |
 | JACC |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jacctck.log ||
+| JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaspictck.log ||
+| JAXWS |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaxwstck.log ||
+
 | Total failure count |    |  |
 
 Note: 
