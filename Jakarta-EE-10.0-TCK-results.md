@@ -16,15 +16,15 @@ Result :
 
 |TCK      |Failure count |Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/concurrencytck.log | TCK marked for removal |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
 | connector |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/connectortck.log | |
 | el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | |
 | JACC |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jacctck.log ||
 | JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaspictck.log ||
 | JAXWS |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jaxwstck.log ||
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsptck.log ||
-| JSTL |  455  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jstltck.log ||
-| JSF |  5371  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsftck.log ||
+| JSTL/ |  455  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jstltck.log ||
+| JSF |  5371  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsftck.log |  TCK will be removed from Jakarta EE TCK repo during Jakarta EE 10? |
 | securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/securityapitck.log ||
 | servlet |  80  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/servlettck.log ||
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/websockettck.log ||
