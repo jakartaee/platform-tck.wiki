@@ -1,0 +1,23 @@
+
+## Date : 2022-03-01
+
+### Standalone TCK results with JDK11
+
+CI Job: [eftl-jakartaeetck-run-910/24](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/66/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667//testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/66/pipeline
+
+Glassfish Bundle used:
+ https://jakarta.oss.sonatype.org/content/repositories/staging/org/glassfish/main/distributions/glassfish/7.0.0-M2/glassfish-7.0.0-M2.zip
+
+JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |Issue link(s) |
+| ----------- | ----------- | ----------- |
+| appclient | 12   |  |
+| Total failure count |    |  |
+
+Note: 
+* NA
