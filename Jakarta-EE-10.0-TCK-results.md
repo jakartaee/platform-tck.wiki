@@ -31,7 +31,7 @@ Result :
 
 
 
-| Total failure count |    |  |
+| Total failure count |  6365  |  |
 
 Note: 
 * NA
