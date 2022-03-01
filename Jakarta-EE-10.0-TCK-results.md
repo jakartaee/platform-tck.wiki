@@ -14,9 +14,9 @@ JDK Version: JDK11
 
 Result :
 
-|TCK      |Failure count |Issue link(s) |
+|TCK      |Failure count |Log link(s) |
 | ----------- | ----------- | ----------- |
-| websocket |    |  |
+| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log |
 | Total failure count |    |  |
 
 Note: 
