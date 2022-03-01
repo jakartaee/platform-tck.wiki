@@ -14,9 +14,12 @@ JDK Version: JDK11
 
 Result :
 
-|TCK      |Failure count |Log link(s) |
-| ----------- | ----------- | ----------- |
-| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log |
+|TCK      |Failure count |Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/concurrencytck.log | TCK marked for removal |
+| connector |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/connectortck.log | |
+| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | |
+|  |    |  ||
 | Total failure count |    |  |
 
 Note: 
