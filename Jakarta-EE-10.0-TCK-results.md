@@ -32,13 +32,13 @@ Result :
 
 Note:
 Standalone TCK build failures with following directories(JAXRS build failures will be ignored, since the tck is marked for removal from jakarta ee tck repo):
-src/com/sun/ts/tests/jaxrs/api/client/clientrequestcontext
-src/com/sun/ts/tests/jaxrs/api/client/clientresponsecontext
-src/com/sun/ts/tests/jaxrs/api/rs/core/responsebuilder
-src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate
-src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/create
-src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/setinstance
-src/com/sun/ts/tests/jaxrs/common/provider
-src/com/sun/ts/tests/jaxrs/ee/rs/container/responsecontext
-src/com/sun/ts/tests/jaxrs/ee/rs/core/response
-src/com/sun/ts/tests/jms/ee20/resourcedefs/annotations
+* src/com/sun/ts/tests/jaxrs/api/client/clientrequestcontext
+* src/com/sun/ts/tests/jaxrs/api/client/clientresponsecontext
+* src/com/sun/ts/tests/jaxrs/api/rs/core/responsebuilder
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/create
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/setinstance
+* src/com/sun/ts/tests/jaxrs/common/provider
+* src/com/sun/ts/tests/jaxrs/ee/rs/container/responsecontext
+* src/com/sun/ts/tests/jaxrs/ee/rs/core/response
+* src/com/sun/ts/tests/jms/ee20/resourcedefs/annotations
