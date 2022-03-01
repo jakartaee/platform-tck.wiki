@@ -31,7 +31,7 @@ Result :
 | Total failure count |  6365  |  | |
 
 Note:
-Standalone TCK build failures with following directories(JAXRS build failures will be ignored, since the tck is marked for removal from jakarta ee tck repo):
+Standalone TCK build failures with following directories(JAXRS build failures will be ignored, since the jaxrs standalone tck is marked for removal from jakarta ee tck repo):
 * src/com/sun/ts/tests/jaxrs/api/client/clientrequestcontext
 * src/com/sun/ts/tests/jaxrs/api/client/clientresponsecontext
 * src/com/sun/ts/tests/jaxrs/api/rs/core/responsebuilder
