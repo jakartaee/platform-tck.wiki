@@ -28,10 +28,7 @@ Result :
 | securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/securityapitck.log ||
 | servlet |  80  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/servlettck.log ||
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/websockettck.log ||
-
-
-
-| Total failure count |  6365  |  |
+| Total failure count |  6365  |  | |
 
 Note: 
 * NA
