@@ -25,7 +25,7 @@ Result :
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
 | JSTL |  455  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jstltck.log ||
 | JSF |  5371  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsftck.log |  TCK will be removed from Jakarta EE TCK repo during Jakarta EE 10? |
-| securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/securityapitck.log ||
+| securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/securityapitck.log |jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8169312/server.log) from local run |
 | servlet |  80  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/servlettck.log ||
 | jms |  4  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jmstck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/851#issuecomment-1051133689 OpenMQ need to be have JMS3.1 |
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
