@@ -22,7 +22,7 @@ Result :
 | JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jaspictck.log| |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
 | JSTL |  74  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jstltck.log ||
-| JPA |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jpatck.log | |
+| JPA |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jpatck.log | https://github.com/eclipse-ee4j/jakartaee-tck/pull/775#issuecomment-1057658860 |
 | JSF |  5372  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jsftck.log |   |
 | securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/securityapitck.log |jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8169312/server.log) from local run |
 | servlet |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/servlettck.log ||
