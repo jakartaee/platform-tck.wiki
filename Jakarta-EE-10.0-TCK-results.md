@@ -1,3 +1,43 @@
+## Date : 2022-03-02
+
+### Standalone TCK results with JDK11
+
+CI Job: [eftl-jakartaeetck-run-100/71](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/71/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672//testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/71/pipeline
+
+Glassfish Bundle used:
+GF build date: Mar  2 05:58 
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+
+JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| el |  313  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/eltck.log | PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/869 covers 304 failures |
+| JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
+| JSTL |  455  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jstltck.log ||
+| JSF |  5371  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jsftck.log |  TCK will be removed from Jakarta EE TCK repo during Jakarta EE 10? |
+| securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/securityapitck.log |jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8169312/server.log) from local run |
+| servlet |  80  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/servlettck.log ||
+| jms |  4  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/jmstck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/851#issuecomment-1051133689 OpenMQ need to be have JMS3.1 |
+| websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1667/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
+| Total failure count |  6369  |  | |
+
+Note:
+Standalone TCK build failures with following directories(JAXRS build failures will be ignored, since the jaxrs standalone tck is marked for removal from jakarta ee tck repo):
+* src/com/sun/ts/tests/jaxrs/api/client/clientrequestcontext
+* src/com/sun/ts/tests/jaxrs/api/client/clientresponsecontext
+* src/com/sun/ts/tests/jaxrs/api/rs/core/responsebuilder
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/create
+* src/com/sun/ts/tests/jaxrs/api/rs/ext/runtimedelegate/setinstance
+* src/com/sun/ts/tests/jaxrs/common/provider
+* src/com/sun/ts/tests/jaxrs/ee/rs/container/responsecontext
+* src/com/sun/ts/tests/jaxrs/ee/rs/core/response
+* src/com/sun/ts/tests/jms/ee20/resourcedefs/annotations
 
 ## Date : 2022-03-01
 
