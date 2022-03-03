@@ -6,8 +6,9 @@ CI Job: [eftl-jakartaeetck-run-100/71](https://ci.eclipse.org/jakartaee-tck/job/
 
 Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/71/pipeline
 
-Glassfish Bundle used:
-GF build date: Mar  2 05:58 
+Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/build_standalone-tcks.log
+
+Glassfish Bundle: build date: Mar  2 05:58 
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
 
 JDK Version: JDK11
