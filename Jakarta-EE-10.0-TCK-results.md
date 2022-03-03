@@ -14,7 +14,7 @@ JDK Version: JDK11
 
 Result :
 
-|TCK      |Failure count |Log link(s) | comments |
+|TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
 | el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/eltck.log | PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/869 covers 304 failures |
