@@ -17,7 +17,7 @@ Result :
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
-| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/eltck.log | PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/869 covers 304 failures |
+| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/eltck.log |  |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
 | JSTL |  74  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jstltck.log ||
 | JSF |  5372  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/jsftck.log |  TCK will be removed from Jakarta EE TCK repo during Jakarta EE 10? |
