@@ -11,7 +11,7 @@ Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-t
 Glassfish Bundle: build date: Mar  2 05:58 
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
 
-TCK run JDK Version: JDK11
+JDK Version for TCK run: JDK11
 
 Result :
 
