@@ -1,5 +1,39 @@
 ## Date : 2022-03-02
 
+### Standalone TCK results with JDK17
+
+CI Job: [eftl-jakartaeetck-run-100/72](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/72/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673//testReport/]
+
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/72/pipeline
+
+Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/build_standalone-tcks.log
+
+Glassfish Bundle: build date: Mar  2 05:58 
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+
+JDK Version for TCK run: JDK17
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| connector |  132  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/connectortck.log | TCK marked for removal from Jakarta EE TCK repo |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
+| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/eltck.log |  |
+| JASPIC |  106  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jaspictck.log| |
+| JAXWS |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jaxwstck.log| |
+| JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
+| JSTL |  45  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jstltck.log ||
+| JPA |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jpatck.log | https://github.com/eclipse-ee4j/jakartaee-tck/pull/775#issuecomment-1057658860 |
+| JSF |  5371  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/jsftck.log |   |
+| securityapi |  84  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/securityapitck.log |jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8169312/server.log) from local run |
+| servlet |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/servlettck.log ||
+| websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
+| Total failure count |  5805  |  | |
+
+
+## Date : 2022-03-02
+
 ### Standalone TCK results with JDK11
 
 CI Job: [eftl-jakartaeetck-run-100/71](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/71/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672//testReport/]
