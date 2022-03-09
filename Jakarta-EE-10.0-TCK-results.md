@@ -17,7 +17,7 @@ Result :
 
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/concurrencytck.log | TCK marked for removal from Jakarta EE TCK repo |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo |
 | el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/eltck.log |  |
 | JASPIC |  107  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/jaspictck.log| |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
