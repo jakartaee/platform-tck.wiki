@@ -27,7 +27,7 @@ Result :
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/securityapitck.log | |
 | servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  4  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
-| Total failure count |    |  | |
+| Total failure count | 5457   |  | |
 
 
 
