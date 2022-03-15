@@ -4,7 +4,7 @@
 
 CI Job: [eftl-jakartaeetck-run-100/81](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/81/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/testReport/]
 
-Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/81/pipeline
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1692/pipeline
 
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/build_standalone-tcks.log
 
