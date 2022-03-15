@@ -2,16 +2,16 @@
 
 ### Standalone TCK results
 
-CI Job: [eftl-jakartaeetck-run-100/78](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/78/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/testReport/]
+CI Job: [eftl-jakartaeetck-run-100/81](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/81/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/testReport/]
 
-Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/78/pipeline
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10%2Feftl-standalonetck-build-run-100/detail/eftl-standalonetck-build-run-100/81/pipeline
 
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/build_standalone-tcks.log
 
-Glassfish Bundle: build date: Mar  8 05:59  
+Glassfish Bundle: build date: Mar 15 05:59  
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
 
-JDK Version for TCK run: JDK11
+JDK Version for TCK run: 11
 
 Result :
 
