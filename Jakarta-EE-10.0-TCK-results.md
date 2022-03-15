@@ -25,7 +25,7 @@ Result :
 | JPA |  2  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jpatck.log | https://github.com/eclipse-ee4j/jakartaee-tck/pull/775#issuecomment-1057658860 |
 | JSF |  5372  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jsftck.log |   |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/securityapitck.log |jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8169312/server.log) from local run |
-| servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/servlettck.log | PR https://github.com/eclipse-ee4j/glassfish/pull/23854 fix for 1 failure, issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
+| servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  4  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
 | Total failure count |    |  | |
 
