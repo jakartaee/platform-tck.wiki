@@ -26,7 +26,7 @@ Result :
 | JSF |  5248  |  |   |
 | securityapi |  68  |  | |
 | servlet |  38  |  | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
-| websocket |  4  |  |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
+| websocket |  4  |  |Tyrus 2.1.0-M2 to fix 3 tests. sendPongDelaysTimoutOnServerTest seems to be intermittent issue, will monitor|
 | Total failure count | 5457   |  | |
 
 
