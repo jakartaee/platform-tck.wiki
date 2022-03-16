@@ -17,16 +17,16 @@ Result :
 
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo |
-| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/eltck.log |  |
-| JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jaspictck.log| |
-| JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
-| JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jstltck.log ||
-| JPA |  2  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jpatck.log | https://github.com/eclipse-ee4j/jakartaee-tck/pull/775#issuecomment-1057658860 |
-| JSF |  5248  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/jsftck.log |   |
-| securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/securityapitck.log | |
-| servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
-| websocket |  4  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
+| concurrency |  1  |  |Standalone TCK has been marked for removal from Jakarta EE TCK repo |
+| el |  9  |  |  |
+| JASPIC |  38  | | |
+| JSP |  9  |  |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
+| JSTL |  40  |  ||
+| JPA |  2  |  | https://github.com/eclipse-ee4j/jakartaee-tck/pull/775#issuecomment-1057658860 |
+| JSF |  5248  |  |   |
+| securityapi |  68  |  | |
+| servlet |  38  |  | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
+| websocket |  4  |  |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
 | Total failure count | 5457   |  | |
 
 
