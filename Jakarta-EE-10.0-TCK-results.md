@@ -9,7 +9,7 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/ja
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1692/artifact/build_standalone-tcks.log
 
 Glassfish Bundle: build date: Mar 15 05:59  
-Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 JDK Version for TCK run: 11
 
@@ -42,7 +42,7 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1683/artifact/build_standalone-tcks.log
 
 Glassfish Bundle: build date: Mar  8 05:59  
-Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 JDK Version for TCK run: JDK11
 
@@ -75,7 +75,7 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1673/artifact/build_standalone-tcks.log
 
 Glassfish Bundle: build date: Mar  2 05:58 
-Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 JDK Version for TCK run: JDK17
 
@@ -109,7 +109,7 @@ Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/10
 Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1672/artifact/build_standalone-tcks.log
 
 Glassfish Bundle: build date: Mar  2 05:58 
-Location: https://download.eclipse.org/ee4j/glassfish/glassfish-nightly.zip
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 JDK Version for TCK run: JDK11
 
