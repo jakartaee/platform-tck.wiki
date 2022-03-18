@@ -24,7 +24,7 @@ Result :
 | JSTL |  40  |  ||
 | JPA |  2  |  | Fix - https://github.com/eclipse-ee4j/eclipselink/pull/1452 |
 | JSF |  5248  |  |   |
-| securityapi |  68  |  | jakarta.security.enterprise-api.jar missing from glassfish7/glassfish/modules. From server.log java.lang.NoClassDefFoundError: jakarta/security/enterprise/identitystore/IdentityStoreHandler server.log from local run|
+| securityapi |  68 |  |   server.log  [server.log](https://github.com/eclipse-ee4j/jakartaee-tck/files/8308045/server.log) from local run|
 | servlet |  38  |  | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  4  |  |Tyrus 2.1.0-M2 to fix 3 tests. sendPongDelaysTimoutOnServerTest seems to be intermittent issue, will monitor|
 | Total failure count | 5457   |  | |
