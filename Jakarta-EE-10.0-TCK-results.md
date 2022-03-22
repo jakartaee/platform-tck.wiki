@@ -3,10 +3,12 @@
 ### Standalone TCK results
 
 CI Job: [eftl-jakartaeetck-run-100/85](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/85/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/testReport/]
+[eftl-jakartaeetck-run-100/86](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/86/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/testReport/] (Run with JSF failure fix)
 
-Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1701/pipeline , https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1704/pipeline
 
-Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/build_standalone-tcks.log , https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/artifact/build_standalone-tcks.log
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1701/pipeline , https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1704/pipeline (Run with JSF failure fix)
+
+Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/build_standalone-tcks.log , https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/artifact/build_standalone-tcks.log (Run with JSF failure fix)
 
 Glassfish Bundle: build date: Mar 18 06:08  
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
