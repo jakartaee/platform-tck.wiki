@@ -4,9 +4,9 @@
 
 CI Job: [eftl-jakartaeetck-run-100/85](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/85/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/testReport/]
 
-Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1701/pipeline
+Pipeline URL: https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1701/pipeline , https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1704/pipeline
 
-Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/build_standalone-tcks.log
+Standalone TCK compile log: https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/build_standalone-tcks.log , https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/artifact/build_standalone-tcks.log
 
 Glassfish Bundle: build date: Mar 18 06:08  
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
@@ -23,7 +23,7 @@ Result :
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug|
 | JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/jstltck.log | Tracker issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/882, https://github.com/eclipse-ee4j/wasp/issues/43|
 | JPA |  2  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/jpatck.log | Fix - https://github.com/eclipse-ee4j/eclipselink/pull/1452 |
-| JSF |  5,246  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/jsftck.log |  Fix https://github.com/eclipse-ee4j/jakartaee-tck/pull/903 should bring down failures to 1001, once merged |
+| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/artifact/jsftck.log |  Fix https://github.com/eclipse-ee4j/jakartaee-tck/pull/903 has brought down failures to 1001 |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
 | servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
