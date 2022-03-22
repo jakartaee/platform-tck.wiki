@@ -37,7 +37,7 @@ Result :
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
 | servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
-| Total failure count |  5454  |  | |
+| Total failure count |  1209  |  | |
 
 
 ## Date : 2022-03-15
