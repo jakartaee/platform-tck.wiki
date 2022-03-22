@@ -36,7 +36,7 @@ Result :
 | JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1704/artifact/jsftck.log |  Fix https://github.com/eclipse-ee4j/jakartaee-tck/pull/903 has brought down failures to 1001 |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
 | servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
-| websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777 As mentioned in the comment it is Glassfish bug|
+| websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777, Tyrus 2.1.0-M2 to fix 2 (or 3) tests, also TCK challenge https://github.com/eclipse-ee4j/jakartaee-tck/issues/873 is open for one test |
 | Total failure count |  1209  |  | |
 
 
