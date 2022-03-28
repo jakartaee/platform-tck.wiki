@@ -107,7 +107,7 @@ Result :
 |webservices12| 126 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/58/steps/197/log/?start=0||
 |webservices13| 53| https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/59/steps/184/log/?start=0||
 |websocket| 7 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/60/steps/180/log/?start=0 ||
-| Total failure count |    |  | |
+| Total failure count |  2359  |  | |
 
 ## Date : 2022-03-20 & 2022-03-21
 
