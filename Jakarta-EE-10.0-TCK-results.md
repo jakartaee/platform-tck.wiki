@@ -43,6 +43,7 @@ Result :
 ### Platform TCK results
 
 CI Job: 
+
 [eftl-jakartaeetck-run-100/15](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/15/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1710/testReport/]
 
 [eftl-jakartaeetck-run-100/16](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/16/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1711/testReport/]
