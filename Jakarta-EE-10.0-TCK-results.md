@@ -21,7 +21,7 @@ Result :
 
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1701/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo |
 | el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/eltck.log |  |
 | JASPIC |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/jaspictck.log| Exception seen with GF logs: SecurityClassLoad java.lang.ClassNotFoundException: org.glassfish.wasp.runtime.ProtectedFunctionMapper$1 not found by org.glassfish.wasp.wasp [274] at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1585) at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79) at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1970) |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug, https://github.com/eclipse-ee4j/wasp/issues/43 is supposed to address this. |
