@@ -86,7 +86,7 @@ Result :
 |jpa_appmanaged| 2 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/69/steps/279/log/?start=0||
 |jpa_appmanagedNoTx| 2|https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/70/steps/278/log/?start=0||
 |jpa_pmservlet | 2 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/71/steps/261/log/?start=0||
-|jpa_puservlet ||https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/72/steps/271/log/?start=0||
+|jpa_puservlet | 2 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/72/steps/271/log/?start=0||
 |jpa_stateful3 | 2 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/73/steps/272/log/?start=0||
 |jpa_stateless3| 2 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/74/steps/276/log/?start=0||
 |jsf||https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1711/nodes/75/steps/257/log/?start=0||
