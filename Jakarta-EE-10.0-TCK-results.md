@@ -98,8 +98,8 @@ Result :
 |securityapi| 67 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/55/steps/183/log/?start=0||
 |servlet| 38 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/56/steps/200/log/?start=0 ||
 |signature test| 4 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/57/steps/179/log/?start=0||
-|webservices12||https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/58/steps/197/log/?start=0||
-|webservices13|| https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/59/steps/184/log/?start=0||
+|webservices12| 126 |https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/58/steps/197/log/?start=0||
+|webservices13| 53| https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/59/steps/184/log/?start=0||
 |websocket| 7 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1712/nodes/60/steps/180/log/?start=0 ||
 | Total failure count |    |  | |
 
