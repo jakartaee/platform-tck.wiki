@@ -4,6 +4,7 @@
 
 ### Platform TCK results
 
+
 CI Job: 
 
 [eftl-jakartaeetck-run-100/18] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/)
@@ -11,6 +12,7 @@ CI Job:
 [eftl-jakartaeetck-run-100/19] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/)
 
 [eftl-jakartaeetck-run-100/20] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/)
+
 
 
 Pipeline URL:
@@ -22,9 +24,12 @@ Pipeline URL:
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1722/pipeline (339 failures)
 
 
+
 Glassfish Bundle build date:  Apr  2 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
 
+
 TCK run JDK Version: JDK11
+
 
 Result :
 
@@ -67,7 +72,9 @@ Result :
 
 ## Date : 2022-04-03
 
+
 ### Platform TCK results
+
 
 CI Job: 
 [eftl-jakartaeetck-run-100/21] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/)
@@ -75,6 +82,7 @@ CI Job:
 [eftl-jakartaeetck-run-100/22] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/)
 
 [eftl-jakartaeetck-run-100/23] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/)
+
 
 
 Pipeline URL:
@@ -85,9 +93,9 @@ Pipeline URL:
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1725/pipeline (965 failures, Post 15 hour run timeout completion, job got aborted)
 
 
-Total failures: 
 
 Glassfish Bundle build date:  Apr  3 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
+
 
 TCK run JDK Version: JDK17
 
