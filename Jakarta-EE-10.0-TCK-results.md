@@ -26,7 +26,7 @@ Result :
 | JASPIC |  106  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jaspictck.log | |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug, https://github.com/eclipse-ee4j/wasp/issues/43 is supposed to address this. |
 | JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jstltck.log | Tracker issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/882, https://github.com/eclipse-ee4j/wasp/issues/43|
-| JSF |  1001  | issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
+| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsftck.log | issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
 | servlet |  22  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | Total failure count |  1388  |  | |
@@ -58,7 +58,7 @@ Result :
 | el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/eltck.log |  |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug, https://github.com/eclipse-ee4j/wasp/issues/43 is supposed to address this. |
 | JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/jstltck.log | Tracker issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/882, https://github.com/eclipse-ee4j/wasp/issues/43|
-| JSF |  1001  | issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
+| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/jsftck.log | issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
 | servlet |  22  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | Total failure count |  1150  |  | |
