@@ -1,3 +1,89 @@
+
+## Date : 2022-04-02
+
+
+### Platform TCK results
+
+CI Job: 
+[eftl-jakartaeetck-run-100/18](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/18/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/]
+[eftl-jakartaeetck-run-100/19](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/19/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/]
+[eftl-jakartaeetck-run-100/20](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/20/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/]
+
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1720/pipeline (820 failures)
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1721/pipeline (1021 failures)
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1722/pipeline (339 failures)
+
+
+Glassfish Bundle: build date:  Apr  2 04:59  
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+
+TCK run JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| ejb30/bb|  109  |  https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/69/steps/331/log/?start=0 | |
+| ejb30/lite/appexception |  73  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/70/steps/315/log/?start=0 | |
+|ejb30/lite/async |  93  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/71/steps/322/log/?start=0  | |
+|ejb30/lite/basic |  21  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/72/steps/326/log/?start=0 | |
+|ejb30/lite/ejbcontext | 10   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/73/steps/333/log/?start=0 | |
+|ejb30/lite/enventry |  6  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/74/steps/327/log/?start=0  | |
+|ejb30/lite/interceptor |  35  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/75/steps/325/log/?start=0 | |
+|ejb30/lite/lookup |   6 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/76/steps/309/log/?start=0  | |
+|ejb30/lite/naming |  11  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/77/steps/323/log/?start=0 | |
+|ejb30/lite/nointerface |  36  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/78/steps/330/log/?start=0 | |
+|ejb30/lite/packaging |  75  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/79/steps/310/log/?start=0 | |
+|ejb30/lite/singleton |  46  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/80/steps/328/log/?start=0 | |
+|ejb30/lite/stateful | 29   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/81/steps/311/log/?start=0 | |
+|ejb30/lite/tx | 75   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/82/steps/312/log/?start=0 | |
+|ejb30/lite/view | 19   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/83/steps/308/log/?start=0 | |
+|ejb30/lite/xmloverride | 6   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/84/steps/316/log/?start=0 | |
+|ejb30/webservice |   3 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/91/steps/441/log/?start=0  | |
+|ejb32|   170 |  | |
+|el|   21 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/56/steps/251/log/?start=0 | |
+|integration | 1  |  https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/57/steps/269/log/?start=0 | |
+|jsf| 999 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/75/steps/252/log/?start=0 ||
+|jsonb | 6| https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/49/steps/191/log/?start=0 ||
+|jsonp | 72 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/50/steps/199/log/?start=0 ||
+|jsp | 9 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/51/steps/180/log/?start=0 ||
+|jstl | 40 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/52/steps/189/log/?start=0 ||
+|jta | 108 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/53/steps/198/log/?start=0 ||
+|securityapi| 67 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/55/steps/182/log/?start=0 ||
+|servlet| 22 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/56/steps/200/log/?start=0 ||
+|signature test| 4 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/57/steps/181/log/?start=0 | Failed: jakarta.enterprise.concurrent(static mode), jakarta.enterprise.concurrent(reflection mode)|
+|webservices12| 11 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/58/steps/192/log/?start=0 ||
+|websocket| 7 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/60/steps/190/log/?start=0 ||
+| Total failure count |  2180  |  | |
+
+
+
+## Date : 2022-04-03
+
+### Platfrom TCK results
+
+CI Job: 
+[eftl-jakartaeetck-run-100/21](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/21/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/]
+[eftl-jakartaeetck-run-100/22](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/22/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/]
+[eftl-jakartaeetck-run-100/23](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/23/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/]
+
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1723/pipeline (4,240 failures, Post 15 hour run timeout completion, job got aborted)
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1724/pipeline (1095 failures, Post 15 hour run timeout completion, job got aborted)
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1725/pipeline (339 failures)
+
+
+Total failures: 
+
+Glassfish Bundle: build date:  Apr  3 04:59  
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+
+TCK run JDK Version: JDK17
+
+
 ## Date : 2022-03-27
 
 ### Standalone TCK results
@@ -31,11 +117,6 @@ Result :
 | servlet |  38  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
 | websocket |  3  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/websockettck.log |https://github.com/eclipse-ee4j/jakartaee-tck/pull/783#issuecomment-1054294777, Tyrus 2.1.0-M2 to fix 2 (or 3) tests, also TCK challenge https://github.com/eclipse-ee4j/jakartaee-tck/issues/873 is open for one test |
 | Total failure count |  1207  |  | |
-
-
-
-
-
 
 
 ## Date : 2022-03-27
