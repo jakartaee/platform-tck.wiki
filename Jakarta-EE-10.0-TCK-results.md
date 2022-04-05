@@ -3,6 +3,39 @@
 ### Standalone TCK results
 
 CI Job: 
+[eftl-jakartaeetck-run-100/93] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/testReport/)
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1727/pipeline
+
+Standalone TCK compile log: 
+https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/build_standalone-tcks.log 
+
+Glassfish Bundle: build date: Apr  4 04:56  
+Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+
+TCK run JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo and glassfish concurrent API update required - https://github.com/eclipse-ee4j/glassfish/blob/master/appserver/pom.xml#L91 |
+| connector |  132  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/connectortck.log | |
+| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/eltck.log |  |
+| JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug, https://github.com/eclipse-ee4j/wasp/issues/43 is supposed to address this. |
+| JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jstltck.log | Tracker issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/882, https://github.com/eclipse-ee4j/wasp/issues/43|
+| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsftck.log |  Fix https://github.com/eclipse-ee4j/jakartaee-tck/pull/903 has brought down failures to 1001 |
+| securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/securityapitck.log | Exception found in Glassfish logs - StandardWrapperValve[com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet]: Servlet.service() for servlet com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet threw exception java.lang.NullPointerException at com.sun.ts.tests.securityapi.securitycontext.authenticate.Servlet.doGet(Servlet.java:72) at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:527)|
+| servlet |  22  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/servlettck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23822 is open for Servlet 6 support |
+| Total failure count |  1388  |  | |
+
+
+## Date : 2022-04-05
+
+### Standalone TCK results
+
+CI Job: 
 [eftl-jakartaeetck-run-100/92] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/testReport/)
 
 Pipeline URL:
