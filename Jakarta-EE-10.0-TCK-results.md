@@ -80,8 +80,10 @@ CI Job:
 
 Pipeline URL:
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1723/pipeline (4,240 failures, Post 15 hour run timeout completion, job got aborted)
+
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1724/pipeline (1095 failures, Post 15 hour run timeout completion, job got aborted)
- https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1725/pipeline (339 failures)
+
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1725/pipeline (965 failures, Post 15 hour run timeout completion, job got aborted)
 
 
 Total failures: 
