@@ -5,14 +5,20 @@
 ### Platform TCK results
 
 CI Job: 
-[eftl-jakartaeetck-run-100/18](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/18/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/]
-[eftl-jakartaeetck-run-100/19](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/19/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/]
-[eftl-jakartaeetck-run-100/20](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/20/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/]
+
+[eftl-jakartaeetck-run-100/18] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1720/testReport/)
+
+[eftl-jakartaeetck-run-100/19] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1721/testReport/)
+
+[eftl-jakartaeetck-run-100/20] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1722/testReport/)
 
 
 Pipeline URL:
+ 
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1720/pipeline (820 failures)
+
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1721/pipeline (1021 failures)
+
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1722/pipeline (339 failures)
 
 
@@ -62,12 +68,14 @@ Result :
 
 ## Date : 2022-04-03
 
-### Platfrom TCK results
+### Platform TCK results
 
 CI Job: 
-[eftl-jakartaeetck-run-100/21](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/21/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/]
-[eftl-jakartaeetck-run-100/22](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/22/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/]
-[eftl-jakartaeetck-run-100/23](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/23/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/]
+[eftl-jakartaeetck-run-100/21] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1723/testReport/)
+
+[eftl-jakartaeetck-run-100/22] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1724/testReport/)
+
+[eftl-jakartaeetck-run-100/23] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1725/testReport/)
 
 
 Pipeline URL:
