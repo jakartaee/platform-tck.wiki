@@ -22,7 +22,7 @@ Pipeline URL:
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1722/pipeline (339 failures)
 
 
-Glassfish Bundle: build date:  Apr  2 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
+Glassfish Bundle build date:  Apr  2 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
 
 TCK run JDK Version: JDK11
 
@@ -87,7 +87,7 @@ Pipeline URL:
 
 Total failures: 
 
-Glassfish Bundle: build date:  Apr  3 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
+Glassfish Bundle build date:  Apr  3 04:59 ( https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip )
 
 TCK run JDK Version: JDK17
 
@@ -108,8 +108,7 @@ Pipeline URL:
 Standalone TCK compile log: 
 https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1713/artifact/build_standalone-tcks.log 
 
-Glassfish Bundle: build date: Mar 18 06:08  
-Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+Glassfish Bundle build date: Mar 18 06:08 (https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip)
 
 TCK run JDK Version: JDK11
 
