@@ -3,7 +3,7 @@
 ### Standalone TCK results
 
 CI Job: 
-[eftl-jakartaeetck-run-100/92](https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-build-run-100/92/) with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/testReport/]
+[eftl-jakartaeetck-run-100/92] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1726/testReport/)
 
 Pipeline URL:
  https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1726/pipeline
