@@ -52,7 +52,7 @@ Result :
 |ejb30/lite/view | 19   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/83/steps/308/log/?start=0 | |
 |ejb30/lite/xmloverride | 6   | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/84/steps/316/log/?start=0 | |
 |ejb30/webservice |   3 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/91/steps/441/log/?start=0  | |
-|ejb32|   170 |  | |
+|ejb32|   170 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1720/nodes/91/steps/441/log/?start=0 | |
 |el|   21 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/56/steps/251/log/?start=0 | |
 |integration | 1  |  https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/57/steps/269/log/?start=0 | |
 |jsf| 999 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1721/nodes/75/steps/252/log/?start=0 ||
