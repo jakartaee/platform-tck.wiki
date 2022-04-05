@@ -65,7 +65,7 @@ Result :
 |signature test| 4 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/57/steps/181/log/?start=0 | Failed: jakarta.enterprise.concurrent(static mode), jakarta.enterprise.concurrent(reflection mode)|
 |webservices12| 11 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/58/steps/192/log/?start=0 ||
 |websocket| 7 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1722/nodes/60/steps/190/log/?start=0 ||
-| Total failure count |  2180  |  | |
+| Total failure count |  2187  |  | |
 
 
 
