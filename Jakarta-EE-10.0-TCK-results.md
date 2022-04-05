@@ -23,6 +23,7 @@ Result :
 | concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/concurrencytck.log |Standalone TCK has been marked for removal from Jakarta EE TCK repo and glassfish concurrent API update required - https://github.com/eclipse-ee4j/glassfish/blob/master/appserver/pom.xml#L91 |
 | connector |  132  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/connectortck.log | |
 | el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/eltck.log |  |
+| JASPIC |  106  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jaspictck.log | |
 | JSP |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsptck.log |https://github.com/eclipse-ee4j/jakartaee-tck/issues/832 As mentioned in the issue it is glassfish bug, https://github.com/eclipse-ee4j/wasp/issues/43 is supposed to address this. |
 | JSTL |  40  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jstltck.log | Tracker issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/882, https://github.com/eclipse-ee4j/wasp/issues/43|
 | JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/jsftck.log |  Fix https://github.com/eclipse-ee4j/jakartaee-tck/pull/903 has brought down failures to 1001 |
