@@ -14,7 +14,7 @@ https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1727/artifact/
 Glassfish Bundle: build date: Apr  4 04:56  
 Location: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
-TCK run JDK Version: JDK11
+TCK run JDK Version: JDK17
 
 Result :
 
