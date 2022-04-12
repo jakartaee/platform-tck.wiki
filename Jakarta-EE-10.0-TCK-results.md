@@ -128,7 +128,7 @@ Result :
 |signature test| 4 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1736/nodes/97/steps/537/log/?start=0 | Failed: jakarta.enterprise.concurrent(static mode), jakarta.enterprise.concurrent(reflection mode), api upgrade of concurrent at GF is needed.|
 |webservices12| 11 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1736/nodes/98/steps/538/log/?start=0 ||
 |websocket| 1 | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1736/nodes/100/steps/556/log/?start=0 ||
-| Total failure count |  2181  |  | |
+| Total failure count |  1841  |  | |
 
 
 
