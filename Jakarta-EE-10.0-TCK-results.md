@@ -23,9 +23,9 @@ Result :
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | connector |  132  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/connectortck.log | |
-| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/eltck.log | issue https://github.com/eclipse-ee4j/glassfish/issues/23900  |
+| el |  9  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/eltck.log | issue: https://github.com/eclipse-ee4j/glassfish/issues/23900  |
 | JASPIC |  106  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/jaspictck.log | |
-| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/jsftck.log | issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
+| JSF |  1001  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/jsftck.log | issue: https://github.com/eclipse-ee4j/jakartaee-tck/issues/913 |
 | securityapi |  68  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1741/artifact/securityapitck.log | |
 | Total failure count |  1316  |  | |
 
