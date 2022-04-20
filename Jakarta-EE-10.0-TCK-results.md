@@ -30,7 +30,7 @@ Result :
 
 
 Note:
-concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results don't capture those TCK's.
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results don't capture those TCK's.
 
 
 
