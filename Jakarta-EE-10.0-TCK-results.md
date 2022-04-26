@@ -18,7 +18,7 @@ Result :
 
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/55/steps/145/log/?start=0 | |
+| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/55/steps/145/log/?start=0 |  https://github.com/eclipse-ee4j/jakartaee-tck/pull/940#issuecomment-1108773460, awaiting glassfish changes and new release |
 | jaspic |  106  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/53/steps/127/log/?start=0 | GF re-start domain issue |
 | Total |  4  |  | |
 
@@ -49,7 +49,7 @@ Result :
 
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1762/nodes/55/steps/133/log/?start=0 | |
+| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1762/nodes/55/steps/133/log/?start=0 | https://github.com/eclipse-ee4j/jakartaee-tck/pull/940#issuecomment-1108773460, awaiting glassfish changes and new release|
 | Total |  4  |  | |
 
 
