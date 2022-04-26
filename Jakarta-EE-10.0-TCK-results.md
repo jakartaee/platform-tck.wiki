@@ -19,6 +19,7 @@ Result :
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/55/steps/145/log/?start=0 | |
+| jaspic |  106  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/53/steps/127/log/?start=0 | GF re-start domain issue |
 | Total |  4  |  | |
 
 
