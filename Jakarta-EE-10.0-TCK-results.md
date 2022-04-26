@@ -1,3 +1,141 @@
+## Date : 2022-04-25
+
+### Standalone TCK results
+
+CI Job: 
+[eftl-standalonetck-build-run-100/109] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1763/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1763/testReport/)
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1763/pipeline
+
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+
+TCK run JDK Version: JDK17
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/55/steps/145/log/?start=0 | |
+| Total failure count |  4  |  | |
+
+
+Note:
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results doesn't capture these TCK's.
+
+
+
+## Date : 2022-04-25
+
+### Standalone TCK results
+
+CI Job: 
+[eftl-standalonetck-build-run-100/108] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1762/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1762/testReport/)
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1762/pipeline
+
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+
+
+TCK run JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1762/nodes/55/steps/133/log/?start=0 | |
+| Total failure count |  4  |  | |
+
+
+Note:
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results doesn't capture these TCK's.
+
+
+
+
+## Date : 2022-04-25
+
+
+### Platform TCK Full profile results
+
+
+CI Job: 
+
+[eftl-jakartaeetck-run-100/34] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1758/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1758/testReport/)
+
+
+
+
+Pipeline URL:
+ 
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1758/pipeline (986 failures)
+
+
+
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+
+TCK run JDK Version: JDK11
+
+
+Note:
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results doesn't capture these TCK's.
+
+
+
+## Date : 2022-04-25
+
+
+### Platform TCK Full profile results
+
+
+CI Job: 
+[eftl-jakartaeetck-run-100/35] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1759/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1759/testReport/)
+
+
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1759/pipeline (5,551 failures, Post 15 hour job run timeout completion, job got aborted)
+
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+
+TCK run JDK Version: JDK17
+
+Note:
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results doesn't capture these TCK's.
+
+
+
+### Platform TCK Web Profile results
+
+
+CI Job: 
+[eftl-jakartaeetck-run-web-100/2] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1761/testReport/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1761/testReport/)
+
+
+
+Pipeline URL:
+ https://ci.eclipse.org/jakartaee-tck/blue/organizations/jenkins/jakartaee-tck/detail/master/1761/pipeline (757 failures)
+
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+
+TCK run JDK Version: JDK11
+
+Note:
+batch, concurrency, jaxrs, jsf, jsonb, jsonp, securityapi TCKs have been migrated from Jakarta EE TCK repo and results doesn't capture these TCK's.
+
+
+
 ## Date : 2022-04-18
 
 ### Standalone TCK results
