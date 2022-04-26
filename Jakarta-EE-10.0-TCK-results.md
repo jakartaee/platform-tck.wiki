@@ -19,7 +19,7 @@ Result :
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1763/nodes/55/steps/145/log/?start=0 | |
-| Total failure count |  4  |  | |
+| Total |  4  |  | |
 
 
 Note:
@@ -49,7 +49,7 @@ Result :
 |TCK      |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | jsp |  4  | https://ci.eclipse.org/jakartaee-tck/blue/rest/organizations/jenkins/pipelines/jakartaee-tck/branches/master/runs/1762/nodes/55/steps/133/log/?start=0 | |
-| Total failure count |  4  |  | |
+| Total |  4  |  | |
 
 
 Note:
