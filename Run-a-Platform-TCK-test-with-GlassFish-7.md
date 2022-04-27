@@ -1,10 +1,11 @@
 ## Required steps to run a Platform TCK test (you can replace `/tmp` with a different folder)
 
 export JDK_HOME=$JAVA_HOME
-export JDK=JDK11
+# export JDK=JDK11
 export PATH=$JDK_HOME/bin:$PATH
 
-export JDK_HOME=$JAVA_HOME export JDK=JDK11 export PATH=$JDK_HOME/bin:$PATH
+export JDK_HOME=$JAVA_HOME 
+export PATH=$JDK_HOME/bin:$PATH
 
 mkdir -p /tmp/ee10
 cd /tmp/ee10
@@ -18,4 +19,4 @@ export GF_BUNDLE_URL=https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0
 
 [ ! -d "jakartaeetck" ] && wget https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-jakartaeetck-10.0.0.zip && unzip jakarta-jakartaeetck-10.0.0.zip && chmod +x jakartaeetck/docker/run_jakartaeetck.sh
 
-bash -x ./jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/packaging/embed/classloader/annotated 2>&1 | tee tck.log
+bash -x ./jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/enventry/singleton 2>&1 | tee tck.log
