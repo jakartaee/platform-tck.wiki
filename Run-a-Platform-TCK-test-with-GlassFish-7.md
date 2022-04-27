@@ -8,6 +8,7 @@ export JDK_HOME=$JAVA_HOME
 export PATH=$JDK_HOME/bin:$PATH
 
 mkdir -p /tmp/ee10
+
 cd /tmp/ee10
 
 export WORKSPACE=$PWD
