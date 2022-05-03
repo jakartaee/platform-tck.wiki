@@ -2,13 +2,24 @@
 
 ### Platform TCK Full profile results on JDK11
 
-Still running eftl-jakartaeetck-run-100/43 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/43](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1779/testReport/)
+eftl-jakartaeetck-run-100/43 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/43](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1779/testReport/)
+
+|Test group   |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Total       |     944     | | |
+| ejb30       |   613 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
+| integration.sec.secbasicssl.Client.test_login_basic_over_ssl       |  1  | | |
+| jsp       |    10   | | |
+| webservices12  |    11   | | |
+| jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
+| jsonp.pluggability.jsonprovidertests | 72      | | |
+| ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
+| jacc   |  40     | | | Authorization
+
 
 ### Platform TCK Web Profile results on JDK11
 
 eftl-jakartaeetck-run-web-100/3/ with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/3/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1773/testReport/)
-
-
 
 |Test group   |Failure count |TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
@@ -17,8 +28,6 @@ eftl-jakartaeetck-run-web-100/3/ with [https://ci.eclipse.org/jakartaee-tck/job/
 | com.sun.ts.tests.jsonp.pluggability.jsonprovidertests | 36 | | |
 | com.sun.ts.tests.jta.ee.transactional.Client | 27 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces failures|
 | com.sun.ts.tests.jacc.web | 24 |  | | Authorization 
-
-
 
 
 ## Date : 2022-04-25
