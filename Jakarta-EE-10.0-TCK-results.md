@@ -10,6 +10,17 @@ eftl-jakartaeetck-run-web-100/3/ with [https://ci.eclipse.org/jakartaee-tck/job/
 
 
 
+|Test group   |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Total       |     736     | | |
+| com.sun.ts.tests.ejb30 | 649 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces failures|
+| com.sun.ts.tests.jsonp.pluggability.jsonprovidertests | 36 | | |
+| com.sun.ts.tests.jta.ee.transactional.Client | 27 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces failures|
+| com.sun.ts.tests.jacc.web | 24 |  | | Authorization 
+
+
+
+
 ## Date : 2022-04-25
 
 ### Standalone TCK results
