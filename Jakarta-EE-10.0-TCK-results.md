@@ -8,7 +8,7 @@ eftl-jakartaeetck-run-100/43 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 | ----------- | ----------- | ----------- | ------------ |
 | Total       |     944     | | |
 | ejb30       |   613 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
-| integration.sec.secbasicssl.Client.test_login_basic_over_ssl       |  1  | | org.glassfish.wasp.WaspException: PWC6033: Error in Javac compilation for JSP (https://gist.github.com/scottmarlow/a2106ac3fd0d8fd5e124f1e6804b392e) |
+| integration/sec/secbasicssl/Client.java\#test_login_basic_over_ssl |  1  | | org.glassfish.wasp.WaspException: PWC6033: Error in Javac compilation for JSP (https://gist.github.com/scottmarlow/a2106ac3fd0d8fd5e124f1e6804b392e) |
 | jsp       |    10   | | java.lang.ClassCastException: class org.glassfish.wasp.runtime.ELContextWrapper cannot be cast to class org.glassfish.wasp.runtime.ELContextImpl (org.glassfish.wasp.runtime.ELContextWrapper and org.glassfish.wasp.runtime.ELContextImpl are in unnamed module  (https://gist.github.com/scottmarlow/841b30e370ea8caa75f2ba16aef77f05)|
 | webservices12  |    11   | | |
 | jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
