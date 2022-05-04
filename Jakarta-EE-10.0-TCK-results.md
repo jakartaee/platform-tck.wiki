@@ -14,7 +14,7 @@ eftl-jakartaeetck-run-100/43 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 | jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
 | jsonp.pluggability.jsonprovidertests | 72      | | https://gist.github.com/scottmarlow/bc6f9cbad4821a6775828dbbf900866c |
 | ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
-| jacc   |  40     | | | StackOverflowError + number of checkPermission failures https://gist.github.com/scottmarlow/67a2c64b88f8453a622931235c12ad4e| 
+| jacc   |  40     | | StackOverflowError + number of checkPermission failures https://gist.github.com/scottmarlow/67a2c64b88f8453a622931235c12ad4e| 
 
 
 ### Platform TCK Web Profile results on JDK11
