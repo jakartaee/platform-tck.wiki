@@ -12,7 +12,7 @@ eftl-jakartaeetck-run-100/43 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 | jsp       |    10   | | java.lang.ClassCastException: class org.glassfish.wasp.runtime.ELContextWrapper cannot be cast to class org.glassfish.wasp.runtime.ELContextImpl (org.glassfish.wasp.runtime.ELContextWrapper and org.glassfish.wasp.runtime.ELContextImpl are in unnamed module  (https://gist.github.com/scottmarlow/841b30e370ea8caa75f2ba16aef77f05)|
 | webservices12  |    11   | | ClassNotFoundException:com.sun.ts.tests.webservices12.ejb.annotations.WSEjbWebServiceRefWithNoDDsTest.Client|
 | jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
-| jsonp.pluggability.jsonprovidertests | 72      | | |
+| jsonp.pluggability.jsonprovidertests | 72      | | https://gist.github.com/scottmarlow/bc6f9cbad4821a6775828dbbf900866c |
 | ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
 | jacc   |  40     | | | Authorization
 
