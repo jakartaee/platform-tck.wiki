@@ -3,7 +3,9 @@
 # run with root port access
 su
 
-# export JDK=JDK11 or JDK17
+# If running on JDK 17, be sure to export JDK17_HOME=$JAVA_HOME or to your JDK 17 folder
+# export JDK17_HOME=$JAVA_HOME
+
 
 export JDK_HOME=$JAVA_HOME
 export PATH=$JDK_HOME/bin:$PATH
