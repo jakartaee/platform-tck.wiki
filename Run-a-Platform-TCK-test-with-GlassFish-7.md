@@ -1,14 +1,18 @@
 ## Required steps to run a Platform TCK test (you can replace `/tmp` with a different folder)
 
-# run with root port access
-su
+ # run with root port access
+ su
 
-# If running on JDK 17, be sure to export JDK17_HOME=$JAVA_HOME or to your JDK 17 folder
-# export JDK17_HOME=$JAVA_HOME
-
+ # If running on JDK 17, be sure to export JDK17_HOME=$JAVA_HOME or to your JDK 17 folder
+ export JDK17_HOME=$JAVA_HOME
+ export JDK=JDK17
+ 
+# if running on JDK 11, just do: export JDK=JDK11
 
 export JDK_HOME=$JAVA_HOME
 export PATH=$JDK_HOME/bin:$PATH
+
+# add JDK to path
 
 export JDK_HOME=$JAVA_HOME 
 export PATH=$JDK_HOME/bin:$PATH
