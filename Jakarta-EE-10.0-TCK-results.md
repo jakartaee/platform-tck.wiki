@@ -1,3 +1,57 @@
+## Date : 2022-05-10
+
+### Platform TCK Full profile results on JDK11
+
+eftl-jakartaeetck-run-100/48 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/48/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1785/testReport/)
++
+(https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/49 - rerun jdbc_appclient suite to get passing results)
+
+|Test group   |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Total       |     932     | | |
+| ejb30       |   613 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
+| integration/sec/secbasicssl/Client.java\#test_login_basic_over_ssl |  1  | | org.glassfish.wasp.WaspException: PWC6033: Error in Javac compilation for JSP (https://github.com/eclipse-ee4j/jakartaee-tck/issues/960 + https://gist.github.com/scottmarlow/a2106ac3fd0d8fd5e124f1e6804b392e + https://www.eclipse.org/lists/jsp-dev/msg00303.html) |
+| jsp       |    10   | | java.lang.ClassCastException: class org.glassfish.wasp.runtime.ELContextWrapper cannot be cast to class org.glassfish.wasp.runtime.ELContextImpl (org.glassfish.wasp.runtime.ELContextWrapper and org.glassfish.wasp.runtime.ELContextImpl are in unnamed module  (https://github.com/eclipse-ee4j/glassfish/issues/23931 + https://gist.github.com/scottmarlow/841b30e370ea8caa75f2ba16aef77f05 + https://www.eclipse.org/lists/jsp-dev/msg00303.html)|
+| jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
+| jsonp.pluggability.jsonprovidertests | 72      | | https://gist.github.com/scottmarlow/bc6f9cbad4821a6775828dbbf900866c |
+| ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
+| jacc   |  40     | | StackOverflowError + number of checkPermission failures https://gist.github.com/scottmarlow/67a2c64b88f8453a622931235c12ad4e| 
+
+
+
+### Standalone TCK results
+
+CI Job: 
+[eftl-standalonetck-certification/8/] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1789/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1789/testReport/)
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+TCK run JDK Version: JDK11
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| websocket |  1  | intermittent failure, test passed for websocket spec CCR with tyrus |   |
+| Total |  1  |  | |
+
+### Standalone TCK results
+
+CI Job: 
+[eftl-standalonetck-certification/9/] with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1790/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1790/testReport/)
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip 
+
+TCK run JDK Version: JDK17
+
+Result :
+
+|TCK      |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| connector |  132  |  deployment failed after timeout |   |
+| Total |  132  |  | |
+
+
 ## Date : 2022-05-03
 
 ### Platform TCK Full profile results on JDK11
