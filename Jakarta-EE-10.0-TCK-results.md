@@ -15,6 +15,9 @@ eftl-jakartaeetck-run-100/48 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 | ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
 | jacc   |  40     | | StackOverflowError + number of checkPermission failures https://gist.github.com/scottmarlow/67a2c64b88f8453a622931235c12ad4e| 
 
+### Platform TCK Full profile results on JDK17
+
+2268 total test failures (previous week had 5551 failures).
 
 ### Standalone TCK results on JDK11
 
