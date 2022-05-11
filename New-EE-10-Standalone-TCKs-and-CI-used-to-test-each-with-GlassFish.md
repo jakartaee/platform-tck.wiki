@@ -26,4 +26,6 @@ Yet to create Jenkins job, glassfish runner script probably needs update at http
 
 Yet to create Jenkins job, glassfish runner script probably needs update at https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/concurrency-tck
 
-5. [Batch](https://github.com/eclipse-ee4j/batch-tck) TCK is run from ?
+8. [Batch](https://github.com/eclipse-ee4j/batch-tck) TCK is run from ?
+
+9. [Core Profile will be merged and setup to build via CI soon](https://github.com/eclipse-ee4j/jakartaee-tck/pull/966) TCK is run from?  Runs jakarta-jsonp-tck-2.1.0.zip, jakarta-jsonb-tck-3.0.0.zip, restful-ws/3.1/jakarta-restful-ws-tck-3.1.0.zip, cdi-tck-4.0.1-dist.zip
