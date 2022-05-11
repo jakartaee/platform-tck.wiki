@@ -1,4 +1,4 @@
-## Date : 2022-05-10
+## Date : 2022-05-11
 
 ### Platform TCK Full profile results on JDK11
 
@@ -18,6 +18,21 @@ eftl-jakartaeetck-run-100/48 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 ### Platform TCK Full profile results on JDK17
 
 2268 total test failures (previous week had 5551 failures).
+
+### Platform TCK Web profile results on JDK11
+
+https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/4/
+Pipeline Job : https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1800/
+
+Glassfish Bundle : https://download.eclipse.org/ee4j/glassfish/web-7.0.0-SNAPSHOT-nightly.zip
+
+|Test group   |Failure count |TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Total       |     726     | | |
+| ejb30       |   525 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
+| jsonp.pluggability.jsonprovidertests | 36      | |  |
+| ejb32.lite.timer | 114  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
+| jacc   |  24     | | | 
 
 ### Standalone TCK results on JDK11
 
