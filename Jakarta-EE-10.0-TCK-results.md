@@ -11,7 +11,7 @@ eftl-jakartaeetck-run-100/48 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 | Total       |     922     | | |
 | ejb30       |   613 | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
 | jta  |    27   | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| Faces |
-| jsonp.pluggability.jsonprovidertests | 72      | | https://gist.github.com/scottmarlow/bc6f9cbad4821a6775828dbbf900866c (java.security.AccessControlException: access denied ("jakarta.xml.ws.WebServicePermission" "CTSPermission3_name"), ClassNotFoundException: org.glassfish.wasp.runtime.ProtectedFunctionMapper$1 not found by org.glassfish.wasp.was) |
+| jsonp.pluggability.jsonprovidertests | 72      | | https://gist.github.com/scottmarlow/bc6f9cbad4821a6775828dbbf900866c + https://github.com/eclipse-ee4j/glassfish/issues/23892 + https://www.eclipse.org/lists/glassfish-dev/threads.html#01281(java.security.AccessControlException: access denied ("jakarta.xml.ws.WebServicePermission" "CTSPermission3_name"), ClassNotFoundException: org.glassfish.wasp.runtime.ProtectedFunctionMapper$1 not found by org.glassfish.wasp.was) |
 | ejb32.lite.timer | 170  | switch from .jsp to .xhtml https://www.eclipse.org/lists/faces-dev/msg00250.html| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/962 will fix them for ejb30/lite/appexception, the same changes will be made for other ejblitejsf vehicle failures |
 | jacc   |  40     | | StackOverflowError + number of checkPermission failures https://gist.github.com/scottmarlow/67a2c64b88f8453a622931235c12ad4e| 
 
