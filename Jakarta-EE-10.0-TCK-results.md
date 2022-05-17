@@ -18,7 +18,7 @@ Note we are getting further with jsonp but now are seeing failures mentioned in 
 eftl-jakartaeetck-run-100/64 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/64/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1814/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1814/#showFailuresLink (failures seen with jsonp, ejb30 test suites)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1814/#showFailuresLink (437 failures seen with jsonp, ejb30 test suites)
 
 
 ## Date : 2022-05-11
