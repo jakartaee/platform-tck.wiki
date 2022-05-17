@@ -8,6 +8,7 @@ eftl-jakartaeetck-run-100/63 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 
 Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1813/#showFailuresLink (failures seen with jsonp, ejb30 test suites)
 
+Note we are getting further with jsonp but now are seeing failures mentioned in https://github.com/eclipse-ee4j/glassfish/issues/23892
 
 ## Date : 2022-05-16
 
