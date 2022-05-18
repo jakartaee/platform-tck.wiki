@@ -14,13 +14,9 @@ https://ci.eclipse.org/authentication/job/2_authentication_run_tck_against_stage
 
 https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/ (needs update along with runner source code at https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/jaxrs-tck)
 
-5. [JSONP](https://github.com/eclipse-ee4j/jsonp) TCK is run from ?
+5. [JSONP](https://github.com/eclipse-ee4j/jsonp) TCK does not need to run if the JSON-P implementation that GlassFish 7 uses is already certified as compatible.
 
-Yet to create Jenkins job, glassfish runner script probably needs update at https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/jsonp-tck
-
-6. [JSONB](https://github.com/eclipse-ee4j/jsonb-api) TCK is run from ?
-
-Yet to create Jenkins job, glassfish runner script probably needs update at https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/jsonb-tck
+6. [JSONB](https://github.com/eclipse-ee4j/jsonb-api) TCK does not need to run if JSON-B implementation that GlassFish 7 uses is already certified as compatible.
 
 7. [Concurrency](https://github.com/jakartaee/concurrency) TCK is run from ?
 
