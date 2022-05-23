@@ -6,7 +6,7 @@
 eftl-jakartaeetck-run-100/7 with [https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/#showFailuresLink (94 failures seen with ejb30, ejb32)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/#showFailuresLink (94 failures seen with ejb30)
 
 ## Date : 2022-05-17
 
