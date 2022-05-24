@@ -6,9 +6,15 @@ https://ci.eclipse.org/faces/job/2_faces_run_tck_against_staged_build
 
 https://ci.eclipse.org/es/job/2_security-run-tck-against-staged-build/ 
 
+CI job from jakartaee-tck to run Security TCK for platform compatibility against Glassfish : 
+https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/
+
 3. [Authentication](https://github.com/jakartaee/authentication) TCK is run from ?
 
 https://ci.eclipse.org/authentication/job/2_authentication_run_tck_against_staged_build/
+
+CI job from jakartaee-tck to run Authentication TCK for platform compatibility against Glassfish : 
+https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/
 
 4. [Rest](https://github.com/jakartaee/rest) TCK is run from ?
 
