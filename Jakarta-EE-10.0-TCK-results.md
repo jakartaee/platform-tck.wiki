@@ -1,3 +1,37 @@
+## Date : 2022-05-24
+
+### Platform TCK Web profile results on JDK11
+
+
+eftl-jakartaeetck-run-web-100/9 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/9/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1833/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1833/#showFailuresLink ()
+
+
+## Date : 2022-05-23
+
+### Platform TCK Full profile results on JDK11
+
+
+eftl-jakartaeetck-run-100/71 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/71/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1830/#showFailuresLink (94 failures [fixes have been merged post the TCK run, reflected with JDK 17 run below])
+
+
+## Date : 2022-05-23
+
+### Platform TCK Full profile results on JDK17
+
+
+eftl-jakartaeetck-run-100/72 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/72/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1831/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1831/#showFailuresLink (38 failures)
+
+
+
 ## Date : 2022-05-23
 
 ### Platform TCK Full profile results on JDK11
