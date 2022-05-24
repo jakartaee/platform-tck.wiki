@@ -6,7 +6,7 @@
 eftl-jakartaeetck-run-web-100/9 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/9/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1833/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1833/#showFailuresLink ()
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1833/#showFailuresLink
 
 
 ## Date : 2022-05-23
