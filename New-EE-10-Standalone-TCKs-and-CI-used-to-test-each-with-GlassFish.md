@@ -1,24 +1,31 @@
 1. [Faces](https://github.com/jakartaee/faces) TCK : 
-The Faces Standalone TCK Job : https://ci.eclipse.org/faces/job/2_faces_run_tck_against_staged_build
 
 CI job from jakartaee-tck to run Faces TCK for platform compatibility against Glassfish : 
-https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/
+https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/ 
 
-2. [Security](https://github.com/jakartaee/security) TCK (previously securityapi tests) : 
-The Security Standalone TCK Job : https://ci.eclipse.org/es/job/2_security-run-tck-against-staged-build/ 
+Reference : Faces Standalone TCK Job https://ci.eclipse.org/faces/job/2_faces_run_tck_against_staged_build
+
+
+2. [Security](https://github.com/jakartaee/security) TCK (previously securityapi tests) :  
 
 CI job from jakartaee-tck to run Security TCK for platform compatibility against Glassfish : 
 https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/
 
+Reference : Security Standalone TCK Job : https://ci.eclipse.org/es/job/2_security-run-tck-against-staged-build
+
+
 3. [Authentication](https://github.com/jakartaee/authentication) TCK : 
-The Authentication Standalone TCK Job : https://ci.eclipse.org/authentication/job/2_authentication_run_tck_against_staged_build/
 
 CI job from jakartaee-tck to run Authentication TCK for platform compatibility against Glassfish : 
 https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/
 
+Reference : Authentication Standalone TCK Job : https://ci.eclipse.org/authentication/job/2_authentication_run_tck_against_staged_build 
+
 4. [Rest](https://github.com/jakartaee/rest) TCK is run from ?
 
 https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/ (needs update along with runner source code at https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/jaxrs-tck)
+
+
 
 5. [JSONP](https://github.com/eclipse-ee4j/jsonp) TCK does not need to run if the JSON-P implementation that GlassFish 7 uses is already certified as compatible.
 
