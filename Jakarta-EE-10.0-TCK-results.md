@@ -8,7 +8,10 @@ eftl-jakartaeetck-run-100/86 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 
 Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1859/#showFailuresLink (4 failures)
 
-Standalone Security TCK failure (ee.jakarta.tck.security.test.OpenIdWithELIT.testOpenIdConnect) with glassfish 7-M5 https://github.com/eclipse-ee4j/glassfish/issues/23959 
+Standalone Security TCK failures with glassfish 7-M5 https://github.com/eclipse-ee4j/glassfish/issues/23959 
+* ee.jakarta.tck.security.test.OpenIdWithELIT.testOpenIdConnect, 
+* ee.jakarta.tck.security.test.OpenIdWithELIT.testOpenIdConnect, 
+* ee.jakarta.tck.security.test.InvalidRedirectURIIT.testOpenIdConnect
 
 Standalone Faces TCK failure (ee.jakarta.tck.faces.test.servlet30.ajax.Issue1817IT.testAjaxUIRepeat) with glassfish 7-M5 https://github.com/eclipse-ee4j/glassfish/issues/23960
 
