@@ -13,7 +13,9 @@ Standalone Security TCK failures with glassfish 7-M5 https://github.com/eclipse-
 * ee.jakarta.tck.security.test.OpenIdWithELIT.testOpenIdConnect, 
 * ee.jakarta.tck.security.test.InvalidRedirectURIIT.testOpenIdConnect
 
-Standalone Faces TCK failure (ee.jakarta.tck.faces.test.servlet30.ajax.Issue1817IT.testAjaxUIRepeat) with glassfish 7-M5 https://github.com/eclipse-ee4j/glassfish/issues/23960
+Standalone Faces TCK failures with glassfish 7-M5 https://github.com/eclipse-ee4j/glassfish/issues/23960
+* ee.jakarta.tck.faces.test.servlet30.ajax.Issue1817IT.testAjaxUIRepeat
+* ee.jakarta.tck.faces.test.javaee8.websocket.Issue4332IT.testWebsocketAfterPostback
 
 
 ## Date : 2022-05-24
