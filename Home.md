@@ -1,5 +1,7 @@
 # Welcome to the Jakarta EE Platform TCK (quick quick) wiki!
 
+## [GlassFish 7 tracking issue for recording all TCKs results used in compatibility certification requests](https://github.com/eclipse-ee4j/glassfish/issues/23950)
+
 ## [Jakarta EE 10 TCK results](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/Jakarta-EE-10.0-TCK-results)
 
 ## [New Standalone TCKs for EE 10 and CI links](https://github.com/eclipse-ee4j/jakartaee-tck/wiki/New-EE-10-Standalone-TCKs-and-CI-used-to-test-each-with-GlassFish)
