@@ -1,3 +1,14 @@
+## Date : 2022-05-31
+
+### Platform TCK results on JDK11
+
+
+eftl-jakartaeetck-run-100/86 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/86/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1859/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1859/#showFailuresLink (4 failures)
+
+
 ## Date : 2022-05-24
 
 ### Platform TCK Web profile results on JDK17
