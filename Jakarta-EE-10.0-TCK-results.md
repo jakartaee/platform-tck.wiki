@@ -1,3 +1,12 @@
+## Date : 2022-06-01
+
+### Porting kit for Glassfish on JDK11
+
+BV TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
+
+CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
+
+
 ## Date : 2022-05-31
 
 ### Platform TCK results on JDK11
