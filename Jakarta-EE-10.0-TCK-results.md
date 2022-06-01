@@ -7,6 +7,17 @@ BV TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/m
 CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
 
 
+## Date : 2022-06-01
+
+### Platform TCK results on JDK17
+
+
+eftl-jakartaeetck-run-100/87 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/87/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/#showFailuresLink (4 failures)
+
+
 ## Date : 2022-05-31
 
 ### Platform TCK results on JDK11
