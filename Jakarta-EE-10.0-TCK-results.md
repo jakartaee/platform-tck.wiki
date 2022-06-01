@@ -6,6 +6,9 @@ BV TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/m
 
 CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
 
+Debugging TCK: https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/316/console ( 1 failure, issue link https://github.com/eclipse-ee4j/glassfish/issues/23962).
+
+
 
 ## Date : 2022-06-01
 
