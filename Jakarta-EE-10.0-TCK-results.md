@@ -9,6 +9,11 @@ CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job
 Debugging TCK: https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/316/console ( 1 failure, issue link https://github.com/eclipse-ee4j/glassfish/issues/23962).
 
 
+### Date : 2022-06-01
+
+JSONB Standalone TCK: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue comment- https://github.com/eclipse-ee4j/jsonb-api/issues/326#issuecomment-1143325575)
+
+
 
 ## Date : 2022-06-01
 
