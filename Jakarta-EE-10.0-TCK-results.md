@@ -23,7 +23,7 @@ JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/1
 eftl-jakartaeetck-run-100/87 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/87/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/#showFailuresLink (4 failures)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/#showFailuresLink (4 failures, issue link - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1052)
 
 
 ## Date : 2022-05-31
