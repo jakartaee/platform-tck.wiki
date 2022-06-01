@@ -11,7 +11,7 @@ Debugging TCK: https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-ot
 
 ### Date : 2022-06-01
 
-JSONB Standalone TCK: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue comment- https://github.com/eclipse-ee4j/jsonb-api/issues/326#issuecomment-1143325575)
+JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue comment- https://github.com/eclipse-ee4j/jsonb-api/issues/326#issuecomment-1143325575)
 
 
 
