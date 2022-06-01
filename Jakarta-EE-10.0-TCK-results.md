@@ -6,7 +6,7 @@
 eftl-jakartaeetck-run-web-100/16 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/16/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1862/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1862/#showFailuresLink (2 concurrency signature failures, https://github.com/eclipse-ee4j/glassfish/issues/23963)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1862/#showFailuresLink (2 concurrency signature failures, tracking issue https://github.com/eclipse-ee4j/glassfish/issues/23963)
 
 
 ## Date : 2022-06-01
@@ -23,7 +23,7 @@ CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job
 
 JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue comment- https://github.com/eclipse-ee4j/jsonb-api/issues/326#issuecomment-1143325575)
 
-Concurrency Standalone TCK Full Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/8/ (31 failures, issue links https://github.com/eclipse-ee4j/glassfish/issues/23963, https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053)
+Concurrency Standalone TCK Full Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/8/ (31 failures, tracking issue links https://github.com/eclipse-ee4j/glassfish/issues/23963, https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053)
 
 ## Date : 2022-06-01
 
@@ -33,7 +33,7 @@ Concurrency Standalone TCK Full Profile run: https://ci.eclipse.org/jakartaee-tc
 eftl-jakartaeetck-run-web-100/15 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/15/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1861/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1861/#showFailuresLink (2 concurrency signature failures, https://github.com/eclipse-ee4j/glassfish/issues/23963)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1861/#showFailuresLink (2 concurrency signature failures, tracking issue https://github.com/eclipse-ee4j/glassfish/issues/23963)
 
 
 ## Date : 2022-06-01
@@ -44,7 +44,7 @@ Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master
 eftl-jakartaeetck-run-100/87 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/87/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/testReport/)
 
 
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/#showFailuresLink (4 failures, issue link - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1052)
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1860/#showFailuresLink (4 failures, tracking issue https://github.com/eclipse-ee4j/jakartaee-tck/issues/1052)
 
 
 ## Date : 2022-05-31
