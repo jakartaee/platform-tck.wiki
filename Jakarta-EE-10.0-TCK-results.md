@@ -1,16 +1,18 @@
 ## Date : 2022-06-07
 
-|Porting kit for Glassfish (JDK11) | Failure count | TCK run Log link(s) | comments |
-| ----------- | ----------- | ----------- | ------------ |
-| BV TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ | blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).  |
-| CDI TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 | (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5). |
-| Total failure count |    |  | |
+### Platform TCK Full Profile results on JDK17 (All tests pass)
 
-|New Standalone TCKs for Platform Compatibility | Failure count | TCK run Job/Log link(s) | comments |
-| ----------- | ----------- | ----------- | ------------ |
-| JSONB Standalone TCK Web Profile |  2  |  | TCK challenge at https://github.com/eclipse-ee4j/jsonb-api/issues/326  |
-| Concurrency Standalone TCK Full Profile run |  31  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/ | discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053 |
-| Total failure count |   33 |  | |
+eftl-jakartaeetck-run-100/90 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/90/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/testReport/)
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/#showFailuresLink (0 failures)
+
+
+### Platform TCK Full Profile results on JDK11 (All tests pass)
+
+eftl-jakartaeetck-run-100/89 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/89/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/testReport/)
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/#showFailuresLink (0 failures)
+
 
 |Platform TCK Web profile results on JDK17 (eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/testReport/)) | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
@@ -24,22 +26,22 @@
 | Total failure count |   2 |  | |
 
 
-### Platform TCK results on JDK17
+|New Standalone TCKs for Platform Compatibility | Failure count | TCK run Job/Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| JSONB Standalone TCK Web Profile |  2  |  | TCK challenge at https://github.com/eclipse-ee4j/jsonb-api/issues/326  |
+| Concurrency Standalone TCK Full Profile run |  31  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/ | discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053 |
+| Faces Standalone TCK (Full & Web) |  4 failures  |  | https://github.com/eclipse-ee4j/glassfish/issues/23960 New Faces TCK service release is expected  |
+| Security Standalone TCK (Full & Web, JDK11 & JDK17) |  0  | Web profile https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/18/, Full profile https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/17/ | All tests pass in JDK11 & JDK17  |
+| Authentication Standalone TCK (Full & Web) |  0  |  |  New Authentication TCK service release is expected, Pending PR https://github.com/jakartaee/authentication/pull/167, related issue https://github.com/jakartaee/authentication/issues/166  |
+| Total failure count |   37 |  | |
+
+|Porting kit for Glassfish (JDK11) | Failure count | TCK run Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| BV TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ | blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).  |
+| CDI TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 | (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5). |
+| Total failure count |    |  | |
 
 
-eftl-jakartaeetck-run-100/90 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/90/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/testReport/)
-
-
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/#showFailuresLink (0 failures)
-
-
-### Platform TCK results on JDK11
-
-
-eftl-jakartaeetck-run-100/89 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/89/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/testReport/)
-
-
-Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/#showFailuresLink (0 failures)
 
 ## Date : 2022-06-01
 
