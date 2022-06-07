@@ -1,5 +1,17 @@
 ## Date : 2022-06-07
 
+### Platform TCK Web profile results on JDK17
+
+
+eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/#showFailuresLink (2 concurrency signature failures, tracking issue https://github.com/eclipse-ee4j/glassfish/issues/23963)
+
+
+
+## Date : 2022-06-07
+
 ### Platform TCK Web profile results on JDK11
 
 
