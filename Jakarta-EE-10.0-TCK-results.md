@@ -1,5 +1,26 @@
 ## Date : 2022-06-01
 
+### Platform TCK results on JDK17
+
+
+eftl-jakartaeetck-run-100/90 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/90/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/#showFailuresLink (0 failures)
+
+
+## Date : 2022-06-01
+
+### Platform TCK results on JDK11
+
+
+eftl-jakartaeetck-run-100/89 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/89/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/testReport/)
+
+
+Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/#showFailuresLink (0 failures)
+
+## Date : 2022-06-01
+
 ### Platform TCK Web profile results on JDK17
 
 
