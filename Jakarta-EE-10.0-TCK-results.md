@@ -1,5 +1,20 @@
 ## Date : 2022-06-07
 
+
+### Porting kit for Glassfish on JDK11
+
+BV TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
+
+CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).
+
+
+
+### Date : 2022-06-01
+
+JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue comment- https://github.com/eclipse-ee4j/jsonb-api/issues/326#issuecomment-1143325575)
+
+Concurrency Standalone TCK Full Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/8/ (31 failures, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053)
+
 ### Platform TCK Web profile results on JDK17
 
 
