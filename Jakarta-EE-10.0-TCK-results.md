@@ -2,8 +2,8 @@
 
 |Porting kit for Glassfish (JDK11) | Failure count | TCK run Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ | blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).  |
-| CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 | (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5). |
+| BV TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/ | blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5).  |
+| CDI TCK porting kit |  NA  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/165 | (blocked by Jboss nexus repository timeout - https://gist.github.com/scottmarlow/c77b1ad7ec0f68a234af3d46b54fe4c5). |
 | Total failure count |    |  | |
 
 |New Standalone TCKs for Platform Compatibility | Failure count | TCK run Job/Log link(s) | comments |
