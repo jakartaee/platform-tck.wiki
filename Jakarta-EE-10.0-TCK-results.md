@@ -9,9 +9,9 @@ CDI TCK porting kit: https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job
 
 
 
-### Date : 2022-06-01
+### Date : 2022-06-07
 
-JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/org.glassfish$glassfish.jsonb-tck/ ( 2 failures, discussion at issue - https://github.com/eclipse-ee4j/jsonb-api/issues/326)
+JSONB Standalone TCK Web Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/18/ ( 2 failures, discussion at issue - https://github.com/eclipse-ee4j/jsonb-api/issues/326)
 
 Concurrency Standalone TCK Full Profile run: https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/ (31 failures, discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053)
 
