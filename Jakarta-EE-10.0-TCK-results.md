@@ -14,13 +14,20 @@ eftl-jakartaeetck-run-100/89 with [https://ci.eclipse.org/jakartaee-tck/job/10/j
 Failure link - https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1865/#showFailuresLink (0 failures)
 
 
-|Platform TCK Web profile results on JDK17 (eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/testReport/)) | Failure count | TCK run Job/Log link(s) | comments |
+### Platform TCK Web profile results on JDK17 
+
+eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/testReport/)
+
+|Tests | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1869/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
 | Total failure count |   2 |  | |
 
+### Platform TCK Web profile results on JDK11
 
-|Platform TCK Web profile results on JDK11 (eftl-jakartaeetck-run-web-100/17 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/17/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1868/testReport/)) | Failure count | TCK run Job/Log link(s) | comments |
+eftl-jakartaeetck-run-web-100/17 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/17/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1868/testReport/)
+
+|Tests  | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
 | Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1868/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
 | Total failure count |   2 |  | |
