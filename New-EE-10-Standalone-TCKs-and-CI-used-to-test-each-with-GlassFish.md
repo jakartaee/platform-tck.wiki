@@ -7,8 +7,8 @@
 | [Authentication](https://github.com/jakartaee/authentication) TCK |   https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/ | Related issue : https://github.com/jakartaee/authentication/issues/166, Pending PR https://github.com/jakartaee/authentication/pull/167| Expecting new Service release of TCK, Reference jenkins job : https://ci.eclipse.org/authentication/job/2_authentication_run_tck_against_staged_build |
 | [Rest](https://github.com/jakartaee/rest) TCK |  https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run | | All tests pass in JDK11 & JDK17  |
 | [JSONP](https://github.com/eclipse-ee4j/jsonp) TCK | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/  |   | |
-| [JSONB](https://github.com/eclipse-ee4j/jsonb) TCK |  https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/ |   | |
-| [Concurrency](https://github.com/jakartaee/concurrency) TCK | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/  |  Runner is https://github.com/eclipse-ee4j/jakartaee-tck/tree/master/glassfish-runner/concurrency-tck  | |
+| [JSONB](https://github.com/eclipse-ee4j/jsonb) TCK |  https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/ |  TCK challenge at https://github.com/eclipse-ee4j/jsonb-api/issues/326 | |
+| [Concurrency](https://github.com/jakartaee/concurrency) TCK | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/  |  discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053  | |
 | [Batch](https://github.com/eclipse-ee4j/batch-tck) TCK |  https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/ |  |    |
 
 
