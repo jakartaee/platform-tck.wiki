@@ -1,4 +1,4 @@
-## Date : 2022-06-07
+## Date : 2022-06-13
 
 ### Platform TCK Full Profile results on JDK11 (All tests pass)
 
