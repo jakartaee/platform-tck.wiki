@@ -1,5 +1,13 @@
 ## Date : 2022-06-14
 
+### DI TCK Porting kit Full Profile results on JDK17 
+https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/150/testReport/ (1 failures)
+
+
+### DI TCK Porting kit Full Profile results on JDK11 
+https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/149/testReport/ (1 failures)
+
+
 ### New Standalone TCKs for Platform Compatibility
 
 |Test Suites/TCKs | Failure count | TCK run Job/Log link(s) | comments |
@@ -13,11 +21,11 @@
 
 
 
-### CDI TCK Full Profile results on JDK17
+### CDI TCK Porting kit Full Profile results on JDK17
 https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/190/#showFailuresLink (23 failures)
 
 
-### CDI TCK Full Profile results on JDK11
+### CDI TCK Porting kit Full Profile results on JDK11
 https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/189/#showFailuresLink (31 failures)
 
 
@@ -39,11 +47,11 @@ eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/
 | Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1881/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
 | Total failure count |   2 |  | |
 
-### BV TCK Full Profile results on JDK17
+### BV TCK Porting kit Full Profile results on JDK17
 https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/166/ (6 failures)
 
 
-### BV TCK Full Profile results on JDK11 
+### BV TCK Porting kit Full Profile results on JDK11 
 https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/165/ (6 failures)
 
 ## Date : 2022-06-13
