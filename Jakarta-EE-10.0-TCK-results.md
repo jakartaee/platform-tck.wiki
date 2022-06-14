@@ -10,7 +10,7 @@ https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/189/#showFail
 
 ### Platform TCK Web profile results on JDK17 
 
-eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/19/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/testReport/)
+eftl-jakartaeetck-run-web-100/20 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/20/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/testReport/)
 
 |Tests | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
@@ -19,7 +19,7 @@ eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/
 
 ### Platform TCK Web profile results on JDK11
 
-eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1881/testReport/)
+eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/19/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1881/testReport/)
 
 |Tests  | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
