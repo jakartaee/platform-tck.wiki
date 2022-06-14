@@ -5,7 +5,7 @@ https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/190/#showFail
 
 
 ### CDI TCK Full Profile results on JDK11
-https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/189/#showFailuresLink (23 failures)
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/189/#showFailuresLink (31 failures)
 
 
 ### Platform TCK Web profile results on JDK17 
