@@ -1,5 +1,16 @@
 ## Date : 2022-06-14
 
+### CDI TCK Full Profile results on JDK17
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/190/#showFailuresLink (23 failures)
+
+## Date : 2022-06-14
+
+### CDI TCK Full Profile results on JDK11
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/189/#showFailuresLink (23 failures)
+
+
+## Date : 2022-06-14
+
 ### Platform TCK Web profile results on JDK17 
 
 eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/19/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/testReport/)
