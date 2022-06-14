@@ -1,3 +1,14 @@
+## Date : 2022-06-14
+
+### BV TCK Full Profile results on JDK17
+https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/166/ (6 failures)
+
+
+## Date : 2022-06-14
+
+### BV TCK Full Profile results on JDK11 
+https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/165/ (6 failures)
+
 ## Date : 2022-06-13
 
 ### Platform TCK Full Profile results on JDK11 (All tests pass)
