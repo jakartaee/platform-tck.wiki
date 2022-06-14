@@ -1,5 +1,18 @@
 ## Date : 2022-06-14
 
+### New Standalone TCKs for Platform Compatibility
+
+|Test Suites/TCKs | Failure count | TCK run Job/Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| JSONB Standalone TCK Web Profile |  0  |  |  |
+| Concurrency Standalone TCK Full Profile run |  31  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/ | discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053 |
+| Faces Standalone TCK (Full & Web) |  0  |  | https://github.com/eclipse-ee4j/glassfish/issues/23960 New Faces TCK service release is expected  |
+| Security Standalone TCK (Full & Web, JDK11 & JDK17) |  0  | Web profile https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/18/, Full profile https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/17/ | All tests pass in JDK11 & JDK17  |
+| Authentication Standalone TCK (Full & Web) |  0  |  |  New Authentication TCK service release is expected, Pending PR https://github.com/jakartaee/authentication/pull/167, related issue https://github.com/jakartaee/authentication/issues/166  |
+| Total failure count |   31 |  | |
+
+
+
 ### CDI TCK Full Profile results on JDK17
 https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/190/#showFailuresLink (23 failures)
 
