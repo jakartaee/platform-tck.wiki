@@ -1,5 +1,26 @@
 ## Date : 2022-06-14
 
+### Platform TCK Web profile results on JDK17 
+
+eftl-jakartaeetck-run-web-100/19 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/19/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/testReport/)
+
+|Tests | Failure count | TCK run Job/Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
+| Total failure count |   2 |  | |
+
+### Platform TCK Web profile results on JDK11
+
+eftl-jakartaeetck-run-web-100/18 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/18/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1881/testReport/)
+
+|Tests  | Failure count | TCK run Job/Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1881/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
+| Total failure count |   2 |  | |
+
+
+## Date : 2022-06-14
+
 ### BV TCK Full Profile results on JDK17
 https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/166/ (6 failures)
 
