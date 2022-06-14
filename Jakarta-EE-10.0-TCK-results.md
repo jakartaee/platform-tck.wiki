@@ -1,5 +1,22 @@
 ## Date : 2022-06-07
 
+### Platform TCK Full Profile results on JDK11 (All tests pass)
+
+eftl-jakartaeetck-run-100/98 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/98/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1879/testReport/)
+
+
+
+
+### Platform TCK Full Profile results on JDK17 (All tests pass)
+
+eftl-jakartaeetck-run-100/99 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/99/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1880/testReport/)
+
+
+
+
+
+## Date : 2022-06-07
+
 ### Platform TCK Full Profile results on JDK17 (All tests pass)
 
 eftl-jakartaeetck-run-100/90 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/90/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1866/testReport/)
