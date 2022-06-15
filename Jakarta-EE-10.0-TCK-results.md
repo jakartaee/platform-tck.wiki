@@ -1,7 +1,7 @@
 ## Date : 2022-06-14
 
 ### DI TCK Porting kit Full Profile results on JDK17 
-https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/150/testReport/ (1 failures)
+https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/150/testReport/ (1  failures)
 
 
 ### DI TCK Porting kit Full Profile results on JDK11 
