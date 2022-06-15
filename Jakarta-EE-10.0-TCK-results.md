@@ -35,7 +35,7 @@ eftl-jakartaeetck-run-web-100/20 with [https://ci.eclipse.org/jakartaee-tck/job/
 
 |Tests | Failure count | TCK run Job/Log link(s) | comments |
 | ----------- | ----------- | ----------- | ------------ |
-| Concurrency Standalone TCK Full Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
+| Concurrency Standalone TCK Web Profile run |  2 concurrency signature failures  | https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1882/#showFailuresLink |  https://github.com/eclipse-ee4j/glassfish/issues/23963 |
 | Total failure count |   2 |  | |
 
 ### Platform TCK Web profile results on JDK11
