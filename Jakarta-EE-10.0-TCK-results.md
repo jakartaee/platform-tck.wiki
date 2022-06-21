@@ -29,14 +29,14 @@ eftl-jakartaeetck-run-web-100/23 with [https://ci.eclipse.org/jakartaee-tck/job/
 
 ### Platform TCK Full Profile results on JDK11 
 
-eftl-jakartaeetck-run-100/103 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/103/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1891/testReport/) (1 signature test failure)
+eftl-jakartaeetck-run-100/103 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/103/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1891/testReport/) ([1 appclient signature test failure](https://github.com/eclipse-ee4j/glassfish/issues/24014))
 
 
 
 
 ### Platform TCK Full Profile results on JDK17 
 
-eftl-jakartaeetck-run-100/104 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/104/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1892/testReport/) (1 signature test failure)
+eftl-jakartaeetck-run-100/104 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/104/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1892/testReport/) ([1 appclient signature test failure](https://github.com/eclipse-ee4j/glassfish/issues/24014))
 
 ### New Standalone TCKs for Platform Compatibility
 
