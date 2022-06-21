@@ -9,7 +9,7 @@ https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/171/ (6 failur
 
 
 ### CDI TCK Porting kit Full Profile results on JDK17
-https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/198/#showFailuresLink (23 failures)
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/198/#showFailuresLink (12 failures)
 
 
 ### CDI TCK Porting kit Full Profile results on JDK11
