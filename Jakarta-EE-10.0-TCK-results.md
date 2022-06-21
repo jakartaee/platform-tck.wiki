@@ -22,7 +22,7 @@ eftl-jakartaeetck-run-web-100/22 with [https://ci.eclipse.org/jakartaee-tck/job/
 
 
 
-### Platform TCK Web profile results on JDK11
+### Platform TCK Web profile results on JDK17
 
 eftl-jakartaeetck-run-web-100/23 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/23/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1894/testReport/)
 
