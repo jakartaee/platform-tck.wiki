@@ -1,5 +1,21 @@
 ## Date : 2022-06-21
 
+### BV TCK Porting kit Full Profile results on JDK17
+https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/172/ (6 failures)
+
+
+### BV TCK Porting kit Full Profile results on JDK11 
+https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/171/ (6 failures)
+
+
+### CDI TCK Porting kit Full Profile results on JDK17
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/198/#showFailuresLink (23 failures)
+
+
+### CDI TCK Porting kit Full Profile results on JDK11
+https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/197/#showFailuresLink (28 failures)
+
+
 ### Platform TCK Web profile results on JDK11
 
 eftl-jakartaeetck-run-web-100/22 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/22/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1893/testReport/)
