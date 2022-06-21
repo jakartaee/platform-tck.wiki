@@ -38,6 +38,13 @@ eftl-jakartaeetck-run-100/103 with [https://ci.eclipse.org/jakartaee-tck/job/10/
 
 eftl-jakartaeetck-run-100/104 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/104/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1892/testReport/) (1 signature test failure)
 
+### New Standalone TCKs for Platform Compatibility
+
+|Test Suites/TCKs | Failure count | TCK run Job/Log link(s) | comments |
+| ----------- | ----------- | ----------- | ------------ |
+| Concurrency Standalone TCK Full Profile run |  31  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/ | discussion link - https://www.eclipse.org/lists/glassfish-dev/msg01304.html, more work needs to be done at GF for concurrency 3.0 support, tracking issue link https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053 |
+| Total failure count |   31 |  | |
+
 
 
 
