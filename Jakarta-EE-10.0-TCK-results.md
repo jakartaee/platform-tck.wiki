@@ -18,26 +18,25 @@ https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/197/#showFail
 
 ### Platform TCK Web profile results on JDK11
 
-eftl-jakartaeetck-run-web-100/22 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/22/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1893/testReport/)
-
+eftl-jakartaeetck-run-web-100/22 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/22/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1893/testReport/) (0 failures)
 
 
 ### Platform TCK Web profile results on JDK17
 
-eftl-jakartaeetck-run-web-100/23 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/23/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1894/testReport/)
+eftl-jakartaeetck-run-web-100/23 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/23/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1894/testReport/) (0 failures)
 
 
 
-### Platform TCK Full Profile results on JDK11 (1 signature test failure)
+### Platform TCK Full Profile results on JDK11 
 
-eftl-jakartaeetck-run-100/103 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/103/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1891/testReport/)
-
-
+eftl-jakartaeetck-run-100/103 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/103/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1891/testReport/) (1 signature test failure)
 
 
-### Platform TCK Full Profile results on JDK17 (1 signature test failure)
 
-eftl-jakartaeetck-run-100/104 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/104/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1892/testReport/)
+
+### Platform TCK Full Profile results on JDK17 
+
+eftl-jakartaeetck-run-100/104 with [https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/104/](https://ci.eclipse.org/jakartaee-tck/job/jakartaee-tck/job/master/1892/testReport/) (1 signature test failure)
 
 
 
