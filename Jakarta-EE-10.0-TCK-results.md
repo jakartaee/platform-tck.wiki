@@ -11,7 +11,7 @@
 
 
 
-### Standalone TCKs and Porting kit run required for Platform TCK
+### Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
