@@ -43,8 +43,8 @@
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/176/ | 17  |  Full | |
 |  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/210/ | 11  | Full| Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
 |  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/211/ | 17  |  Full | Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
-|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/154/ | 11  | Full| |
-|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/155/ | 17  |  Full | |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/156/ | 11  | Full| |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/157/ | 17  |  Full | |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/326/ | 11  | Full| |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/327/ | 17  |  Full | |
 
