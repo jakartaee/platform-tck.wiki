@@ -43,6 +43,10 @@
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/43/ | 11  |  Web | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/4/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/5/ | 17  |  Web | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/28/ | 11  |  Full | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/29/ | 11  |  Web | |
+|  CDI |  -  | - | 17  |  Full | |
+|  CDI |  -  | - | 17  |  Web | |
 |  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/18/ | 11  | Full| |
 |  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/17/ | 17  |  Full | |
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/78/ | 11  | Full| |
@@ -55,8 +59,6 @@
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/176/ | 17  |  Full | |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/177/ | 11  | Web| |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/178/ | 17  |  Web | |
-|  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/210/ | 11  | Full| Job Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
-|  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/211/ | 17  |  Full | Job Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
 |  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/156/ | 11  | Full| |
 |  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/157/ | 17  |  Full | |
 |  DI TCK porting kit |  1  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/158/ | 11  | Web| |
