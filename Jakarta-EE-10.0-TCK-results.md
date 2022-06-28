@@ -16,9 +16,9 @@
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/58/ | 17  | Full| |
-|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/59/ | 17  |  Web | issue comment - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
+|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/59/ | 17  |  Web | issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/56/ | 11  | Full| |
-|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/57/ | 11  |  Web | issue comment - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
+|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/57/ | 11  |  Web | issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/11/ | 17  | Full| |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/12/ | 17  |  Web | |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/13/ | 11  | Full| |
