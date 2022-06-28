@@ -63,8 +63,8 @@
 |  DI TCK porting kit |  1  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/159/ | 17  |  Web | |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/326/ | 11  | Full| |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/327/ | 17  |  Full | |
-|  Debugging TCK |  1  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/330/ | 11  | Web| |
-|  Debugging TCK |  1  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/331/ | 17  |  Web | |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/332/ | 11  | Web| |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/333/ | 17  |  Web | |
 
 
 
