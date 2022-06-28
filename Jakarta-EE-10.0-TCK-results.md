@@ -37,7 +37,6 @@
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/78/ | 17  |  Full | |
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/79/ | 11  | Web | |
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/80/ | 17  |  Web | |
-
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/60/ | 11  | Full| |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/61/ | 17  |  Full | |
 |  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/155/ | 11  | Full| |
