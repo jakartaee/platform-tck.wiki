@@ -41,6 +41,8 @@
 |  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/156/ | 17  |  Full | |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/175/ | 11  | Full| |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/176/ | 17  |  Full | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/177/ | 11  | Web| |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/178/ | 17  |  Web | |
 |  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/210/ | 11  | Full| Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
 |  CDI TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/cditck-porting/job/master/211/ | 17  |  Full | Fails - https://github.com/eclipse-ee4j/cditck-porting/pull/47#issuecomment-1167379833|
 |  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/156/ | 11  | Full| |
