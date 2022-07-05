@@ -55,7 +55,18 @@
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/335/ | 17  |  Full | |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/336/ | 11  | Web| |
 |  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/337/ | 17  |  Web | |
-
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/23/ | 11  |  Full | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/24/ | 11  |  Web | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run-jdk17/7/ | 17  |  Full | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run-jdk17/8/ | 17  |  Web | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/40/ | 11  |  Full | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/41/ | 11  |  Web | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run-jdk17/8/ | 17  |  Full | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run-jdk17/9/ | 17  |  Web | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/44/ | 11  |  Full | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/45/ | 11  |  Web | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/6/| 17  |  Full | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/7/ | 17  |  Web | |
 
 
 
