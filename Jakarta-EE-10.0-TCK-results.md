@@ -39,8 +39,8 @@
 |  CDI Model |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-model-tck-glassfish-run-cert-jdk17/2/ | 17  |  Web | |
 |  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/20/ | 11  | Full| |
 |  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/21/ | 17  |  Full | |
-|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/84/ | 11  | Full| |
-|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/85/ | 17  |  Full | |
+|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/86/ | 11  | Full| |
+|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/87/ | 17  |  Full | |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/66/ | 11  | Full| |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/67/ | 17  |  Full | |
 |  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/159/ | 11  | Full| |
