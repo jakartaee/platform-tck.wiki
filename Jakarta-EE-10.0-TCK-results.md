@@ -1,3 +1,85 @@
+## Date : 2022-07-18 and 2022-07-19
+
+### Platform TCK
+
+|TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
+| ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
+|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/116/  | 11  | Full| |
+|  Platform TCK |  Not yet scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/117/  | 17  | Full| |
+|  Platform TCK |  Not yet scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/33/  | 11  | Web| |
+|  Platform TCK |  Not yet scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/34/  | 17  | Web| |
+
+### Standalone TCKs and Porting kit runs required for Platform TCK
+
+|TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
+| ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
+|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/5/ | 17  | Full| |
+|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/6/ | 17  |  Web | issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
+|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/71/ | 11  | Full| |
+|  Concurrency |  17  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/72/ | 11  |  Web | issue - https://github.com/eclipse-ee4j/jakartaee-tck/issues/1053#issuecomment-1167318736 |
+|  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run-jdk17/3/ | 17  | Full| |
+|  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run-jdk17/4/ | 17  |  Web | |
+|  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/17/ | 11  | Full| |
+|  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/18/ | 11  |  Web | |
+|  JSONB |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/34/ | 11  | Full| |
+|  JSONB |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run/35/ | 11  |  Web | |
+|  JSONB |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run-jdk17/5/ | 17  | Full| |
+|  JSONB |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonb-tck-glassfish-run-jdk17/6/ | 17  |  Web | |
+|  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/85/ | 11  | Full| |
+|  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/86/ | 11  |  Web | |
+|  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run-jdk17/5/ | 17  | Full| |
+|  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run-jdk17/6/ | 17  |  Web | |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/6/ | 11  | Full| |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/7/ | 11  |  Web | |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/3/ | 17  | Full| |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/4/ | 17  |  Web | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert/15/ | 11  |  Full | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert/16/ | 11  |  Web | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert-jdk17/5/ | 17  |  Full | |
+|  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert-jdk17/6/ | 17  |  Web | |
+|  CDI Model |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-model-tck-glassfish-run//1/ | 11  |  Full | |
+|  CDI Model |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-model-tck-glassfish-run//2/ | 11  |  Web | |
+|  CDI Model |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-model-tck-glassfish-run-jdk17/3/ | 17  |  Full | |
+|  CDI Model |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-model-tck-glassfish-run-jdk17/4/ | 17  |  Web | |
+|  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/23/ | 11  | Full| | |
+|  Batch |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-batch-tck-glassfish-run/22/ | 17  |  Full | |
+|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/90/ | 11  | Full| | |
+|  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/91/ | 17  |  Full | |
+|  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/68/ | 11  | Full| | |
+|  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/69/ | 17  |  Full | |
+|  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/161/ | 11  | Full| | |
+|  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/162/ | 17  |  Full | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/187/ | 11  | Full| | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/188/ | 17  |  Full | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/189/ | 11  | Web| | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/190/ | 17  |  Web | |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/172/ | 11  | Full| | |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/173/ | 17  |  Full | |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/174/ | 11  | Web| | |
+|  DI TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/ditck-porting/job/master/175/ | 17  |  Web | |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/342/ | 11  | Full| | |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/343/ | 17  |  Full | |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/344/ | 11  | Web| | |
+|  Debugging TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/debugging-support-for-other-languages-tck/job/master/345/ | 17  |  Web | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/27/ | 11  |  Full | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run/28/ | 11  |  Web | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run-jdk17/11/ | 17  |  Full | |
+|  Security |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-security-tck-glassfish-run-jdk17/12/ | 17  |  Web | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/48/ | 11  |  Full | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run/49/ | 11  |  Web | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run-jdk17/14/ | 17  |  Full | |
+|  Authentication |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-authentication-tck-glassfish-run-jdk17/15/ | 17  |  Web | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/48/ | 11  |  Full | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/49/ | 11  |  Web | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/10/| 17  |  Full | |
+|  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/11/ | 17  |  Web | |
+
+
+
+
+
+
+
 ## Date : 2022-07-11 and 2022-07-12
 
 ### Platform TCK
