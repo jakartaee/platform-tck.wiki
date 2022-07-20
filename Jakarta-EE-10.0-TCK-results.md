@@ -29,10 +29,10 @@
 |  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/86/ | 11  |  Web | |
 |  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run-jdk17/5/ | 17  | Full| |
 |  REST |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run-jdk17/6/ | 17  |  Web | |
-|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/6/ | 11  | Full| |
-|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/7/ | 11  |  Web | |
-|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/3/ | 17  | Full| |
-|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/4/ | 17  |  Web | |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/13/ | 11  | Full| |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run/14/ | 11  |  Web | |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/7/ | 17  | Full| |
+|  REST 3.1.1 |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-3.1.1-glassfish-run-jdk17/8/ | 17  |  Web | |
 |  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert/15/ | 11  |  Full | |
 |  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert/16/ | 11  |  Web | |
 |  CDI |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-cert-jdk17/5/ | 17  |  Full | |
