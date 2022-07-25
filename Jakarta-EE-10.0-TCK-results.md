@@ -5,7 +5,7 @@
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/118/  | 11  | Full| |
-|  Platform TCK |  Not yet Scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/119/  | 17  | Full| |
+|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/119/  | 17  | Full| |
 |  Platform TCK |  Not yet Scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/33/  | 11  | Web| |
 |  Platform TCK |  Not yet Scheduled  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/34/  | 17  | Web| |
 
