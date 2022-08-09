@@ -14,9 +14,9 @@
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/23/ | 17  | Full| |
-|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/24/ | 17  |  Web |  |
+|  Concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/24/ | 17  |  Web |  |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/97/ | 11  | Full| |
-|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/98/ | 11  |  Web |  |
+|  Concurrency |  1  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/98/ | 11  |  Web |  |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run-jdk17/11/ | 17  | Full| |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run-jdk17/12/ | 17  |  Web | |
 |  JSONP |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-jsonp-tck-glassfish-run/23/ | 11  | Full| |
