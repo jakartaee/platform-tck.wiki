@@ -128,8 +128,8 @@
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/95/ | 17  |  Full | |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/72/ | 11  | Full| | |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/73/ | 17  |  Full | |
-|  JAXB |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/165/ | 11  | Full| | |
-|  JAXB |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/166/ | 17  |  Full | |
+|  JAXB |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/165/ | 11  | Full| | test failures due to URL redirection from http://www.w3.org/2005/05/xmlmime to https://www.w3.org/2005/05/xmlmime broken  |
+|  JAXB |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/166/ | 17  |  Full | test failures due to URL redirection from http://www.w3.org/2005/05/xmlmime to https://www.w3.org/2005/05/xmlmime broken  |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/195/ | 11  | Full| | |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/196/ | 17  |  Full | |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/197/ | 11  | Web| | |
