@@ -1,23 +1,19 @@
 ## Create new Centos VM/container As root user:
 `podman run -it centos /bin/bash`
 
-## Install some tools (including openjdk version "1.8.0_252")
-`yum install -y zip java-1.8.0-openjdk-devel wget vim git unzip`
-
-## OR Install some tools (including openjdk version "JDK 11")
+## Install some tools (including openjdk version "JDK 11")
 `yum install -y zip java-11-openjdk-devel wget vim git unzip`
 
-
-## change into /tmp/ee9
+## change into /tmp/ee10
 ```
-mkdir /tmp/ee9
-cd /tmp/ee9
+mkdir /tmp/ee10
+cd /tmp/ee10
 ```
 
 ## Download/extract Platform TCK nightly build
 ```
-wget http://download.eclipse.org/ee4j/jakartaee-tck/jakartaee9-eftl/staged-900/jakarta-jakartaeetck-9.0.0.zip
-unzip jakarta-jakartaeetck-9.0.0.zip 
+wget https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-jakartaeetck-10.0.0.zip
+unzip jakarta-jakartaeetck-10.0.0.zip 
 ```
 
 ## set WORKSPACE=$PWD
@@ -25,12 +21,12 @@ unzip jakarta-jakartaeetck-9.0.0.zip
 
 ## ensure Java is setup completely
 ```
-export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk
-export PATH=/usr/lib/jvm/java-1.8.0-openjdk/bin:$PATH
+export JAVA_HOME=/usr/lib/jvm/java-1.11.0-openjdk
+export PATH=/usr/lib/jvm/java-1.11.0-openjdk/bin:$PATH
 ```
 
 ## specify nightly build of GlassFish to be used
-`export GF_BUNDLE_URL=https://download.eclipse.org/ee4j/glassfish/glassfish-6.0.0-SNAPSHOT-nightly.zip`
+`export GF_BUNDLE_URL=https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip`
 
 ## setup ANT
 ```
@@ -48,5 +44,5 @@ mv ant-contrib-1.0b3.jar $ANT_HOME/lib
 
 ## Run a subset of tests under webservices12/sec/descriptors/ejb/basicSSL
 `
-bash -x jakartaeetck/docker/run_jakartaeetck.sh webservices12/sec/descriptors/ejb/basicSSL 2>&1 | tee run_cts.log
+bash -x jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/packaging/embed/provider 2>&1 | tee run_cts.log
 `
