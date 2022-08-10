@@ -42,7 +42,7 @@ mv ant-contrib-1.0b3.jar $ANT_HOME/lib
 ## Run samples tests (note that mail tests will fail since no mail server is running)
 `bash -x jakartaeetck/docker/run_jakartaeetck.sh samples 2>&1 | tee run_samples.log`
 
-## Run a subset of tests under webservices12/sec/descriptors/ejb/basicSSL
+## Run a subset of tests under ejb30/lite/packaging/embed/provider
 `
-bash -x jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/packaging/embed/provider 2>&1 | tee run_cts.log
+bash -x jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/packaging/embed/provider 2>&1 | tee tck.log
 `
