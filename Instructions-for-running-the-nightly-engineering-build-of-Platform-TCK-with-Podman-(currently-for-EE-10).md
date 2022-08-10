@@ -21,7 +21,7 @@ unzip jakarta-jakartaeetck-10.0.0.zip
 
 ## ensure Java is setup completely
 ```
-export JAVA_HOME=/usr/lib/jvm/java-1.11.0-openjdk
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
 export PATH=/usr/lib/jvm/java-1.11.0-openjdk/bin:$PATH
 ```
 
