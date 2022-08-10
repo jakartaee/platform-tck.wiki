@@ -1,5 +1,5 @@
-## Create new Centos VM/container As root user:
-`podman run -it centos /bin/bash`
+## Create new Fedora VM/container As root user:
+`podman run -it fedora /bin/bash`
 
 ## Install some tools (including openjdk version "JDK 11")
 `yum install -y zip java-11-openjdk-devel wget vim git unzip`
