@@ -46,3 +46,15 @@ mv ant-contrib-1.0b3.jar $ANT_HOME/lib
 `
 bash -x jakartaeetck/docker/run_jakartaeetck.sh ejb30/lite/packaging/embed/provider 2>&1 | tee tck.log
 `
+
+## Example of copying files from Podman container to local filesystem
+
+Assuming the Podman container is called `gallant_shamir` which mine was randomly named, you could copy GlassFish server log + test output .jte file to your /tmp folder as follows:
+
+`
+podman cp gallant_shamir:/tmp/ee10/vi/glassfish7/glassfish/domains/domain1/logs/server.log /tmp
+`
+
+`
+podman cp gallant_shamir:/tmp/ee10/jakartaeetck-work/ejb30_lite_packaging_embed_provider/com/sun/ts/tests/ejb30/lite/packaging/embed/provider/Client_customProvider_from_ejbembed.jtr /tmp
+`
