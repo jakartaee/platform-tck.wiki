@@ -4,10 +4,10 @@
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/120/  | 11  | Full| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/1112 merge required for runs  |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/121/  | 17  | Full| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/1112 merge required for runs  |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/39/  | 11  | Web| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/1112 merge required for runs  |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/40/  | 17  | Web| PR https://github.com/eclipse-ee4j/jakartaee-tck/pull/1112 merge required for runs  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/130/  | 11  | Full|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/131/  | 17  | Full|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/41/  | 11  | Web|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/42/  | 17  | Web|  |
 
 ### Standalone TCKs and Porting kit runs required for Platform TCK
 
