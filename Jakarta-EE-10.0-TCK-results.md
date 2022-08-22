@@ -1,6 +1,6 @@
 ## Date : 2022-08-18
 
-### Platform TCK
+### Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -9,7 +9,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/41/, https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/43/  | 11  | Web|  |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/42/  | 17  | Web|  |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+### Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -77,7 +77,7 @@
 
 ## Date : 2022-08-09
 
-### Platform TCK
+### Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -86,7 +86,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/39/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/40/  | 17  | Web| |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+### Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -154,7 +154,7 @@
 
 ## Date : 2022-08-01
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -163,7 +163,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/35/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/36/  | 17  | Web| |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+###  Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -247,7 +247,7 @@
 
 ## Date : 2022-07-25 and 2022-07-26
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -256,7 +256,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/33/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/34/  | 17  | Web| |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+###  Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -326,7 +326,7 @@
 
 ## Date : 2022-07-18 and 2022-07-19
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -335,7 +335,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/31/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/32/  | 17  | Web| |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+###  Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -408,7 +408,7 @@
 
 ## Date : 2022-07-11 and 2022-07-12
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -417,7 +417,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/29/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/30/  | 17  | Web| |
 
-### Standalone TCKs and Porting kit runs required for Platform TCK
+###  Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -484,7 +484,7 @@
 
 ## Date : 2022-07-05 and 2022-07-04
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
@@ -556,7 +556,7 @@
 
 ## Date : 2022-06-28 and 2022-06-29
 
-### Platform TCK
+###  Weekly Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
