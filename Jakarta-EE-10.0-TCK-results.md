@@ -9,6 +9,8 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/41/, https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/43/  | 11  | Web|  |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/42/  | 17  | Web|  |
 
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+
 ### Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
@@ -73,6 +75,8 @@
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run/57/ | 11  |  Web | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/18/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/19/ | 17  |  Web | |
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 
 ## Date : 2022-08-09
@@ -151,6 +155,7 @@
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/16/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/17/ | 17  |  Web | |
 
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 ## Date : 2022-08-01
 
@@ -162,6 +167,8 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/121/  | 17  | Full| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/35/  | 11  | Web| |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/36/  | 17  | Web| |
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 ###  Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
@@ -232,6 +239,7 @@
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/14/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/15/ | 17  |  Web | |
 
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 ## Date : 2022-07-29
 
@@ -244,6 +252,8 @@
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/15/ | 17  |  Web | |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/86/ | 11  | Full| |
 |  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/87/ | 11  |  Web |  |
+
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
 
 ## Date : 2022-07-25 and 2022-07-26
 
