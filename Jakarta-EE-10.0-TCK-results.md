@@ -47,8 +47,8 @@
 |  Activation |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaf-tck/job/master/103/ | 17  |  Full | |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/78/ | 11  | Full| | |
 |  Mail |  0  | https://ci.eclipse.org/jakartaee-tck/job/mail-tck/job/master/79/ | 17  |  Full | |
-|  JAXB |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/171/ | 11  | Full| | |
-|  JAXB |  0 | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/172/ | 17  |  Full | |
+|  JAXB |  - | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/171/ | 11  | Full| | |
+|  JAXB |  - | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/172/ | 17  |  Full | |
 |  BV TCK porting kit |  42  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/216/ | 11  | Full| | |
 |  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/217/ | 17  |  Full | |
 |  BV TCK porting kit |  42  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/218/ | 11  | Web| | |
