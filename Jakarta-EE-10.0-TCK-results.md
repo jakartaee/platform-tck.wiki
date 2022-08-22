@@ -9,7 +9,7 @@
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/41/, https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/43/  | 11  | Web|  |
 |  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/42/  | 17  | Web|  |
 
-Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip, https://download.eclipse.org/ee4j/glassfish/web-7.0.0-SNAPSHOT-nightly.zip
 
 ### Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
@@ -76,7 +76,7 @@ Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SN
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/18/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/19/ | 17  |  Web | |
 
-Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip, https://download.eclipse.org/ee4j/glassfish/web-7.0.0-SNAPSHOT-nightly.zip
 
 
 ## Date : 2022-08-09
@@ -155,7 +155,7 @@ Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SN
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/16/| 17  |  Full | |
 |  Faces |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-faces-tck-glassfish-run-jdk17/17/ | 17  |  Web | |
 
-Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip
+Glassfish Bundle: https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-SNAPSHOT-nightly.zip, https://download.eclipse.org/ee4j/glassfish/web-7.0.0-SNAPSHOT-nightly.zip
 
 ## Date : 2022-08-01
 
