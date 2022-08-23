@@ -22,10 +22,10 @@
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
-|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/134/  | 11  | Full|  |
-|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/135/  | 17  | Full|  |
-|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/44/  | 11  | Web| |
-|  Platform TCK |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/45/  | 17  | Web|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/134/  | 11  | Full|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/135/  | 17  | Full|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/44/  | 11  | Web| |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/45/  | 17  | Web|  |
 
 ### Weekly Standalone TCKs and Porting kit runs required for Platform TCK
 
