@@ -4,14 +4,10 @@
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
-|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/32/ | 17  | Full| |
-|  Concurrency |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/33/, https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run-jdk17/34/ | 17  |  Web |  |
 |  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/119/ | 11  | Full| |
 |  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/120/, https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/112 | 11  |  Web |  |
 |  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/30/ | 11  |  Full | |
 |  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/31/ | 11  |  Web | |
-|  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-jdk17/20/ | 17  |  Full | |
-|  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run-jdk17/21/ | 17  |  Web | |
 |  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/220/ | 11  | Full| | |
 |  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/221/ | 17  |  Full | |
 |  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/222/ | 11  | Web| | |
