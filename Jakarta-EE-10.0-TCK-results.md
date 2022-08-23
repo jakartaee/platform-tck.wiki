@@ -4,14 +4,14 @@
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
-|  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/119/ | 11  | Full| |
-|  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/120/, https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/112 | 11  |  Web |  |
+|  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/118/ | 11  | Full| |
+|  Concurrency |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/119/, https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-concurrency-tck-glassfish-run/120 | 11  |  Web |  |
 |  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/30/ | 11  |  Full | |
 |  CDI |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-cdi-tck-glassfish-run/31/ | 11  |  Web | |
-|  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/220/ | 11  | Full| | |
-|  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/221/ | 17  |  Full | |
-|  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/222/ | 11  | Web| | |
-|  BV TCK porting kit |  -  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/223/ | 17  |  Web | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/220/ | 11  | Full| | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/221/ | 17  |  Full | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/222/ | 11  | Web| | |
+|  BV TCK porting kit |  0  | https://ci.eclipse.org/jakartaee-tck/job/bvtck-porting/job/master/223/ | 17  |  Web | |
 
 
 ## Date : 2022-08-22
