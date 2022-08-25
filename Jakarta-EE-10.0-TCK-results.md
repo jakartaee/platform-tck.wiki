@@ -6,8 +6,8 @@
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
 |  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/139/  | 11  | Full|  |
 |  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-100/140/  | 17  | Full|  |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/41/  | 11  | Web| |
-|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/42/  | 17  | Web|  |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/48/  | 11  | Web| |
+|  Platform TCK |  -  | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-jakartaeetck-run-web-100/49/  | 17  | Web|  |
 
 
 GF bundle used are https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-M8.zip, https://download.eclipse.org/ee4j/glassfish/web-7.0.0-M8.zip
