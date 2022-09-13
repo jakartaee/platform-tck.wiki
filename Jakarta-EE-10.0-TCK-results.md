@@ -1,10 +1,10 @@
 ## Date : 2022-09-13 (GF 7 M8)
-### XML Binding TCK 4.0 Standalone TCK results
+### XML Binding 4.0 Standalone TCK results
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
-|  JAXB |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/177/ | 11  | Full | https://github.com/eclipse-ee4j/jaxb-tck/issues/78 failures due to https://www.w3.org/blog/2022/07/redirecting-to-https-on-www-w3-org described change to redirect http to https |
-|  JAXB |  16 | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/176/ | 17  |  Full | https://github.com/eclipse-ee4j/jaxb-tck/issues/78 failures due to https://www.w3.org/blog/2022/07/redirecting-to-https-on-www-w3-org described change to redirect http to https|
+|  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  16  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/177/ | 11  | Full | https://github.com/eclipse-ee4j/jaxb-tck/issues/78 failures due to https://www.w3.org/blog/2022/07/redirecting-to-https-on-www-w3-org described change to redirect http to https |
+|  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  16 | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/176/ | 17  |  Full | https://github.com/eclipse-ee4j/jaxb-tck/issues/78 failures due to https://www.w3.org/blog/2022/07/redirecting-to-https-on-www-w3-org described change to redirect http to https|
 
 
 ## Date : 2022-08-25 (GF 7 M8)
