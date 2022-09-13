@@ -1,5 +1,5 @@
 ## Date : 2022-09-13 (GF 7 M8)
-### XML TCK 4.0 Standalone TCK results
+### XML Binding TCK 4.0 Standalone TCK results
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
