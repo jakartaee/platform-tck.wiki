@@ -5,6 +5,7 @@
 | ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
 |  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/179/ | 11  | Full |  |
 |  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  0 | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/180/ | 17 | Full |
+|  JAXWS |  - | https://ci.eclipse.org/jakartaee-tck/job/10/job/eftl-standalonetck-certification/25/ | 11 | Full |
 
 
 
