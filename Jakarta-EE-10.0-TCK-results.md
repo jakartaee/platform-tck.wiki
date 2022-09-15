@@ -1,3 +1,14 @@
+## Date : 2022-09-15 (GF 7 nightly)
+### XML Binding 4.0 Standalone TCK results
+
+|TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
+| ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
+|  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  0  | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/179/ | 11  | Full |  |
+|  [JAXB/XML Binding](https://download.eclipse.org/jakartaee/xml-binding/4.0/jakarta-xml-binding-tck-4.0.0.zip) |  0 | https://ci.eclipse.org/jakartaee-tck/job/jaxb-tck/job/master/180/ | 17 | Full |
+
+
+
+
 ## Date : 2022-09-13 (GF 7 M8)
 ### XML Binding 4.0 Standalone TCK results
 
