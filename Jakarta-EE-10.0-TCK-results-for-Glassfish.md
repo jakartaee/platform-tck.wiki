@@ -1,3 +1,11 @@
+## Date : 2022-09-20 (GF M8 nightly) https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-M8.zip
+### Jakarta REST 3.1.2(service release) TCK results
+
+|TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
+| ----------- | ----------- | ----------- | ------------ | ------------  | ------------ |
+|  [Jakarta REST 3.1.2](https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-restful-ws-tck-3.1.2.zip) |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run/29/ | 11  | Full |  |
+|  [Jakarta REST 3.1.2](https://download.eclipse.org/ee4j/jakartaee-tck/jakartaee10/staged/eftl/jakarta-restful-ws-tck-3.1.2.zip) |  0  | https://ci.eclipse.org/jakartaee-tck/job/10/job/jakarta-rest-tck-glassfish-run-jdk17/21/ | 17  | Full |  |
+
 ## Date : 2022-09-15 (GF 7 nightly)
 ### XML Binding 4.0 Standalone TCK results
 
