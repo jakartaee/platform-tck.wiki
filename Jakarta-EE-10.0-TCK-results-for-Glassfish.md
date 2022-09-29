@@ -1,4 +1,4 @@
-## Date : 2022-09-20 (GF M8 nightly) https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-M8.zip
+## Date : 2022-09-20 (GF7 M8 nightly) https://download.eclipse.org/ee4j/glassfish/glassfish-7.0.0-M8.zip
 ### Jakarta REST 3.1.2(service release) TCK results
 
 |TCK Name | Failure count | TCK run Job link(s) | JDK | Profile | comments |
