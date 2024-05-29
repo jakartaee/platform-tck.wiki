@@ -25,3 +25,9 @@ After you run the above commands, you might want to save the output of transform
 
 Note that currently we need to do more magic to map some EE 10 TCK test names to their equivalent EE 11 names as we get a small number of compile errors as you can see in [at the end of gist ](https://gist.github.com/scottmarlow/743e76f9ce948756209cdee8e8273cca)
 
+## May 29, 2024 update
+
+We restructured some of the internals to have the tck-rewrite artifact deal with the actual code generation using the jar2shrinkwrap interfaces to facilitate via the tck.jakarta.platform.rewrite.shrinkwrap.TestGenerator class.  The reason is to have more flexibility in tck-rewrite artifact to influence custom test code changes.  
+
+Next we will update the tck.jakarta.platform.rewrite.shrinkwrap.TestGenerator to determine the TCK test vehicles that were used for each test under EE 10 and generate code appropriate EE 11 for such code.  
+
