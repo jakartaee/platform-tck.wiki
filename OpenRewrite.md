@@ -31,3 +31,10 @@ We restructured some of the internals to have the tck-rewrite artifact deal with
 
 Next we will update the tck.jakarta.platform.rewrite.shrinkwrap.TestGenerator to determine the TCK test vehicles that were used for each test under EE 10 and generate code appropriate EE 11 for such code.  
 
+## June 3, 2024
+
+https://github.com/jakartaee/platform-tck/issues/1141 Tracking issue for OpenRewrite automation of EE 11 TCK refactoring
+https://github.com/jakartaee/platform-tck/issues/1126 EE 11 Platform TCK refactoring roadmap
+
+
+
