@@ -1,6 +1,6 @@
 # Welcome to the Jakarta EE Platform TCK (quick quick) wiki!
 
-## Notes on CTS refactoring
+## [Notes on CTS refactoring](https://github.com/jakartaee/platform-tck/wiki/CTS-Refactoring-Notes)
 
 ## [OpenRewrite TCK test refactoring automation](https://github.com/jakartaee/jakartaee-tck/wiki/OpenRewrite)
 
