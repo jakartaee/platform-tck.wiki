@@ -36,5 +36,10 @@ Next we will update the tck.jakarta.platform.rewrite.shrinkwrap.TestGenerator to
 https://github.com/jakartaee/platform-tck/issues/1141 Tracking issue for OpenRewrite automation of EE 11 TCK refactoring
 https://github.com/jakartaee/platform-tck/issues/1126 EE 11 Platform TCK refactoring roadmap
 
+## June 6, 2024
 
+Output from running `mvn -Djar2shrinkwrap.technology=com.sun.ts.tests.servlet org.openrewrite.maven:rewrite-maven-plugin:runNoFork` is at https://gist.github.com/scottmarlow/3dd660a473e69acc667ada579b39327c (note that .jsp + .html files are included).
 
+Notice that servlet is an example of tests that need more (per test method) rewriting then the JPA tests which already are using junit for the Persistence component TCK.  
+
+Perhaps we can control which approach is used internally based on the `jar2shrinkwrap.technology` system property passed in.
