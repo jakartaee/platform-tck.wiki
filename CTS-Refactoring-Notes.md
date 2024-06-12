@@ -13,7 +13,16 @@ The ts.vehicles macrodef defined in ts.home/bin/xml/ts.vehicles.xml defines how 
 The main entry point to running a test is the javatest presetdef defines in the bin/xml/ts.top.import.xml files. It simply invokes the com.sun.javatest.tool.Main class with several system properties and a classpath. The transition from the JavaTest layer to the CTS layer seems to be between finding tests based on scanning the CTS src tree for @testName comment annotations and the `com.sun.ts.lib.harness.EETest abstract base class translating the collected properties into test method invocations using reflection.
 
 
-Ultimately the `com.sun.ts.tests.common.vehicle.VehicleRunnerFactory#getVehicleRunner(String)` is called to obtain the `com.sun.ts.tests.common.vehicle.VehicleRunnable`. The implementation is based on the vehicle type passed into getVehicleRunner, and it has a single `Status run(String[] argv, Properties p)` method.
+Ultimately the `com.sun.ts.tests.common.vehicle.VehicleRunnerFactory#getVehicleRunner(String)` is called from `com.sun.ts.lib.harness.ServiceEETest#run(String[], Properties)` method to obtain the `com.sun.ts.tests.common.vehicle.VehicleRunnable`. The implementation is based on the vehicle type passed into getVehicleRunner, and it has a single `Status run(String[] argv, Properties p)` method.
+
+Threre are:
+* 1958 EETest subclasses
+* 880 ServiceEETest subclasses
+
+Direct subclasses of `EETest` include client classes for appclient vehicle tests which have a unique launch setup and we have a prototype of an Arquillian protocol for that type of vehicle.
+
+Another direct abstract subclass is `com.sun.ts.tests.common.webclient.BaseUrlClient`. The 392 subclasses of this class all look to be doing a simple invocation on a servlet to validate the deployment created by the test package build.xml. This works with the existing Arquillian servlet based protocol.
+
 
 
 ### Details on the ejbliteservlet vehicle
