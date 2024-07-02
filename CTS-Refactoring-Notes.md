@@ -11,7 +11,27 @@ The ts.vehicles macrodef defined in ts.home/bin/xml/ts.vehicles.xml defines how 
 
 ## Notes on the vehicle runners
 The main entry point to running a test is the javatest presetdef defines in the bin/xml/ts.top.import.xml files. It simply invokes the com.sun.javatest.tool.Main class with several system properties and a classpath. The transition from the JavaTest layer to the CTS layer seems to be between finding tests based on scanning the CTS src tree for @testName comment annotations and the `com.sun.ts.lib.harness.EETest abstract base class translating the collected properties into test method invocations using reflection.
+This happens in the com.sun.ts.lib.harness.TS class which extends the JavaTest com.sun.javatest.TestSuite class.
+The com.sun.javatest.Harness class seems to do most of the scanning for tests.
 
+For each test the TS class creates a TSScript instance, and this ends up invoking a com.sun.ts.lib.harness
+.ExecTSTestCmd instance to run the test in a separate VM. The stack from the JavaTest code to where this call happens is:
+
+```
+exec:326, ProcessCommand (com.sun.javatest.lib)
+run:252, ProcessCommand (com.sun.javatest.lib)
+invokeClass:779, TSScript (com.sun.ts.lib.harness)
+invokeCommand:727, TSScript (com.sun.ts.lib.harness)
+execute:907, Script (com.sun.javatest)
+execute:866, Script (com.sun.javatest)
+run:458, TSScript (com.sun.ts.lib.harness)
+run:241, Script (com.sun.javatest)
+runTest:174, DefaultTestRunner (com.sun.javatest)
+access$100:43, DefaultTestRunner (com.sun.javatest)
+run:66, DefaultTestRunner$1 (com.sun.javatest)
+```
+
+The command that is run is either a vendor appclient command line, or the com.sun.ts.tests.common.vehicle.VehicleClient#main. The later is often the mainclass value of the appclient ear, but it can also be a direct EETest subclass for tests without vehicles.
 
 Ultimately the `com.sun.ts.tests.common.vehicle.VehicleRunnerFactory#getVehicleRunner(String)` is called from `com.sun.ts.lib.harness.ServiceEETest#run(String[], Properties)` method to obtain the `com.sun.ts.tests.common.vehicle.VehicleRunnable`. The implementation is based on the vehicle type passed into getVehicleRunner, and it has a single `Status run(String[] argv, Properties p)` method.
 
