@@ -4,7 +4,7 @@ This page contains notes on the legacy CTS framework.
 See [How to add a CommonApps template](https://github.com/jakartaee/platform-tck/wiki/Adding-CommonApps-Templates)
 
 ## The tck-rewrite-fx JavaFx Test Application
-See [Running the tck-rewrite-fx App](https://github.com/jakartaee/platform-tck/wiki/Running-TckRewrite-JavaFxApp
+See [Running the tck-rewrite-fx App](https://github.com/jakartaee/platform-tck/wiki/Running-TckRewrite-JavaFxApp)
 
 ## Notes on the build.xml tasks
 
