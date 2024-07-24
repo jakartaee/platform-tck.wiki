@@ -109,14 +109,13 @@ Arquillian only allows for one deployment archive to be returned per deployment 
 1. Copy the get_deployment_archive_name and imports_deployment_archive_name templates below.
 2. Add the lines from the commonarchives.properties file that correspond to the common app you want to add
 in the comment.
-3. Rename the deployment_archive_name portion to the base name of the common app. This is usually given by the
-archivename attribute in the build.xml ts.ear or ts.war task.
+3. Rename the deployment_archive_name portion to the source directory of the common app.
 4. Write the deployment method in you IDE to make sure it compiles, and then paste it in the get_xxxx() method
 where the '//put arquillian deployment method here' comment is.
 5. Copy the fully qualified class names of any imports you needed other than the standard arquillian ones
 into the imports_xxx() method
 6. Write a test method in the tck.conversion.ant.api.CommonAppsTest class to test the new deployment method.
-Follow the pattern of the validate_ejb3_common_helloejbjar_standalone_component() method.
+Follow the pattern of the validate_helloejbjar() method.
 */
 
 /*
