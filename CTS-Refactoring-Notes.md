@@ -1,5 +1,9 @@
 This page contains notes on the legacy CTS framework.
 
+## Adding a commonarchives.properties deployment to the CommonApps.stg
+
+## The tck-rewrite-fx JavaFX Test Application
+
 ## Notes on the build.xml tasks
 
 ### package
