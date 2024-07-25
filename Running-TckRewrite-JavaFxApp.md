@@ -43,4 +43,4 @@ You can set or change these at runtime using the application file menu, but it i
 
 The main window of the app looks like this:
 
-![Main Window](/images/FxAppWindow.jpg)
+[[/images/FxAppWindow.jpg]]
