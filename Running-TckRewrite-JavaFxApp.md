@@ -41,3 +41,6 @@ There are two environment variables you will want to set to simplify usage of th
 
 You can set or change these at runtime using the application file menu, but it is easier to set them in the shell before starting the app.
 
+The main window of the app looks like this:
+
+![Main Window](/images/FxAppWindow.jpg)
