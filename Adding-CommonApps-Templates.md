@@ -1,6 +1,6 @@
 
 > [!NOTE]
-> In draft status
+> This has been completed.
 
 Related to issue https://github.com/jakartaee/platform-tck/issues/1409, we need to add the Arquillian deployment method code for the applications referenced in the platform-tck/common/src/main/java/com/sun/ts/lib/harness/commonarchives.properties to the [jakartaee-tck-tools CommonApps.stg](https://github.com/eclipse-ee4j/jakartaee-tck-tools/blob/master/tools/tck-rewrite-ant/src/main/resources/CommonApps.stg). This page is a HOWTO on doing that.
 
@@ -150,4 +150,3 @@ imports_ejb_tx_txbean() ::= <<
 >>
 ```
 
-So why only one template method when we had two common archives? TBD.
