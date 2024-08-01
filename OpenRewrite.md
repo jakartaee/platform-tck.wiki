@@ -21,6 +21,9 @@ Note: You also need Java 21 JDK
   - mvn clean install
   - cd ejb30
   - mvn -Dtcksourcepath=src/main/java  -Dts.home=/home/smarlow/tck/tck10/jakartaeetck org.openrewrite.maven:rewrite-maven-plugin:runNoFork  2>&1 | tee /tmp/tck.log
+  - grep TODO /tmp/tck.log | less
+    - You likely will see something like `WARNING: TODO: src/main/java/com/sun/ts/tests/ejb30/bb/async/singleton/annotated/ClientEjbliteservletTest.java was already previously generated which means we aren't handling something correctly.` which needs to be looked at.  
+
 
 After you run the above commands, you might want to save the output of transformation, something like `git diff > jpa.patch` and then you can do a `git stash` to discard the changes made.  If you make changes to any of the 3 mentioned projects, you can build and test again.
 
