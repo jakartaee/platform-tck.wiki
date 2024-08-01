@@ -1,3 +1,5 @@
+Old steps:
+
 To setup local test environment (with Java 17 JDK already configured and selected via JAVA_HOME/PATH):
 
 - Setup local clone of jakartaee-tck-tools from scottmarlow (or fetch the branch):
