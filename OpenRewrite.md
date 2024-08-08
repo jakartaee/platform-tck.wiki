@@ -5,7 +5,7 @@ Note: You also need Java 21 JDK
   - git clone https://github.com/eclipse-ee4j/jakartaee-tck-tools
   - cd jakartaee-tck-tools
   - git checkout master
-- Build snapshot build of tooling
+- Build snapshot build of tooling if the current release (version=1.0.0-M2, tag=tck-arquillian-1.0.0-M2) is out of date. Otherwise, just use the 1.0.0-M2 version of these artifacts in the next step.
   - cd tck-rewrite-ant
   - mvn clean install
   - cd ../tck-rewrite-fx
