@@ -28,3 +28,11 @@ Note: You also need Java 21 JDK
 After you run the above commands, you might want to save the output of transformation, something like `git diff > jpa.patch` and then you can do a `git stash` to discard the changes made.  If you make changes to any of the 3 mentioned projects, you can build and test again.
 
 You may also just use `git status | grep .java | xargs rm` to discard the output of transformation as `git stash` probably doesn't see the newly generated files.
+
+## Example ejb32 rewrite-pom.xml
+The ejb32 modules has an example standalone pom https://github.com/jakartaee/platform-tck/blob/main/ejb32/rewrite-pom.xml showing setup of the openrewrite plugin with updated dependencies.
+
+The code in the module was generated with:
+```
+ 1005  mvn -f rewrite-pom.xml -Dtcksourcepath=src/main/java -Dts.home=//home/starksm/Dev/Jakarta/wildflytck/jakartaeetck org.openrewrite.maven:rewrite-maven-plugin:runNoFork 2>&1 | tee /tmp/tck.log
+```
