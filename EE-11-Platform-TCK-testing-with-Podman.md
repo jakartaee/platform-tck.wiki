@@ -22,8 +22,8 @@ mvn clean install
 
 ## ensure Java is setup completely
 ```
-export JAVA_HOME=/usr/lib/jvm/java-17-openjdk
-export PATH=/usr/lib/jvm/java-1.17.0-openjdk/bin:$PATH
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk/
+export PATH=/usr/lib/jvm/java-17-openjdk/bin:$PATH
 ```
 
 ## specify nightly build of GlassFish to be used
