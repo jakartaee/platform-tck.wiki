@@ -16,13 +16,11 @@ git clone https://github.com/jakartaee/platform-tck
 cd platform-tck
 mvn clean install
 cd glassfish-runner/jpa-platform-tck
-export WORKSPACE $PWD/jakartaeetck
+export WORKSPACE=$PWD/jakartaeetck
 
 mvn clean verify -Pstaging -Dts.home=$WORKSPACE/glassfish-runner/jpa-platform-tck/jakartaeetck -DexcludedGroups=tck-javatest
 ```
 
-## set WORKSPACE=$PWD
-`export WORKSPACE=$PWD`
 
 ## ensure Java is setup completely
 ```
