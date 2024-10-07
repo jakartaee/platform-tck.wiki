@@ -2,7 +2,7 @@
 `podman run -it fedora /bin/bash`
 
 ## Install some tools (including openjdk version "JDK 11")
-`yum install -y zip java-17-openjdk-devel wget vim git unzip maven`
+`dnf install -y zip java-17-openjdk-devel wget vim git unzip maven`
 
 ## change into /tmp/ee11
 ```
