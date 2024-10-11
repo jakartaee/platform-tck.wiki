@@ -22,7 +22,6 @@ git clone https://github.com/jakartaee/platform-tck
 cd platform-tck
 mvn clean install
 cd glassfish-runner/jpa-platform-tck
-export WORKSPACE=$PWD/jakartaeetck
 
 mvn clean verify -Pstaging -Dts.home=$PWD/jakartaeetck -DexcludedGroups=tck-javatest 2>&1 | tee jpa.log
 ```
