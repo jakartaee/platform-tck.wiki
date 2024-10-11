@@ -32,9 +32,9 @@ mvn clean verify -Pstaging -Dts.home=$PWD/jakartaeetck -DexcludedGroups=tck-java
 Assuming the Podman container is called `gallant_shamir` which mine was randomly named, you could copy GlassFish server log + test output .jte file to your /tmp folder as follows:
 
 `
-podman cp gallant_shamir:/tmp/ee10/vi/glassfish7/glassfish/domains/domain1/logs/server.log /tmp
-`
+podman ps
+CONTAINER ID  IMAGE                                     COMMAND     CREATED         STATUS         PORTS       NAMES
+31ad5b4d66ef  registry.fedoraproject.org/fedora:latest  /bin/bash   24 minutes ago  Up 24 minutes              competent_chatelet
 
-`
-podman cp gallant_shamir:/tmp/ee10/jakartaeetck-work/ejb30_lite_packaging_embed_provider/com/sun/ts/tests/ejb30/lite/packaging/embed/provider/Client_customProvider_from_ejbembed.jtr /tmp
+podman cp competent_chatelet:/tmp/ee11/platform-tck/glassfish-runner/jpa-platform-tck/jpa.log jpa.log
 `
