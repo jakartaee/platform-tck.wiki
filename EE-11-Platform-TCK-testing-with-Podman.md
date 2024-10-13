@@ -35,5 +35,5 @@ podman ps
 CONTAINER ID  IMAGE                                     COMMAND     CREATED         STATUS         PORTS       NAMES
 31ad5b4d66ef  registry.fedoraproject.org/fedora:latest  /bin/bash   24 minutes ago  Up 24 minutes              competent_chatelet
 
-podman cp competent_chatelet:/tmp/ee11/platform-tck/glassfish-runner/jpa-platform-tck/jpa.log jpa.log
+podman cp competent_chatelet:/tmp/ee11/jakartaee-tck/glassfish-runner/jpa-platform-tck/jpa3.log jpa3.log
 `
