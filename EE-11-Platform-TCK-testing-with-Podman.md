@@ -23,7 +23,7 @@ cd platform-tck
 mvn clean install
 cd glassfish-runner/jpa-platform-tck
 
-mvn clean verify -Pstaging -Dts.home=$PWD/jakartaeetck -DexcludedGroups=tck-javatest 2>&1 | tee jpa.log
+mvn clean verify -Pstaging -Dts.home=$PWD/jakartaeetck 2>&1 | tee jpa.log
 ```
 
 ## Example of copying files from Podman container to local filesystem
