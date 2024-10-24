@@ -10,3 +10,5 @@
 ## [General Links](https://github.com/jakartaee/jakartaee-tck/wiki/Links)
 
 ## [To edit the gh-pages content, open this link and then open the `wiki` folder](https://github.com/eclipse-ee4j/jakartaee-tck/tree/gh-pages)
+
+## [CI Job Notes](https://github.com/jakartaee/jakartaee-tck/wiki/CI_Job_Notes)
